@@ -1,33 +1,33 @@
 window.REPORT_DATA = {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T07:21:48+09:00",
-  "coverage": "2026-12-06 07:10 ~ 2026-12-07 07:10 KST 보도 기준 (최근 24시간, 러시아 한국 관련 이슈 48시간)",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:19:43+09:00",
+  "coverage": "2026-12-07 07:08 ~ 2026-12-08 07:08 KST 보도 기준 (최근 24시간, 러시아 한국 관련 이슈 48시간)",
   "topIssues": [
     {
-      "text": "미국이 오만만에서 이란 항만 봉쇄를 우회하려던 유조선을 무력화했다고 밝힌 가운데 카타르는 미국과 종전 협의를 계속하고 있다고 설명",
-      "source": "AP",
-      "url": "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50"
+      "text": "이란은 미국이 동결자산 해제·석유 제재 및 해상 봉쇄 해제 등 요구를 이행하면 이틀 안에 호르무즈 해협을 다시 열 수 있다는 제안을 유지",
+      "source": "AFP",
+      "url": "https://www.arabnews.com/middle-east/iran-says-us-sanctions-wont-raise-diplomatic-leverage-3015539"
     },
     {
-      "text": "미국 고용 감소와 원유·연료 재고 증가에 브렌트유와 서부텍사스산원유 선물이 각각 배럴당 91.63달러와 83.15달러에 마감",
-      "source": "The Peninsula",
-      "url": "https://thepeninsulaqatar.com/article/06/12/2026/oil-falls-after-us-employment-declines-crude-inventories-build"
+      "text": "중동 유조선 피격에도 원유 공급 과잉 전망이 부각되며 브렌트유는 배럴당 89.89달러, WTI는 81.59달러로 각각 약 2% 하락 마감",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-ce7851d2d081f020"
     },
     {
-      "text": "대만 경제부, 미국과의 상호무역협정 이행을 위해 첨단 반도체 등 첨단기술 품목의 수출통제 확대 검토",
-      "source": "Taiwan Central News Agency",
-      "url": "https://www.cna.com.tw/news/afe/202612060178.aspx"
-    },
-    {
-      "text": "캐나다 배릭 마이닝, 파키스탄 레코디크 광산에서 인질 사망 사건이 발생한 뒤 구리·금 개발사업 전면 중단",
-      "source": "AP",
-      "url": "https://apnews.com/article/pakistan-canadian-mining-suspended-operations-hostages-balochistan-393310f09bc2832fe97034adbdd437a1"
-    },
-    {
-      "text": "에마뉘엘 물랭 유럽중앙은행 정책위원, 12월 회의에서 금리 인상이 필요할 가능성이 크며 물가 흐름에 맞춰 대응하겠다는 입장",
+      "text": "EU 집행위는 중국 등 고위험 공급처에 대한 의존도를 낮추기 위해 관세·쿼터·최저가격·수출제한을 조합하는 통상 방어책을 제안할 계획",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
-      "altUrl": "https://kompromatmedia.com/site/article.php?id=2027563"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/eu-to-launch-tariff-export-curb-plan-to-break-china-dependence",
+      "altUrl": "https://uk.finance.yahoo.com/news/eu-launch-tariff-export-curb-084907124.html"
+    },
+    {
+      "text": "OECD는 수출제한에 노출된 비중이 세계 희토류 교역의 약 45%, 2022~2024년 한국 핵심광물 수입의 21.6%에 달한 것으로 집계",
+      "source": "Kommersant",
+      "url": "https://www.kommersant.ru/doc/9165613"
+    },
+    {
+      "text": "중국 공산당 정치국은 2027년 성장과 고용 안정을 뒷받침하기 위해 내수 확대와 고용 우선 전략을 추진할 방침",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty"
     }
   ],
   "departments": [
@@ -37,79 +37,85 @@ window.REPORT_DATA = {
       "issues": [
         {
           "countries": [
-            "러시아",
-            "우크라이나"
-          ],
-          "category": "국제·외교",
-          "title": "우크라이나, 에너지·물류 기반시설 추가 공격 가능성 제기",
-          "bullets": [
-            {
-              "text": "젤렌스키 대통령, 러시아가 우크라이나의 물류와 에너지 시설을 겨냥한 추가 공격을 준비 중이라며 방어 강화를 위한 파트너국 협의 예고",
-              "source": "Ukrainska Pravda",
-              "url": "https://www.pravda.com.ua/rus/news/2026/12/06/8066292/"
-            },
-            {
-              "text": "러시아 점령하 루한스크 지역의 에너지 시설 피해로 주민 8만 명 이상이 정전을 겪었다는 현지 당국 발표",
-              "source": "AP",
-              "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-winter-faa211d3b3af094ab96c7827372bf050"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "러시아"
-          ],
-          "category": "정책·규제",
-          "title": "노바크 러시아 부총리, OPEC+ 1월 원유 생산 쿼터 유지 전망",
-          "bullets": [
-            {
-              "text": "노바크 러시아 부총리, 2027년 1월에도 OPEC+ 회원국의 원유 생산에 현행 쿼터를 적용할 것이라고 설명",
-              "source": "Interfax",
-              "url": "https://www.interfax.ru/russia/1133684"
-            },
-            {
-              "text": "OPEC은 최대지속생산능력 평가 결과를 반영한 후속 결정을 2027년 6월 6일 또는 시장 여건이 허용할 경우 그 이전에 내릴 방침",
-              "source": "TASS",
-              "url": "https://tass.ru/ekonomika/28389205",
-              "altUrl": "https://finance.rambler.ru/economics/57546664-novak-opek-sohranit-kvoty-na-dobychu-v-yanvare-2027-goda-na-urovne-dekabrya/"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "카자흐스탄"
-          ],
-          "category": "대외교역",
-          "title": "카자흐스탄·카타르, 교역 및 공동 투자 확대 협의",
-          "bullets": [
-            {
-              "text": "틀레우베르디 카자흐스탄 외교장관과 알사니 카타르 총리 겸 외교장관, 도하에서 교역·투자 확대와 공동사업 추진 논의",
-              "source": "Kazinform",
-              "url": "https://www.inform.kz/ru/kazahstan-ikatar-namereni-rasshirit-torgovo-investitsionnoe-sotrudnichestvo-014f5beb"
-            },
-            {
-              "text": "카자흐스탄 외교장관과 카타르 대외무역 담당 국무장관, 차기 고위급 공동위원회에서 경제협력 우선 분야와 후속 조치를 구체화하는 방안 협의",
-              "source": "Kazinform",
-              "url": "https://www.inform.kz/ru/kazahstan-ikatar-namereni-rasshirit-torgovo-investitsionnoe-sotrudnichestvo-014f5beb"
-            }
-          ]
-        },
-        {
-          "countries": [
             "아제르바이잔"
           ],
           "category": "대외교역",
-          "title": "아제르바이잔·이란 연결 교량 개통 전망과 시범 화물 운송",
+          "title": "아제르바이잔, 연간 통과 화물 1,450만 톤 전망",
           "bullets": [
             {
-              "text": "이란, 자국 영토를 경유하는 아제르바이잔 화물의 시범 운송 추진",
+              "text": "푸아드 맘마도프 아제르바이잔 국가관세위원회 부위원장은 바쿠 관세·기업 포럼에서 2026년 통과 화물이 약 1,450만 톤에 이를 것으로 전망",
               "source": "Trend",
-              "url": "https://www.trend.az/iran/4254326.html"
+              "url": "https://www.trend.az/azerbaijan/4254734.html"
             },
             {
-              "text": "이란과 아제르바이잔을 잇는 켈랄레–아그반드 교량이 2~3개월 안에 개통될 전망",
+              "text": "맘마도프 부위원장은 호르무즈 해협과 흑해 항로의 불안정이 아제르바이잔의 통과 운송 확대 기회라고 설명",
+              "source": "Report",
+              "url": "https://report.az/en/amp/infrastructure/customs-official-instability-on-global-routes-creates-new-transit-opportunities-for-azerbaijan"
+            },
+            {
+              "text": "샤힌 바기로프 국가관세위원장은 운송 통관의 디지털화를 위해 신전산통과시스템(NCTS) 가입 절차와 국제도로운송 전자통관(eTIR) 도입을 추진 중이라고 발표",
               "source": "Trend",
-              "url": "https://www.trend.az/iran/4254303.html"
+              "url": "https://www.trend.az/azerbaijan/4254615.html"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "타지키스탄",
+            "라오스"
+          ],
+          "category": "국제·외교",
+          "title": "타지키스탄·라오스 정상, 무역·수송·에너지 협력 확대",
+          "bullets": [
+            {
+              "text": "에모말리 라흐몬 타지키스탄 대통령과 통룬 시술릿 라오스 국가주석이 비엔티안에서 양국 무역·에너지·농업·기술 협력 확대에 합의",
+              "source": "라오스통신사",
+              "url": "https://kpl.gov.la/Fr/detail.aspx?id=112202"
+            },
+            {
+              "text": "양국이 무역과 수송, 디지털정부, 산업·에너지 분야 및 상공회의소 간 협력을 포함하는 문서에 서명",
+              "source": "라오스통신사",
+              "url": "https://kpl.gov.la/Fr/detail.aspx?id=112202"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "우크라이나",
+            "러시아"
+          ],
+          "category": "정책·규제",
+          "title": "우크라이나 대통령, 런던서 대러 제재 강화 요구",
+          "bullets": [
+            {
+              "text": "볼로디미르 젤렌스키 우크라이나 대통령이 런던 국제 크림 플랫폼 회의에서 대러시아 제재 강화를 재차 요청",
+              "source": "AP",
+              "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c"
+            },
+            {
+              "text": "젤렌스키 대통령은 채텀하우스 연설에서 고(故) 린지 그레이엄 미 상원의원이 주도한 법안에 담긴 대러 제재를 미국이 시행할 것을 촉구",
+              "source": "AP",
+              "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "러시아",
+            "벨기에"
+          ],
+          "category": "정책·규제",
+          "title": "EU 대러 제재 논의 중 러시아산 LNG 선박 벨기에 도착",
+          "bullets": [
+            {
+              "text": "영국이 11월 제재한 선박 멜리세르테스호가 벨기에 해역에 진입했으며, 독일 비정부기구 우르게발트는 이 선박이 러시아 야말산 LNG를 실은 것으로 파악",
+              "source": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/belgium-set-to-receive-lng-from-russian-shadow-fleet-days-ahead-of-eu-ban/"
+            },
+            {
+              "text": "EU 대사들이 7일 멜리세르테스호 등 선박 71척을 제재 명단에 추가하는 안이 담긴 제22차 대러 제재 패키지를 논의",
+              "source": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/belgium-set-to-receive-lng-from-russian-shadow-fleet-days-ahead-of-eu-ban/"
             }
           ]
         }
@@ -121,21 +127,20 @@ window.REPORT_DATA = {
       "issues": [
         {
           "countries": [
-            "대만",
             "중국"
           ],
           "category": "정책·규제",
-          "title": "대만, 첨단 반도체의 제3국 경유 수출 단속 강화",
+          "title": "중국 정치국, 산업 현대화·내수 확대 방침 제시",
           "bullets": [
             {
-              "text": "대만 경제부는 첨단 인공지능 서버의 중국 우회 반출 의심 사례를 미국과 함께 조사 중이며 일부 사건은 사법 조사 단계라고 설명",
-              "source": "Taiwan Central News Agency",
-              "url": "https://www.cna.com.tw/news/afe/202612060178.aspx"
+              "text": "중국 공산당 정치국이 2027년 현대 산업체계 구축을 가속하고 보다 적극적인 재정정책을 시행할 방침을 제시",
+              "source": "Reuters",
+              "url": "https://www.marketscreener.com/news/latest/China-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-13713576/"
             },
             {
-              "text": "대만 중앙통신사, 미국 수출통제 개정에 따라 첨단 반도체의 최종 목적지와 최종 사용자가 수출 허가 요건을 좌우한다고 보도",
-              "source": "Taiwan Central News Agency",
-              "url": "https://www.cna.com.tw/news/afe/202612060122.aspx"
+              "text": "미중 정상의 마이애미 회동이 다음 주로 예상되는 가운데 양국 간 관세 휴전은 2027년 1월 10일 만료 예정",
+              "source": "Reuters",
+              "url": "https://www.marketscreener.com/news/latest/China-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-13713576/"
             }
           ]
         },
@@ -144,17 +149,62 @@ window.REPORT_DATA = {
             "일본"
           ],
           "category": "경제동향",
-          "title": "일본은행, 12월 정책금리 1.50% 인상 방침 전달 보도",
+          "title": "일본, 엔화 약세에 미국과 외환 공조 방침 재확인",
           "bullets": [
             {
-              "text": "일본은행이 17~18일 금융정책결정회의에서 정책금리를 1.25%에서 1.50%로 올리는 방침을 정부에 전달했다고 교도통신 보도",
+              "text": "다카이치 사나에 일본 총리가 최근 엔화 약세에 대해 미일 재무당국이 공동 시장개입 뒤 발표한 성명을 토대로 긴밀히 협력할 방침이라고 의회에서 발언",
               "source": "Reuters",
-              "url": "https://www.marketscreener.com/news/boj-has-told-japan-government-it-plans-to-raise-rate-to-1-5-next-week-kyodo-reports-ce7851d2d181f421"
+              "url": "https://new.streetinsider.com/Reuters/Japan,%2BUS%2Bwill%2Bcoordinate%2Bclosely%2Bon%2Brecent%2Byen%2Bfalls,%2BPM%2BTakaichi%2Bsays/27441246.html"
             },
             {
-              "text": "교도통신은 인상이 이뤄지면 정책금리가 1995년 이후 가장 높은 수준에 이르고, 연간 세 차례 인상은 37년 만이 될 것으로 보도",
-              "source": "Kyodo News",
-              "url": "https://kumanichi.com/articles/2065682"
+              "text": "Reuters는 관계자들을 인용해 일본은행이 12월 17~18일 회의에서 정책금리를 1.25%에서 1.50%로 인상할 가능성이 높고 1월 연속 인상에는 신중하다고 보도",
+              "source": "Reuters",
+              "url": "https://www.investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "대만",
+            "중국",
+            "미국"
+          ],
+          "category": "정책·규제",
+          "title": "대만, 첨단 반도체 등 수출통제 확대 검토",
+          "bullets": [
+            {
+              "text": "대만 경제부는 첨단 반도체 등 전략적 첨단기술 제품의 수출통제 확대 방안을 검토하고 관련 업체와 협의 중이라고 발표",
+              "source": "대만 중앙통신사",
+              "url": "https://japan.focustaiwan.tw/economy/202612070003"
+            },
+            {
+              "text": "대만 경제부는 관련 법에 근거해 지난해 11월 작성한 전략적 첨단기술·제품 수출통제 명단을 개정 중이라고 설명",
+              "source": "SBS",
+              "url": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008881530"
+            },
+            {
+              "text": "미 하원 외교위원회와 중국특위 지도부는 엔비디아의 대중국 판매 관련 의혹을 들어 연내 새 수출통제 법안 처리를 촉구",
+              "source": "AP",
+              "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "홍콩"
+          ],
+          "category": "경제동향",
+          "title": "홍콩, AI 관련 전자제품 수요에 수출 증가 및 재정 흑자 전망",
+          "bullets": [
+            {
+              "text": "홍콩 재정사장은 AI 관련 전자제품의 글로벌 수요에 힘입어 3분기 상품 수출이 실질 기준 전년 동기 대비 30.3%, 10월 수출액은 전년 동월 대비 65.6% 증가했다고 설명",
+              "source": "홍콩 정부",
+              "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700297.htm"
+            },
+            {
+              "text": "폴 찬 재정사장은 북부 메트로폴리스 등 대형 사업 지출에도 2026~2027 회계연도 종합재정이 흑자를 기록할 것으로 전망",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377080/hong-kong-track-surplus-despite-capital-account-deficit-paul-chan-says"
             }
           ]
         },
@@ -162,40 +212,41 @@ window.REPORT_DATA = {
           "countries": [
             "일본",
             "한국",
-            "유럽연합"
+            "EU"
           ],
           "category": "정책·규제",
-          "title": "EU 산업촉진법 수정안, 한·일 완성차 우대 제외",
+          "title": "EU 산업가속화법의 유럽산 우대 범위에 한·일 포함 여부 논의",
           "bullets": [
             {
-              "text": "EU 의장국 아일랜드가 제시한 산업촉진법 수정안에서 한국·일본산 완성차가 전기차 우대 대상에서 제외됐다고 닛케이가 보도",
-              "source": "서울경제",
-              "url": "https://en.sedaily.com/world/2026/12/06/france-leads-push-to-exclude-korean-japanese-evs-from-eu"
+              "text": "박정성 통상교섭본부장은 EU 산업가속화법의 유럽산 우대 범위에 한국 등 EU와 자유무역협정을 체결한 국가가 포함되도록 유럽 측과 접촉 중이라고 설명",
+              "source": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207108000003"
             },
             {
-              "text": "수정안은 한국·일본산 자동차 부품을 일정 조건에서 유럽산으로 인정할 여지를 남겼다는 보도",
-              "source": "이투데이",
-              "url": "https://www.etoday.co.kr/news/view/2657302"
+              "text": "박 본부장은 최근 EU 이사회 문안에 부품 관련 일부 조항을 완화하고 한국과 일본을 우대 대상에 포함할 여지를 넓히는 내용이 보여 분석 중이라고 언급",
+              "source": "한국경제",
+              "url": "https://www.hankyung.com/article/202612074329i"
             }
           ]
         },
         {
           "countries": [
-            "홍콩",
-            "중국"
+            "중국",
+            "대만",
+            "한국"
           ],
           "category": "대외교역",
-          "title": "홍콩, 중국 내륙 3개 도시와 교역·투자 협력 확대",
+          "title": "유엔무역개발회의 집계에서 한중·한대만 교역 비중 상승",
           "bullets": [
             {
-              "text": "폴 찬 홍콩 재정사장, 중국 내륙 기업의 홍콩 투자와 고부가가치 사업 유치를 위해 20명 규모의 대표단을 이끌고 중국 본토 방문 예정",
-              "source": "South China Morning Post",
-              "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377022/falling-office-and-shop-vacancies-signal-improving-hong-kong-economy-paul-chan-says"
+              "text": "유엔무역개발회의 집계에서 2025년 10월~2026년 9월 세계 교역 중 한중 교역 비중이 0.41%포인트, 한국·대만 교역 비중이 0.12%포인트 상승",
+              "source": "Kommersant",
+              "url": "https://www.kommersant.ru/doc/9164784"
             },
             {
-              "text": "홍콩과 시안·충칭·청두는 무역·투자와 금융, 혁신 분야 협력 체계를 운영 중이며 세 도시 소재 기업 70여 곳이 홍콩에 상장",
-              "source": "RTHK",
-              "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1880475-20261206.htm"
+              "text": "같은 기간 세계 교역액은 AI 서버 104%, 반도체 59%, 전자제품 49% 증가한 것으로 집계",
+              "source": "Kommersant",
+              "url": "https://www.kommersant.ru/doc/9164784"
             }
           ]
         }
@@ -207,42 +258,21 @@ window.REPORT_DATA = {
       "issues": [
         {
           "countries": [
-            "인도",
-            "미국",
-            "캐나다"
+            "스리랑카",
+            "한국"
           ],
-          "category": "대외교역",
-          "title": "인도, 미·인도 무역협정 1단계 조기 타결 기대",
+          "category": "국제·외교",
+          "title": "주스리랑카 한국대사, 한국 기업의 현지 투자 확대 요청",
           "bullets": [
             {
-              "text": "고얄 인도 상공장관, 양국 수석 협상대표가 뉴델리에서 최근 사흘간 논의했으며 미·인도 양자무역협정 1단계의 조기 타결을 기대한다고 발언",
-              "source": "Moneycontrol",
-              "url": "https://www.moneycontrol.com/news/business/india-us-trade-deal-soon-dairy-stays-off-the-table-in-canada-pact-piyush-goyal-on-two-key-trade-negotiations-14097154.html"
+              "text": "김윤정 주스리랑카 한국대사는 스리랑카·한국 경제협의회 총회에서 한국 기업에 현지 투자와 사업 활동 확대를 요청",
+              "source": "EconomyNext",
+              "url": "https://economynext.com/south-korea-urges-renewed-investment-in-sri-lanka-as-bilateral-trade-hits-337mn-292185/"
             },
             {
-              "text": "고얄 장관, 캐나다와의 자유무역협정 협상에서도 인도 낙농업과 농업계의 이해를 보호할 방침이라고 설명",
-              "source": "Moneycontrol",
-              "url": "https://www.moneycontrol.com/news/business/india-us-trade-deal-soon-dairy-stays-off-the-table-in-canada-pact-piyush-goyal-on-two-key-trade-negotiations-14097154.html"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "인도",
-            "중국"
-          ],
-          "category": "정책·규제",
-          "title": "인도, 중국산 고무·승화전사지에 반덤핑관세 권고",
-          "bullets": [
-            {
-              "text": "인도 무역구제총국이 중국산 할로겐화 부틸고무와 승화전사지 수입에 5년간 반덤핑관세를 적용할 것을 권고",
-              "source": "Press Trust of India",
-              "url": "https://www.business-standard.com/amp/industry/news/commerce-ministry-recommends-5-yr-anti-dumping-duty-on-2-chinese-products-126120600239_1.html"
-            },
-            {
-              "text": "인도 무역구제총국은 공개 업계 자료를 토대로 고무 관세가 인도 타이어 업계 원가에 미치는 영향이 0.3% 미만으로 추산된다고 설명",
-              "source": "The Financial Express",
-              "url": "https://www.financialexpress.com/policy/economy-india-proposes-duties-on-chinese-rubber-paper-imports-how-it-will-impact-producers-buyers-4402696/lite/"
+              "text": "김 대사는 2025년 양국 교역액을 약 3억3,700만 달러로 집계하고 2027년 수교 50주년을 앞두고 교역 확대 여지가 있다고 언급",
+              "source": "EconomyNext",
+              "url": "https://economynext.com/south-korea-urges-renewed-investment-in-sri-lanka-as-bilateral-trade-hits-337mn-292185/"
             }
           ]
         },
@@ -250,18 +280,18 @@ window.REPORT_DATA = {
           "countries": [
             "파키스탄"
           ],
-          "category": "산업동향",
-          "title": "파키스탄 레코디크 광산의 핵심광물 개발 차질",
+          "category": "정책·규제",
+          "title": "파키스탄 전력장관, 산업용 전기요금 추가 인하 전망",
           "bullets": [
             {
-              "text": "배릭은 파키스탄 당국과 남은 직원의 안전을 확보하는 데 협력 중이며, 사망자 8명은 배릭 직원과 계약업체 인력이라고 발표",
-              "source": "AP",
-              "url": "https://apnews.com/article/pakistan-canadian-mining-suspended-operations-hostages-balochistan-393310f09bc2832fe97034adbdd437a1"
+              "text": "아와이스 레가리 파키스탄 에너지장관은 산업용 전기요금이 향후 2~3개월 내 kWh당 11.7센트에서 9센트로 내려갈 것으로 전망",
+              "source": "UrduPoint",
+              "url": "https://www.urdupoint.com/en/pakistan/owais-leghari-project-delays-power-costs-2306145.html"
             },
             {
-              "text": "아랍뉴스는 레코디크가 생산 개시 전 단계이며 배릭이 공개한 추정 매장량이 구리 1,460만 톤, 금 2,600만 온스라고 보도",
-              "source": "Arab News",
-              "url": "https://www.arabnews.pk/pakistan/barrick-suspends-pakistan-gold-copper-mine-operations-after-attack-kills-eight-3009148"
+              "text": "레가리 장관은 양자 전력 거래 제도를 통해 대규모 수요처가 발전소에서 전력을 직접 구매할 수 있도록 할 방침이라고 설명",
+              "source": "UrduPoint",
+              "url": "https://www.urdupoint.com/en/pakistan/owais-leghari-project-delays-power-costs-2306145.html"
             }
           ]
         }
@@ -274,101 +304,99 @@ window.REPORT_DATA = {
         {
           "countries": [
             "아세안",
-            "싱가포르",
             "한국"
           ],
           "category": "대외교역",
-          "title": "한·아세안 FTA 개선 3차 공식협상 부산 개최",
+          "title": "한·아세안 FTA 개선 제3차 공식협상",
           "bullets": [
             {
-              "text": "산업통상부는 한·아세안 자유무역협정 개선 3차 공식협상을 7~10일 부산에서 개최한다고 발표",
-              "source": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261206027700003"
+              "text": "산업통상부는 한·아세안 FTA 개선 제3차 공식협상을 7일부터 10일까지 부산에서 개최한다고 발표",
+              "source": "헤럴드경제",
+              "url": "https://biz.heraldcorp.com/article/10960652"
             },
             {
-              "text": "양측은 디지털, 에너지·원자재, 공급망, 지식재산권 등 13개 분과에서 협정 문안을 논의할 예정",
-              "source": "뉴시스",
-              "url": "https://www.newsis.com/view/NISX20261205_0003896907"
+              "text": "양측은 1·2차 협상 결과를 바탕으로 디지털무역, 에너지·원자재, 공급망, 지식재산권 등 13개 작업반에서 협정문 문안을 협의할 예정",
+              "source": "아시아경제",
+              "url": "https://view.asiae.co.kr/en/article/2026120708374937431"
             }
           ]
         },
         {
           "countries": [
             "베트남",
-            "필리핀",
-            "한국"
+            "체코"
           ],
-          "category": "산업동향",
-          "title": "베트남, 한국 반도체 수출에서 14.2% 차지",
+          "category": "대외교역",
+          "title": "베트남·체코 정상, 2030년 교역 50억 달러 목표",
           "bullets": [
             {
-              "text": "산업연구원 분석을 인용한 베트남플러스 보도에 따르면 2025년 한국의 대베트남 반도체 수출은 246억 달러로 전체 반도체 수출의 14.2%",
-              "source": "VietnamPlus",
-              "url": "https://www.vietnamplus.vn/viet-nam-tro-thanh-cu-diem-quan-trong-trong-chuoi-cung-ung-ban-dan-han-quoc-post1152711.amp"
+              "text": "레 민 흥 베트남 총리와 안드레이 바비시 체코 총리는 하노이 회담에서 2030년까지 양국 교역액을 50억 달러로 확대하는 데 합의",
+              "source": "베트남의 소리",
+              "url": "https://english.vov.vn/en/politics/diplomacy/vietnam-czech-republic-to-leverage-eu-and-asean-gateway-roles-target-us5bln-in-trade-post1356332.vov"
             },
             {
-              "text": "2025년 한국의 메모리반도체 수출액은 베트남 113억 달러, 필리핀 18억 달러로 베트남이 필리핀의 6배 이상",
-              "source": "아주경제",
-              "url": "https://www.ajunews.com/view/20261206094637078"
+              "text": "양국은 베트남·EU FTA 이행을 촉진하고 인공지능·반도체와 청정에너지·광물 개발 등에서 공동 연구와 투자 협력을 확대할 방침",
+              "source": "베트남 정부",
+              "url": "https://en.baochinhphu.vn/viet-nam-czech-target-us5-bln-in-bilateral-trade-111261207141804956.htm"
             }
           ]
         },
         {
           "countries": [
-            "말레이시아",
-            "미국"
+            "말레이시아"
           ],
           "category": "정책·규제",
-          "title": "말레이시아, 미국 반도체 수출통제의 산업 영향 점검",
+          "title": "말레이시아, 승인 데이터센터 60곳 이행 정기 점검",
           "bullets": [
             {
-              "text": "안와르 총리, 무역·산업 및 재무 담당 장관들에게 반도체 제조업체와 협의해 미국의 수출통제 영향을 평가하도록 지시",
-              "source": "The Star",
-              "url": "https://www.thestar.com.my/news/nation/2026/12/06/anwar-wants-ministers-to-assess-impact-of-us-chip-restrictions"
+              "text": "심쯔친 말레이시아 투자통상산업부 차관은 10월까지 데이터센터 태스크포스가 사업 60건을 승인했으며 투자개발청이 이행 상황을 6개월마다 점검한다고 의회에서 설명",
+              "source": "Bernama",
+              "url": "https://web26.bernama.com/radio/news.php?id=2644800"
             },
             {
-              "text": "말레이시아 경제부 장관, 반도체 공급 제한 속에 투자 유치처를 다변화하겠다는 입장",
-              "source": "The Star",
-              "url": "https://www.thestar.com.my/news/nation/2026/12/06/malaysia-to-diversify-investment-sources-amid-potential-us-chip-curbs-says-akmal"
+              "text": "대부분의 승인 사업이 건설 중인 만큼 전력과 용수 사용 효율 목표 충족 여부는 각 시설의 가동 이후 평가할 방침",
+              "source": "Bernama",
+              "url": "https://web26.bernama.com/radio/news.php?id=2644800"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "필리핀",
+            "중국"
+          ],
+          "category": "국제·외교",
+          "title": "필리핀, 남중국해 해경선 대치에 중국에 외교 항의",
+          "bullets": [
+            {
+              "text": "필리핀 외교부는 남중국해에서 중국 해경이 필리핀 해경선에 물대포를 사용한 사건에 대해 중국에 외교 항의를 제기했다고 발표",
+              "source": "AP",
+              "url": "https://apnews.com/article/south-china-sea-philippines-coast-guard-us-334856ac8c7ea6da778720b4235db90d"
+            },
+            {
+              "text": "마닐라는 중국 선박이 필리핀 배타적경제수역에서 허가 없이 해양과학조사를 했다고 밝혔으며, 미국은 중국 해경의 행위가 해상 인명 안전을 위협한다고 비판",
+              "source": "AP",
+              "url": "https://apnews.com/article/south-china-sea-philippines-coast-guard-us-334856ac8c7ea6da778720b4235db90d"
             }
           ]
         },
         {
           "countries": [
             "싱가포르",
-            "오만"
+            "UAE"
           ],
-          "category": "국제·외교",
-          "title": "싱가포르·오만, 외교 대표 격상 및 디지털·항만 협력",
+          "category": "산업동향",
+          "title": "아부다비 국영 석유사, 싱가포르 공급 확대 여력 제시",
           "bullets": [
             {
-              "text": "타르만 샨무가라트남 싱가포르 대통령의 오만 국빈 방문을 계기로 양국이 상주 대사를 두기로 합의",
-              "source": "Channel NewsAsia",
-              "url": "https://www.channelnewsasia.com/singapore/singapore-oman-upgrade-diplomatic-ties-resident-ambassadors-president-tharman-6607761"
+              "text": "아부다비 국영 석유사 ADNOC는 싱가포르에 원유·가스 공급을 확대할 여력이 있으며 2027년까지 원유 생산능력을 하루 485만 배럴에서 500만 배럴로 높일 계획이라고 설명",
+              "source": "The Straits Times",
+              "url": "https://www.straitstimes.com/business/abu-dhabi-owned-energy-giant-says-it-plans-to-supply-more-crude-oil-and-gas-to-singapore-ceo"
             },
             {
-              "text": "양국 정상은 디지털경제 협력 로드맵과 해상운송·항만, 교역 증진, 경제특구 등 분야의 양해각서 교환에 참석",
-              "source": "Times of Oman",
-              "url": "https://m.timesofoman.com/article/179999-hm-the-sultan-and-president-of-singapore-preside-over-exchange-of-documents"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "필리핀"
-          ],
-          "category": "경제동향",
-          "title": "필리핀 중앙은행, 물가 목표 범위 재검토",
-          "bullets": [
-            {
-              "text": "엘리 레몰로나 필리핀 중앙은행 총재, 공급 충격이 이어지는 가운데 현행 2~4% 물가 목표의 적정성을 다시 검토할 방침",
-              "source": "The Philippine Star",
-              "url": "https://qa.philstar.com/business/2026/12/07/2575014/bsp-revisit-inflation-target-amid-persistent-price-pressures"
-            },
-            {
-              "text": "11월 소비자물가 상승률은 10월 7.8%에서 7.4%로 둔화했으며 근원물가 상승률은 5.4%",
-              "source": "The Philippine Star",
-              "url": "https://qa.philstar.com/business/2026/12/07/2575014/bsp-revisit-inflation-target-amid-persistent-price-pressures"
+              "text": "유엔 무역통계에 따르면 2025년 UAE는 싱가포르 원유 수입의 40% 이상을 차지한 최대 공급국",
+              "source": "The Straits Times",
+              "url": "https://www.straitstimes.com/business/abu-dhabi-owned-energy-giant-says-it-plans-to-supply-more-crude-oil-and-gas-to-singapore-ceo"
             }
           ]
         }
@@ -381,110 +409,98 @@ window.REPORT_DATA = {
         {
           "countries": [
             "이란",
-            "카타르",
             "미국"
           ],
           "category": "중동정세",
-          "title": "이란의 호르무즈 재개방 제안과 카타르 중재",
+          "title": "이란, 미국 제재 효과 부인 및 호르무즈 선박 피해 발표",
           "bullets": [
             {
-              "text": "하티브자데 이란 외교차관, 카타르와 파키스탄 중재로 이틀 안에 적대행위 중단·봉쇄 해제·호르무즈 재개방에 이르는 안을 전달했으며 미국의 구체적 답변을 기다리는 중이라고 발언",
-              "source": "ISNA",
-              "url": "https://www.bultanews.com/fa/news/898772/%D8%AE%D8%B7%DB%8C%D8%A8-%D8%B2%D8%A7%D8%AF%D9%87-%D8%B7%D8%B1%D8%AD-2-%D8%B1%D9%88%D8%B2%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D8%B1%D9%88%DB%8C-%D9%85%DB%8C%D8%B2-%D8%A7%D8%B3%D8%AA-%D9%86%D9%88%D8%A8%D8%AA-%D8%A7%D9%82%D8%AF%D8%A7%D9%85-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D8%B3%D8%AA"
+              "text": "에스마일 바가이 이란 외무부 대변인은 미국의 추가 제재가 전쟁 종식을 위한 협상 지렛대를 높여주지 못할 것이라고 주장",
+              "source": "AFP",
+              "url": "https://www.arabnews.com/middle-east/iran-says-us-sanctions-wont-raise-diplomatic-leverage-3015539"
             },
             {
-              "text": "카타르 총리 고문 알안사리, 밴스 미국 부통령이 백악관에서 카타르·UAE 당국자들과 만난 뒤에도 종전 문제 협의를 이어가고 있다고 설명",
+              "text": "이란 혁명수비대는 호르무즈 해협에서 유조선 3척이 기뢰에 부딪혀 화재가 발생했다고 발표",
               "source": "AP",
-              "url": "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50"
+              "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91"
             },
             {
-              "text": "랫클리프 미국 중앙정보국장, 미국의 대이란 경제 제재와 이란 석유·항만 봉쇄를 통한 압박 지속 입장",
+              "text": "영국 해사무역기구(UKMTO)는 별도로 해협을 통과하던 선박 2척이 미확인 발사체에 맞았다고 보고했으며 이란 측 발표와 같은 사건인지는 미확인",
               "source": "AP",
-              "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "카타르",
-            "UAE"
-          ],
-          "category": "중동정세",
-          "title": "카타르 LNG 증설 일정과 동북아 현물가격 하락",
-          "bullets": [
-            {
-              "text": "카타르에너지는 노스필드 이스트 첫 LNG 생산설비를 2027년 상반기에 가동하고, 같은 해 안에 추가 설비 3기를 가동할 계획",
-              "source": "Arab News",
-              "url": "https://www.arabnews.com/energy/qatar-to-begin-lng-production-from-north-field-east-expansion-in-h1-2027-3015425"
-            },
-            {
-              "text": "알카비 카타르 에너지 담당 국무장관, 호르무즈 해상 운송 제한에 따른 특수 장비 반입 차질로 노스필드 사우스·웨스트 사업이 지연될 전망이라고 설명",
-              "source": "Arab News",
-              "url": "https://www.arabnews.com/energy/qatar-to-begin-lng-production-from-north-field-east-expansion-in-h1-2027-3015425"
-            },
-            {
-              "text": "카타르·UAE 수출 회복과 동북아 수요 둔화가 겹치면서 동북아 1월 인도분 LNG 현물가격은 백만 BTU당 28.40달러에서 27.00달러로 하락",
-              "source": "The Peninsula",
-              "url": "https://thepeninsulaqatar.com/article/06/12/2026/oil-falls-after-us-employment-declines-crude-inventories-build"
+              "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91"
             }
           ]
         },
         {
           "countries": [
             "사우디",
-            "예멘"
+            "이라크",
+            "오만",
+            "UAE",
+            "러시아"
           ],
           "category": "중동정세",
-          "title": "사우디 리야드 도심 피격과 홍해 해상운송 긴장",
+          "title": "아시아향 원유 가격 조정과 OPEC+ 쿼터 유지 전망",
           "bullets": [
             {
-              "text": "후티가 리야드 파이살리아 타워를 공격했으며 사우디 민방위 당국은 피해가 제한적이고 부상자는 없다고 발표",
-              "source": "AP",
-              "url": "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da"
+              "text": "Reuters가 확인한 가격표에 따르면 사우디 아람코는 아시아향 1월 인도 원유 가격을 전월보다 배럴당 1달러 인하해 적어도 2003년 이후 최저 수준으로 조정",
+              "source": "Reuters",
+              "url": "https://www.marketscreener.com/news/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-ce7851d2d081f020"
             },
             {
-              "text": "AP는 후티와 사우디 주도 연합군의 충돌이 여름 이후 격화했으며 홍해 국제 해운 항로에 위협이 이어지고 있다고 보도",
-              "source": "AP",
-              "url": "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da"
+              "text": "알렉산드르 노바크 러시아 부총리는 OPEC+가 현행 원유 생산 쿼터를 2027년에도 유지할 것이라고 자국 언론에 설명",
+              "source": "Reuters",
+              "url": "https://www.marketscreener.com/news/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-ce7851d2d081f020"
+            },
+            {
+              "text": "이라크 국영 석유판매사 SOMO는 오만 소하르와 UAE 푸자이라 앞바다에서 선박 간 이적하는 12월 선적 바스라산 원유의 할인 폭을 축소",
+              "source": "Reuters",
+              "url": "https://www.marketscreener.com/news/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-ce7851d2d081f020"
             }
           ]
         },
         {
           "countries": [
-            "UAE"
+            "오만",
+            "한국"
           ],
-          "category": "정책·규제",
-          "title": "두바이 제벨알리항, 해상 화물정보 사전제출 시스템 도입",
+          "category": "중동정세",
+          "title": "한·오만 경제협력위, 원유·가스 및 대체 물류 협력 확대",
           "bullets": [
             {
-              "text": "두바이 세관은 제벨알리항에 11월 4일부터 해상 화물 사전정보 시스템을 적용해 선박 도착 전 화물정보를 전자 제출하도록 했다고 발표",
-              "source": "Emirates News Agency",
-              "url": "https://www.wam.ae/en/article/c3m632q-dubai-customs-introduces-advance-cargo-information"
+              "text": "양국이 무스카트에서 제6차 경제협력위원회를 열고 경제협력 양해각서를 체결했으며, 오만투자청과 한국해외인프라도시개발지원공사 간 공동 투자 플랫폼을 논의",
+              "source": "Oman Observer",
+              "url": "https://www.omanobserver.om/article/1200796/business/oman-south-korea-deepen-strategic-economic-ties"
             },
             {
-              "text": "두바이 세관은 사전 심사로 통관 지연을 줄이고 선사와 무역업체가 운송 일정을 미리 조율하도록 지원한다는 방침",
-              "source": "Dubai Eye",
-              "url": "https://www.dubaieye1038.com/news/local/dubai-customs-introduces-advance-cargo-information-system-at-jebel-ali-port/"
+              "text": "한국의 1~10월 오만산 원유 도입량은 지난해 연간 도입량의 5.7배였으며, 양국은 원유·가스의 안정적 공급을 위한 협력 강화에 합의",
+              "source": "한국일보",
+              "url": "https://www.hankookilbo.com/news/article/A2026120714210001356"
+            },
+            {
+              "text": "양국은 해운협정 체결 논의를 시작하기로 했으며 김정관 산업통상부 장관은 두큼항의 적체와 하역 지연 문제 해결을 오만 측에 요청",
+              "source": "아주경제",
+              "url": "https://m.ajupress.com/view/20261207160470229"
             }
           ]
         },
         {
           "countries": [
-            "튀르키예",
-            "시리아"
+            "카타르",
+            "이란"
           ],
           "category": "중동정세",
-          "title": "튀르키예·시리아, 알레포로 이어지는 500MW 송전선 개통",
+          "title": "카타르, 노스필드 남부·서부 LNG 증설 지연",
           "bullets": [
             {
-              "text": "튀르키예와 시리아 에너지 장관이 알레포에서 국경을 잇는 500MW 송전선 개통식에 참석",
-              "source": "Daily Sabah",
-              "url": "https://www.dailysabah.com/business/energy/new-turkiye-syria-power-line-targets-uninterrupted-electricity-in-aleppo"
+              "text": "사드 알카비 카타르 에너지장관은 호르무즈 해협 운송 차질로 필수 장비를 반입하지 못해 카타르에너지의 노스필드 남부와 서부 증설 공정이 지연될 것이라고 설명",
+              "source": "Baird Maritime",
+              "url": "https://www.bairdmaritime.com/shipping/tankers/gas/strait-of-hormuz-shipping-issues-delay-qatar-gas-expansion-work"
             },
             {
-              "text": "신규 송전선은 시리아 알레포 변전소와 튀르키예 비레지크 변전소를 연결해 시리아의 전력 수입을 지원",
-              "source": "Arab News",
-              "url": "https://www.arabnews.com/middle-east/turkiye-and-syria-launch-500mw-electricity-project-for-economic-recovery-3015467"
+              "text": "노스필드 동부는 2027년 상반기 생산 개시를 예상하고 있으며, 3월에 피격된 기존 LNG 생산설비 2기의 완전 복구 시점은 2029년 중·후반으로 전망",
+              "source": "Baird Maritime",
+              "url": "https://www.bairdmaritime.com/shipping/tankers/gas/strait-of-hormuz-shipping-issues-delay-qatar-gas-expansion-work"
             }
           ]
         },
@@ -492,63 +508,52 @@ window.REPORT_DATA = {
           "countries": [
             "이스라엘"
           ],
-          "category": "국제·외교",
-          "title": "이스라엘 아이젠코트, 새 내각 구성 발표",
+          "category": "중동정세",
+          "title": "이스라엘 의회, 아이젠코트 연립내각 인준 표결 예정",
           "bullets": [
             {
-              "text": "가디 아이젠코트, 새 정부 구성을 마쳤으며 의회 승인을 받을 예정이라고 발표",
+              "text": "이스라엘 의회가 가디 아이젠코트 야권 지도자가 구성한 내각을 승인할지 7일 이내에 표결할 예정",
               "source": "AP",
-              "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"
+              "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91"
             },
             {
-              "text": "TIME은 초정통파 정당과의 협상 타결 없이 소수정부 구성을 추진한 아이젠코트의 취임에는 의회 신임표결이 필요하다고 보도",
-              "source": "TIME",
-              "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
+              "text": "아이젠코트는 가자지구와 레바논에서 진행 중인 군사작전을 지지하며 팔레스타인 국가 수립에 반대하는 입장",
+              "source": "AP",
+              "url": "https://apnews.com/article/israel-election-eisenkot-biography-netanyahu-68b581f88e1b2b9dbbffbb88925bebe6"
             }
           ]
         },
         {
           "countries": [
-            "이집트"
+            "남아프리카공화국",
+            "미국"
           ],
-          "category": "경제동향",
-          "title": "이집트, 2027~2030년 경제전환 계획과 가스 수급 점검",
+          "category": "국제·외교",
+          "title": "미국, 플로리다 G20 정상회의에 남아공 정부 대표단 배제",
           "bullets": [
             {
-              "text": "엘시시 대통령 주재 회의에서 수출 증대와 민간 주도 성장을 담은 2027~2030년 국가경제전환계획 최종안을 점검하고 12월 12일 세부 내용 발표를 준비",
-              "source": "이집트 대통령실",
-              "url": "https://www.presidency.eg/en/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/news06122026-1/"
+              "text": "미국 행정부가 다음 주 플로리다에서 열리는 G20 정상회의에 시릴 라마포사 남아공 대통령과 정부 관계자의 참석을 배제",
+              "source": "AP",
+              "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43"
             },
             {
-              "text": "석유부는 2027년 국내 천연가스·원유 수요 충당 방안을 보고하고 기존 공급 계약과 신규 다년 계약 협상을 병행할 방침",
-              "source": "이집트 대통령실",
-              "url": "https://www.presidency.eg/en/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/news06122026-1/"
+              "text": "미국은 지난 11월 남아공의 아프리카성장기회법(AGOA) 무역특혜 참여 중단도 발표",
+              "source": "AP",
+              "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43"
             }
           ]
         }
       ]
     }
   ],
-  "reports": [
-    {
-      "org": "대외경제정책연구원(KIEP)",
-      "title": "미·이란 전쟁 장기화에 따른 아시아·태평양 주요국의 원유·석유제품 도입 변화와 시사점",
-      "date": "2026-12-03",
-      "department": "mea",
-      "countries": [
-        "이란",
-        "사우디",
-        "UAE",
-        "오만"
-      ],
-      "url": "https://www.kiep.go.kr/galleryDownload.es?bid=0003&list_no=12722&seq=1#page=1"
-    }
-  ],
+  "reports": [],
   "notes": [
-    "원문 URL 미확인: Reuters·BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
-    "원문 URL 미확인: Kyodo News·日銀、１・５％に今月利上げへ　物価抑制、３７年ぶり年３回",
-    "원문 URL 미확인: Press Trust of India·Commerce ministry recommends 5 yr anti-dumping duty on 2 Chinese products",
-    "원문 URL 미확인: ISNA·하티브자데 차관의 이틀 내 적대행위 중단·호르무즈 재개방 제안 보도",
-    "Kommersant·RBC의 최근 48시간 한국 관련 보도 중 통상과 직접 관련된 기사 미확인"
+    "원문 URL 미확인: Reuters·Oil settles down almost 2% on mixed supply outlook",
+    "원문 URL 미확인: Reuters·China pledges to modernise factories as US trade truce nears expiry",
+    "원문 URL 미확인: Reuters·Japan, US will coordinate closely on recent yen falls, PM Takaichi says",
+    "원문 URL 미확인: Reuters·BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
+    "원문 URL 미확인: AFP·Iran says US sanctions won’t raise diplomatic leverage",
+    "Kommersant·RBC 48시간 검색에서 한·러 양자 통상 보도 미확인",
+    "한국무역협회 12월 4일·7일 발간물의 공식 PDF 미확인"
   ]
 };
