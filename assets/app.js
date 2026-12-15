@@ -40,7 +40,8 @@
   const bullets=items=>`<ul>${items.map(b=>`<li class="bullet">${esc(b.text)} ${source(b)}</li>`).join('')}</ul>`;
   function issueHTML(i){return `<article class="issue"><div class="meta">[${esc(i.countries.join(', '))}, <span class="badge cat-${CATEGORIES.indexOf(i.category)}">${esc(i.category)}</span>]</div><h3>${esc(i.title)}</h3>${bullets(i.bullets)}</article>`;}
   const personnelTitle='국가별 주요 인사 변동';
-  const noPersonnel='최근 30일 내 확인된 주요 인사 변동 없음';
+  const personnelPeriod=()=>data.date>='2026-12-16'?'최근 7일':'최근 30일';
+  const noPersonnel=()=>`${personnelPeriod()} 내 확인된 주요 인사 변동 없음`;
   const shortDate=date=>date.split('-').slice(1).map(Number).join('/');
   function personnelGroups(){
     const dept=DEPARTMENTS.find(d=>d.id===prefs.department);
@@ -66,12 +67,12 @@
           <div><strong>${esc(item.position)}</strong> <span class="badge">${esc(item.change)}</span>
           ${esc(item.person)} ${source(item)}${item.note?`<div class="muted">${esc(item.note)}</div>`:''}</div>
         </li>`).join('')}</ul></article>`).join('');
-    return `<section class="card personnel"><h2>${personnelTitle}${groups?'<small>최근 30일</small>':''}</h2>${groups||`<p class="muted">${noPersonnel}</p>`}</section>`;
+    return `<section class="card personnel"><h2>${personnelTitle}${groups?`<small>${personnelPeriod()}</small>`:''}</h2>${groups||`<p class="muted">${noPersonnel()}</p>`}</section>`;
   }
   function personnelText(){
     if(!Array.isArray(data.personnelChanges))return [];
     const lines=[personnelTitle];
-    if(!data.personnelChanges.length)lines.push(noPersonnel);
+    if(!data.personnelChanges.length)lines.push(noPersonnel());
     for(const [country,items] of personnelGroups()){
       lines.push(`[${country}]`);
       for(const item of items)lines.push(`ㅇ ${shortDate(item.date)} ${item.position} ${item.change} · ${item.person} (${item.source})${item.note?' — '+item.note:''}`);

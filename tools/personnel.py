@@ -21,7 +21,8 @@ def merge_personnel_changes(report_date, new_items, archive_dir):
         raise ValueError('personnelChanges: 배열이어야 합니다.')
     previous = max((p for p in archive_dir.glob('????-??-??.json') if p.stem < report_date),
                    default=None)
-    cutoff = (date.fromisoformat(report_date) - timedelta(days=30)).isoformat()
+    retention_days = 7 if report_date >= '2026-12-16' else 30
+    cutoff = (date.fromisoformat(report_date) - timedelta(days=retention_days)).isoformat()
     unique = {}
     if previous:
         archived = json.loads(previous.read_text(encoding='utf-8'))
