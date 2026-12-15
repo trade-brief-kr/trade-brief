@@ -6,7 +6,7 @@ Usage:
                                  [--check-links] [--strict-links] [--no-network]
                                  [--grace-hours 1]
 
-What it does (nothing is invented, items are only removed):
+What it does:
   1. Parses JSON; requires report.date == today (KST).
   2. Every bullet (topIssues + departments) must have source, http(s) url and
      publishedAt (ISO 8601 with offset). Missing/unparseable date -> removed.
@@ -23,8 +23,8 @@ What it does (nothing is invented, items are only removed):
      cis, neasia, india, asean, mea. Reports must be dated within 4 days
      (reachable check only when --check-links).
   6. topIssues: first 5 surviving items; fewer than 5 -> fail.
-  7. Schema check with build_report_js.validate. publishedAt is removed from the
-     output so data/report.json keeps the existing format.
+  7. Strip publishedAt from news bullets only. Merge personnel changes from the
+     previous archive without link checks, then validate the output schema.
 Output is written only on success; on failure a *.rejected.json is written next
 to --output for inspection.
 Quality warnings (cis 중앙아·코카서스·몽골 0건, asean 3건·3개국 미만) are logged in
@@ -41,7 +41,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_report_js import validate  # noqa: E402
+from build_report_js import ROOT, validate  # noqa: E402
+from personnel import merge_personnel_changes  # noqa: E402
 
 KST = timezone(timedelta(hours=9))
 DEPTS = [('cis', '통상협력총괄과'), ('neasia', '동북아통상과'), ('india', '인도통상협력과'),
@@ -371,8 +372,10 @@ def main(argv):
     if len(tops) < 5:
         return finish(13, f'검증된 Global Top Issues {len(tops)}개(5개 미만)', report)
     try:
+        report['personnelChanges'] = merge_personnel_changes(
+            report['date'], report.get('personnelChanges', []), ROOT / 'data/archive')
         validate(report)
-    except (ValueError, TypeError, KeyError) as e:
+    except (OSError, ValueError, TypeError, KeyError) as e:
         return finish(13, f'스키마 오류: {e}', report)
     tmp = out_path.with_name(out_path.name + '.tmp')
     tmp.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

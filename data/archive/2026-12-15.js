@@ -31,6 +31,106 @@ window.REPORT_ARCHIVE["2026-12-15"] = {
       "altUrl": "https://in.marketscreener.com/news/us-and-india-sign-trade-deal-ce7850dedd8dfe20"
     }
   ],
+  "personnelChanges": [
+    {
+      "date": "2026-12-10",
+      "country": "이스라엘",
+      "position": "총리",
+      "change": "교체",
+      "person": "가디 아이젠코트(Gadi Eisenkot)",
+      "note": "크네세트 신임 투표를 거쳐 베냐민 네타냐후 총리의 후임으로 취임",
+      "source": "AP",
+      "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa"
+    },
+    {
+      "date": "2026-12-10",
+      "country": "이스라엘",
+      "position": "부총리 겸 공공안전부 장관",
+      "change": "임명",
+      "person": "야이르 골란(Yair Golan)",
+      "source": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/meet-the-25-ministers-in-gadi-eisenkots-emerging-government/"
+    },
+    {
+      "date": "2026-12-10",
+      "country": "이스라엘",
+      "position": "부총리 겸 총리실 장관",
+      "change": "임명",
+      "person": "요람 코헨(Yoram Cohen)",
+      "source": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/meet-the-25-ministers-in-gadi-eisenkots-emerging-government/"
+    },
+    {
+      "date": "2026-12-10",
+      "country": "이스라엘",
+      "position": "재무부 장관",
+      "change": "임명",
+      "person": "리란 아비사르 벤 호린(Liran Avisar Ben Horin)",
+      "source": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/meet-the-25-ministers-in-gadi-eisenkots-emerging-government/"
+    },
+    {
+      "date": "2026-12-10",
+      "country": "이스라엘",
+      "position": "경제부 장관",
+      "change": "임명",
+      "person": "샤울 메리도르(Shaul Meridor)",
+      "note": "전 재무부 예산국장",
+      "source": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/meet-the-25-ministers-in-gadi-eisenkots-emerging-government/"
+    },
+    {
+      "date": "2026-12-04",
+      "country": "리비아",
+      "position": "주리비아 한국대사",
+      "change": "임명",
+      "person": "구태훈",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204024500504"
+    },
+    {
+      "date": "2026-12-03",
+      "country": "카자흐스탄",
+      "position": "제1부총리",
+      "change": "해임",
+      "person": "누를릐벡 날리바예프(Nurlybek Nalibayev)",
+      "note": "같은 날 아스타나 시장에 임명, 제1부총리 후임 미발표(공석)",
+      "source": "Qazinform",
+      "url": "https://qazinform.com/news/tokayev-signs-decree-relieving-nurlybek-nalibayev-as-kazakhstans-first-deputy-prime-minister-fa7e11",
+      "altUrl": "https://exclusive.kz/posle-uhoda-nalibaeva-v-pravitelstve-kazahstana-ischez-pervyj-vice-premer/"
+    },
+    {
+      "date": "2026-12-03",
+      "country": "카자흐스탄",
+      "position": "부총리 겸 산업건설부 장관",
+      "change": "임명",
+      "person": "예르마간벳 불렉파예프(Yermaganbet Bulekpayev)",
+      "note": "전 카라간다주 주지사, 전임 예르사인 나가스파예프(Yersain Nagaspayev)는 KTZ 사장으로 이동",
+      "source": "카자흐스탄 산업건설부",
+      "url": "https://www.gov.kz/org/mps/press/news/details/1341593?lang=ru",
+      "altUrl": "https://www.ratel.kz/asiope/nurlybek_nalibaev_ushel_iz_pravitelstva_ermaganbet_bulekpaev_stal_vitse_premerom"
+    },
+    {
+      "date": "2026-12-02",
+      "country": "카자흐스탄",
+      "position": "무역통합부 차관",
+      "change": "해임",
+      "person": "아셋 누수포프(Aset Nusupov)",
+      "source": "카자흐스탄 총리실",
+      "url": "https://primeminister.kz/ru/hrpolitic/appointments"
+    },
+    {
+      "date": "2026-11-19",
+      "country": "몽골",
+      "position": "대통령",
+      "change": "사임",
+      "person": "오흐나 후렐수흐(Khurelsukh Ukhnaa)",
+      "note": "의회가 사임을 승인해 즉시 발효, 국회의장이 대통령 권한대행",
+      "source": "AP",
+      "url": "https://apnews.com/article/mongolia-president-resignation-corruption-accusation-226d15f2b1421c00b37266f49cef46f7",
+      "altUrl": "https://www.washingtonpost.com/world/2026/11/19/mongolia-president-resignation-corruption-accusation/dfef1f50-e3fd-11f1-a99e-b3e3805c6b8b_story.html"
+    }
+  ],
   "departments": [
     {
       "id": "cis",

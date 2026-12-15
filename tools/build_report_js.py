@@ -6,6 +6,11 @@ from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import urlparse
 
+if __package__:
+    from .personnel import change_key
+else:
+    from personnel import change_key
+
 ROOT = Path(__file__).resolve().parent.parent
 DEPARTMENTS = {'cis', 'neasia', 'india', 'asean', 'mea'}
 CATEGORIES = {'국제·외교', '정책·규제', '경제동향', '산업동향', '대외교역', '중동정세'}
@@ -60,6 +65,29 @@ def countries(value, path):
         string(country, f'{path}[{i}]')
 
 
+def personnel_changes(items):
+    array(items, 'personnelChanges')
+    seen = set()
+    for i, item in enumerate(items):
+        path = f'personnelChanges[{i}]'
+        obj(item, path)
+        day(item.get('date'), path + '.date')
+        for field in ('country', 'position', 'change', 'person', 'source', 'url'):
+            string(item.get(field), f'{path}.{field}')
+        require(item['change'] in ('임명', '해임', '교체', '사임', '기타'),
+                path + '.change: 임명·해임·교체·사임·기타 중 하나여야 합니다.')
+        url(item['url'], path + '.url')
+        if 'altUrl' in item:
+            string(item['altUrl'], path + '.altUrl')
+            url(item['altUrl'], path + '.altUrl')
+        if 'note' in item:
+            string(item['note'], path + '.note')
+            require(len(item['note'].splitlines()) == 1, path + '.note: 한 줄이어야 합니다.')
+        key = change_key(item)
+        require(key not in seen, f'{path}: 중복 인사 변동입니다.')
+        seen.add(key)
+
+
 def validate(data):
     obj(data, 'report')
     day(data.get('date'), 'date')
@@ -74,6 +102,8 @@ def validate(data):
     require(len(data['topIssues']) == 5, 'topIssues: 정확히 5개여야 합니다.')
     for i, value in enumerate(data['topIssues']):
         bullet(value, f'topIssues[{i}]')
+    if 'personnelChanges' in data:
+        personnel_changes(data['personnelChanges'])
     array(data.get('departments'), 'departments')
     seen = set()
     for i, dept in enumerate(data['departments']):

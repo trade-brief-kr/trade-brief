@@ -39,6 +39,45 @@
   tabs.forEach((t,i)=>{t.addEventListener('click',()=>tab(i));t.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?1:1-i;tab(n);tabs[n].focus();}});});
   const bullets=items=>`<ul>${items.map(b=>`<li class="bullet">${esc(b.text)} ${source(b)}</li>`).join('')}</ul>`;
   function issueHTML(i){return `<article class="issue"><div class="meta">[${esc(i.countries.join(', '))}, <span class="badge cat-${CATEGORIES.indexOf(i.category)}">${esc(i.category)}</span>]</div><h3>${esc(i.title)}</h3>${bullets(i.bullets)}</article>`;}
+  const personnelTitle='국가별 주요 인사 변동';
+  const noPersonnel='최근 30일 내 확인된 주요 인사 변동 없음';
+  const shortDate=date=>date.split('-').slice(1).map(Number).join('/');
+  function personnelGroups(){
+    const dept=DEPARTMENTS.find(d=>d.id===prefs.department);
+    function priority(country){
+      if(!dept)return 0;
+      const issue={countries:[country]};
+      if(prefs.country&&matches(issue,dept.id,prefs.country))return 0;
+      return dept.countries.some(c=>matches(issue,dept.id,c))?1:2;
+    }
+    const groups=new Map();
+    const changes=[...data.personnelChanges].sort((a,b)=>b.date.localeCompare(a.date)||a.country.localeCompare(b.country,'ko'));
+    for(const item of changes){
+      if(!groups.has(item.country))groups.set(item.country,[]);
+      groups.get(item.country).push(item);
+    }
+    return [...groups].sort(([a],[b])=>priority(a)-priority(b));
+  }
+  function personnelHTML(){
+    if(!Array.isArray(data.personnelChanges))return '';
+    const groups=personnelGroups().map(([country,items])=>`
+      <article class="issue"><h3>${esc(country)}</h3><ul>${items.map(item=>`
+        <li><time datetime="${esc(item.date)}">${esc(shortDate(item.date))}</time>
+          <div><strong>${esc(item.position)}</strong> <span class="badge">${esc(item.change)}</span>
+          ${esc(item.person)} ${source(item)}${item.note?`<div class="muted">${esc(item.note)}</div>`:''}</div>
+        </li>`).join('')}</ul></article>`).join('');
+    return `<section class="card personnel"><h2>${personnelTitle}${groups?'<small>최근 30일</small>':''}</h2>${groups||`<p class="muted">${noPersonnel}</p>`}</section>`;
+  }
+  function personnelText(){
+    if(!Array.isArray(data.personnelChanges))return [];
+    const lines=[personnelTitle];
+    if(!data.personnelChanges.length)lines.push(noPersonnel);
+    for(const [country,items] of personnelGroups()){
+      lines.push(`[${country}]`);
+      for(const item of items)lines.push(`ㅇ ${shortDate(item.date)} ${item.position} ${item.change} · ${item.person} (${item.source})${item.note?' — '+item.note:''}`);
+    }
+    return [...lines,''];
+  }
   function render(){
     const date=dotted(data.date);const day=new Date(data.date+'T00:00:00+09:00');
     // Explicit timezone formatting keeps timestamps correct outside Korea.
@@ -46,13 +85,13 @@
     $('report-date').textContent=`${date} (${weekday})`;
     const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(data.generatedAt));const p=Object.fromEntries(parts.map(x=>[x.type,x.value]));
     $('updated').textContent=`업데이트: ${p.year}.${p.month}.${p.day} ${p.hour}:${p.minute} KST`;
-    let html=`<p class="coverage">${esc(data.coverage)}</p><article class="card top"><h2>★ Global Top Issues (${date})</h2>${bullets(data.topIssues)}</article><h2>★ 일일보도동향 (${date})</h2>`;
+    let html=`<p class="coverage">${esc(data.coverage)}</p><article class="card top"><h2>★ Global Top Issues (${date})</h2>${bullets(data.topIssues)}</article>${personnelHTML()}<h2>★ 일일보도동향 (${date})</h2>`;
     orderSections(data,prefs).forEach(s=>{const d=DEPARTMENTS.find(d=>d.id===s.deptId);const title=s.kind==='country'?`★ ${prefs.country} 관련 이슈`:`□ ${d.name}`;html+=`<section class="card ${s.deptId===prefs.department?'selected':''} ${s.kind==='country'?'country-section':''}"><h2>${esc(title)}</h2>${s.issues.length?s.issues.map(issueHTML).join(''):`<p class="muted">${s.kind==='country'?`금일 ${esc(prefs.country)} 관련 이슈 없음`:'금일 반영 이슈 없음'}</p>`}</section>`;});
     if(data.reports?.length)html+=`<section class="card"><h2>주요 경제단체 보고서</h2><ul>${data.reports.map(r=>`<li class="bullet">${esc(r.org)}, ${esc(r.title)} (${esc(r.date)}) ${safeUrl(r.url)?`<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">PDF</a>`:''}</li>`).join('')}</ul></section>`;
     if(data.notes?.length)html+=`<footer class="notes">${data.notes.map(n=>`<p>${esc(n)}</p>`).join('')}</footer>`;
     $('brief').innerHTML=html;$('copy').disabled=false;
   }
-  function plainText(){const date=dotted(data.date),lines=[`★ Global Top Issues (${date})`,'',...data.topIssues.map(b=>`ㅇ ${b.text} (${b.source})`),'',`★ 일일보도동향 (${date})`,''];orderSections(data,prefs).forEach(s=>{lines.push(s.kind==='country'?`★ ${prefs.country} 관련 이슈`:`□ ${DEPARTMENTS.find(d=>d.id===s.deptId).name}`);if(!s.issues.length)lines.push(s.kind==='country'?`금일 ${prefs.country} 관련 이슈 없음`:'금일 반영 이슈 없음');s.issues.forEach(i=>lines.push(`[${i.countries.join(', ')}, ${i.category}] ${i.title}`,...i.bullets.map(b=>`ㅇ ${b.text} (${b.source})`)));lines.push('');});if(data.reports?.length)lines.push('주요 경제단체 보고서',...data.reports.map(r=>`ㅇ ${r.org}, ${r.title} (${r.date})${safeUrl(r.url)?' PDF: '+r.url:''}`),'');lines.push(...(data.notes||[]));return lines.join('\n');}
+  function plainText(){const date=dotted(data.date),lines=[`★ Global Top Issues (${date})`,'',...data.topIssues.map(b=>`ㅇ ${b.text} (${b.source})`),'',...personnelText(),`★ 일일보도동향 (${date})`,''];orderSections(data,prefs).forEach(s=>{lines.push(s.kind==='country'?`★ ${prefs.country} 관련 이슈`:`□ ${DEPARTMENTS.find(d=>d.id===s.deptId).name}`);if(!s.issues.length)lines.push(s.kind==='country'?`금일 ${prefs.country} 관련 이슈 없음`:'금일 반영 이슈 없음');s.issues.forEach(i=>lines.push(`[${i.countries.join(', ')}, ${i.category}] ${i.title}`,...i.bullets.map(b=>`ㅇ ${b.text} (${b.source})`)));lines.push('');});if(data.reports?.length)lines.push('주요 경제단체 보고서',...data.reports.map(r=>`ㅇ ${r.org}, ${r.title} (${r.date})${safeUrl(r.url)?' PDF: '+r.url:''}`),'');lines.push(...(data.notes||[]));return lines.join('\n');}
   $('copy').addEventListener('click',async()=>{const text=plainText();try{try{await navigator.clipboard.writeText(text);}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();try{if(!document.execCommand('copy'))throw Error('copy');}finally{area.remove();$('copy').focus();}}$('status').textContent='보고서 텍스트를 복사했습니다.';}catch{$('status').textContent='자동 복사를 사용할 수 없습니다. 아래 텍스트를 선택하여 복사해 주세요.';const area=document.createElement('textarea');area.value=text;area.setAttribute('aria-label','복사할 보고서');area.style.width='100%';area.rows=12;$('status').append(area);area.select();}});
   function usable(d){return d&&/^\d{4}-\d{2}-\d{2}$/.test(d.date)&&Number.isFinite(Date.parse(d.date))&&Number.isFinite(Date.parse(d.generatedAt))&&typeof d.coverage==='string'&&Array.isArray(d.topIssues)&&d.topIssues.length===5&&d.topIssues.every(b=>typeof b.text==='string'&&typeof b.source==='string')&&Array.isArray(d.departments)&&d.departments.every(d=>DEPARTMENTS.some(x=>x.id===d.id)&&Array.isArray(d.issues)&&d.issues.every(i=>Array.isArray(i.countries)&&CATEGORIES.includes(i.category)&&typeof i.title==='string'&&Array.isArray(i.bullets)&&i.bullets.every(b=>typeof b.text==='string'&&typeof b.source==='string')))&&Array.isArray(d.reports)&&d.reports.every(r=>r&&typeof r.title==='string')&&(!d.notes||Array.isArray(d.notes));}
   // ---- Loading, archive navigation and search ----

@@ -6,7 +6,7 @@
 
 - `index.html`: 보고서 화면, 개인화 선택, 국가 정보 준비 화면
 - `assets/style.css`: 반응형 화면 및 인쇄 스타일
-- `assets/app.js`: 데이터 로딩, 부서·국가 정렬, 텍스트 복사
+- `assets/app.js`: 데이터 로딩, 국가별 인사 변동 표시, 부서·국가 정렬, 텍스트 복사
 - `data/sample-report.json`: 실제 뉴스·통계를 포함하지 않은 작은 형식 예제
 - `data/report.json`: 별도 자동화가 생성하는 실제 보고서 (이 프로젝트에서 생성하지 않음)
 - `data/report.js`: Python 도구가 실제 JSON으로 생성하는 파일 직접 열기용 대체 데이터
@@ -14,7 +14,8 @@
 - `tools/publish_daily.py`: 일일 게시 명령. 검증 → `data/archive/<날짜>.json/.js` 저장 → `data/archive/index.json/.js` 재생성 → `data/report.js` 재생성
 - `data/archive/`: 날짜별 보고서 보관함. `index.json`은 최신순 `{date, topIssueHeadline, keywords}` 목록
 - `tools/DAILY_UPDATE.md`: 매일 08:00 KST 예약 실행 절차
-- `tools/run_codex_research.sh`: ChatGPT(Codex CLI, 웹검색)로 오늘자 `data/report.json`을 작성하는 조사 러너 (게시 안 함, 종료 코드 0일 때만 `publish_daily.py` 진행)
+- `tools/run_research.sh`: `run_codex_research.sh`로 조사하고 실패 시 `run_claude_research.sh`로 대체 (종료 코드 0일 때만 `publish_daily.py` 진행)
+- `tools/personnel.py`: 직전 보관본과 신규 인사 변동을 병합하고 중복 및 기간 밖 항목 제거
 - `tools/verify_report.py`: 러너 후처리. 게시일·스키마 검증(URL curl 재확인은 기본 OFF, `--check-links` 시에만). 검증된 Top Issues 5개 미만이면 중단
 - `tools/research_prompt.md`: 사용자 조사 프롬프트 원문 (수정 금지)
 - `tools/fetch_customs.ps1`: 국내 Windows PC용 관세청 수집 스크립트(파이썬 불필요) → `data/customs-kr.json`
@@ -32,7 +33,7 @@ python3 tools/build_report_js.py
 
 ## report.json 전체 형식
 
-아래는 구조 예제이며 실제 뉴스가 아닙니다. URL은 선택 사항이므로 생략했습니다.
+아래는 구조 예제이며 실제 뉴스가 아닙니다. 인사 변동 원문 URL은 필수입니다. 실제 조사에서는 모든 뉴스에도 출처와 기사 URL을 넣습니다.
 
 ```json
 {
@@ -45,6 +46,11 @@ python3 tools/build_report_js.py
     {"text": "샘플 주요 이슈 문장", "source": "샘플 출처"},
     {"text": "샘플 주요 이슈 문장", "source": "샘플 출처"},
     {"text": "샘플 주요 이슈 문장", "source": "샘플 출처"}
+  ],
+  "personnelChanges": [
+    {"date": "2026-10-30", "country": "몽골", "position": "부총리", "change": "임명",
+     "person": "샘플 인물(Sample Name)", "note": "샘플 설명", "source": "샘플 출처",
+     "url": "https://example.org/announcement", "altUrl": "https://example.org/reprint"}
   ],
   "departments": [
     {"id": "cis", "name": "통상협력총괄과", "issues": [
@@ -66,6 +72,12 @@ python3 tools/build_report_js.py
 | `generatedAt` | 시간대 오프셋이 있는 ISO 8601 생성 시각. 화면은 KST로 변환 |
 | `coverage` | 수집 구간 자유 텍스트. 예: 전일 08:00 ~ 당일 08:00 KST (최근 24시간) |
 | `topIssues` | 정확히 5개. 각 항목은 한 문장 `text`, 출처 `source`, 선택적 `url`(원출처 우선), 선택적 `altUrl`(재게재·미러) |
+| `personnelChanges` | 선택적 배열. 조사 시 최근 24~48시간에 새로 확인한 인사 변동만 작성하고 없으면 `[]`. 이월분은 코드가 병합 |
+| `personnelChanges[].date` | 변동 발생일 또는 발표일 `YYYY-MM-DD` 필수. 뉴스용 `publishedAt`은 불필요 |
+| `country`, `position`, `person` | 한국어 국가명(그룹 대신 개별국), 직위, 인물명(가능하면 원어 병기). 모두 비어 있지 않은 문자열 필수 |
+| `change` | `임명`, `해임`, `교체`, `사임`, `기타` 중 하나 필수 |
+| `source`, `url` | 출처명과 확인한 원문 HTTP(S) URL 필수 |
+| `note`, `altUrl` | 한 줄 설명과 재게재·보조 HTTP(S) URL은 각각 선택. 값이 없으면 키 생략 |
 | `departments` | 부서 객체 배열. `id`, `name`, `issues` 필요. 중복 ID 금지 |
 | `departments[].issues` | 이슈 배열. 비어 있어도 부서 제목과 “금일 반영 이슈 없음” 표시. 누락 부서도 기본 제목 표시 |
 | `issues[].countries` | 국가명 문자열 배열 |
@@ -79,7 +91,7 @@ python3 tools/build_report_js.py
 | `reports[].url` | 선택적 PDF 링크 |
 | `notes` | 선택적 투명성 안내 문자열 배열. 화면 하단에 작게 표시 |
 
-URL은 생략하거나 빈 문자열로 둘 수 있습니다. 제공 시 `http` 또는 `https` 주소여야 하며 출처는 새 탭 링크(`rel="noopener noreferrer"`)로 표시합니다. URL이 없으면 일반 출처 텍스트로 표시합니다. `url`은 원 발행 매체(Reuters·Bloomberg·FT 등)를 우선하고, 재게재·미러 주소가 있으면 `altUrl`에 넣습니다. 화면에는 출처 옆에 작은 「재게재」 링크로 표시됩니다. 보고서는 **최근 3~4일 이내 발간되었고 PDF가 확인된 경우에만** 수집 자동화에서 포함하세요. 발간 시점과 실제 PDF 여부는 생성 도구가 네트워크로 확인하지 않으므로 수집 단계의 책임입니다.
+인사 변동 외의 기존 데이터는 URL을 생략하거나 빈 문자열로 둘 수 있습니다. 제공 시 `http` 또는 `https` 주소여야 하며 출처는 새 탭 링크(`rel="noopener noreferrer"`)로 표시합니다. URL이 없으면 일반 출처 텍스트로 표시합니다. `url`은 원 발행 매체(Reuters·Bloomberg·FT 등)를 우선하고, 재게재·미러 주소가 있으면 `altUrl`에 넣습니다. 화면에는 출처 옆에 작은 「재게재」 링크로 표시됩니다. 보고서는 **최근 3~4일 이내 발간되었고 PDF가 확인된 경우에만** 수집 자동화에서 포함하세요. 발간 시점과 실제 PDF 여부는 생성 도구가 네트워크로 확인하지 않으므로 수집 단계의 책임입니다.
 
 카테고리: `국제·외교`, `정책·규제`, `경제동향`, `산업동향`, `대외교역`, `중동정세`.
 
@@ -103,6 +115,7 @@ URL은 생략하거나 빈 문자열로 둘 수 있습니다. 제공 시 `http` 
 - 부서만 선택: 선택 부서를 먼저 배치하고 나머지는 기본 순서.
 - 국가도 선택: 선택 부서의 일치 이슈를 “★ 국가 관련 이슈”로 이동한 뒤 해당 부서의 나머지 이슈, 다른 부서를 표시. 이슈를 복제하거나 숨기지 않습니다.
 - 선택 부서는 강조 테두리로 표시하며 Global Top Issues는 항상 먼저 나옵니다.
+- 그 다음 국가별 주요 인사 변동을 표시합니다. 선택 국가·그룹, 같은 과의 다른 국가, 나머지 국가 순으로 정렬하며 각 국가 안에서는 최신순입니다. 필드가 없는 과거 보고서는 이 영역을 숨기고 빈 배열이면 안내 한 줄을 표시합니다.
 - 텍스트 복사는 현재 순서를 따릅니다. 클립보드 접근이 제한되면 기존 복사 방식을 시도하고 실패 시 직접 선택할 텍스트를 제공합니다.
 - 인쇄 시 조작 UI를 제외한 일일 보고서를 출력합니다.
 
@@ -117,11 +130,17 @@ URL은 생략하거나 빈 문자열로 둘 수 있습니다. 제공 시 `http` 
 자세한 예약 실행 절차는 `tools/DAILY_UPDATE.md`를 따릅니다. 게시 명령은 `python3 tools/publish_daily.py`입니다 (보고 날짜가 오늘 KST가 아니면 실패, `--allow-any-date`로 무시).
 
 
-1. 매일 **08:00 KST** 자동화가 최근 24시간 뉴스를 수집하고 출처를 확인하여 `data/report.json`을 재생성합니다.
-2. `python3 tools/publish_daily.py`를 실행합니다. 5개 주요 이슈, 부서 ID, 카테고리, bullet의 text/source 및 기본 형식을 검증합니다. 오류면 명확한 메시지와 비정상 종료 코드를 반환하고 기존 JS를 유지합니다.
+1. 매일 **08:00 KST** 자동화가 `bash tools/run_research.sh`로 최근 24시간 뉴스와 24~48시간 내 신규 인사 변동을 조사하고 출처를 확인하여 `data/report.json`을 재생성합니다.
+2. `python3 tools/publish_daily.py`를 실행합니다. 5개 주요 이슈, 부서 ID, 카테고리, bullet의 text/source, 인사 변동의 필수 문자열·날짜·URL·변동 유형·중복 여부를 검증합니다. 오류면 명확한 메시지와 비정상 종료 코드를 반환하고 기존 JS를 유지합니다.
 3. 검증에 성공한 JSON, JS, 보관함 파일을 함께 커밋·푸시하여 GitHub Pages 또는 Cloudflare Pages 같은 무료 정적 호스팅에 배포합니다. 별도의 빌드 단계는 필요 없습니다.
 
 GitHub Actions 예약 실행을 사용한다면 cron `0 23 * * *` UTC가 다음 날 **08:00 KST**입니다. 예약 작업은 지연될 수 있으며 실제 수집·커밋·배포 자동화는 이 저장소에 구현되어 있지 않습니다.
+
+### 인사 변동 이월
+
+`verify_report.py`는 최종 형식 검증 전에 `personnel.py`로 보고일보다 이른 가장 최근 `data/archive/YYYY-MM-DD.json`의 인사 변동과 신규분을 합칩니다. 신규 필드가 없거나 비어 있어도 이월합니다. 당일 보관본은 읽지 않습니다. 인사 변동에는 뉴스 게시 시각 검사나 링크 재접속을 적용하지 않습니다.
+
+발생·발표일이 보고일 30일 전부터 보고일 사이인 항목만 양 끝 날짜를 포함해 남깁니다. 날짜·출처·원문 URL이 빠진 신규분은 버립니다. 날짜·국가·직위·인물·변동 유형의 유니코드 표기, 공백, 대소문자를 정규화해 중복을 판별하며, 중복이면 신규분을 우선합니다. 날짜 내림차순, 같은 날은 국가명 가나다순으로 저장합니다.
 
 ## 국가 정보 계획
 
