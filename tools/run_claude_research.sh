@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 일일 조사 러너: Claude(Claude Code CLI, 웹검색)로 오늘자 report.json을 작성하고 검증한다.
+# 일일 조사 러너: 회사 계정 Claude(claude-work, 웹검색)로 오늘자 report.json을 작성하고 검증한다.
 # 에이전트는 직접 웹 조사하지 않고 이 스크립트만 실행한다. 게시는 하지 않는다.
 #
 # 사용법: bash tools/run_claude_research.sh [--out PATH] [--timeout SEC] [--check-links] [--strict-links] [--keep-work] [--prompt-only]
@@ -12,7 +12,7 @@
 #
 # 종료 코드 (0일 때만 다음 단계 `python3 tools/publish_daily.py` 진행)
 #   0  성공: 검증 통과본이 --out 에 기록됨 (publish_daily --check 통과)
-#   2  사용법·환경 오류 (claude 없음·토큰 없음, 프롬프트 파일 없음, 동시 실행 중)
+#   2  사용법·환경 오류 (Claude 명령 없음, 프롬프트 파일 없음, 동시 실행 중)
 #   10 Claude 실행 실패 (비정상 종료)
 #   11 Claude 타임아웃
 #   12 Claude 결과 없음 또는 JSON 파싱 불가
@@ -27,7 +27,7 @@ OUT="$ROOT/data/report.json"
 TIMEOUT="${CLAUDE_TIMEOUT:-${CODEX_TIMEOUT:-2400}}"
 EFFORT="${CLAUDE_EFFORT:-high}"   # Claude 추론 강도
 CLAUDE_MODEL="${CLAUDE_MODEL:-opus}"
-CLAUDE_TOKEN_FILE="${CLAUDE_TOKEN_FILE:-/workspace/claude-auth/token}"
+CLAUDE_CMD="${CLAUDE_CMD:-claude-work}"
 STRICT=""
 CHECK_LINKS=""
 KEEP=0
@@ -45,8 +45,7 @@ while [ $# -gt 0 ]; do
   esac
 done
 
-command -v claude >/dev/null || { echo "claude CLI 없음" >&2; exit 2; }
-[ -s "$CLAUDE_TOKEN_FILE" ] || { echo "Claude 토큰 파일 없음: $CLAUDE_TOKEN_FILE" >&2; exit 2; }
+command -v "$CLAUDE_CMD" >/dev/null || { echo "Claude 명령 없음" >&2; exit 2; }
 [ -f "$ROOT/tools/research_prompt.md" ] || { echo "tools/research_prompt.md 없음" >&2; exit 2; }
 mkdir -p "$(dirname "$OUT")"
 OUT="$(cd "$(dirname "$OUT")" && pwd)/$(basename "$OUT")"
@@ -169,18 +168,15 @@ if [ "$PROMPT_ONLY" = 1 ]; then echo "프롬프트만 생성(Claude 미실행): 
 # --- Claude 실행 (임시 폴더에서 실행; 웹검색·웹페치·Read·Write만 허용) ---
 echo "[$(TZ=Asia/Seoul date +%T) KST] Claude 조사 시작 (최대 ${TIMEOUT}s) work=$WORK log=$LOGDIR"
 START=$(date +%s)
-# 인증키 등 비밀 환경변수는 Claude에 넘기지 않는다 (구독 토큰만 파일에서 읽어 전달; 출력·로그 금지).
+# 비밀 환경변수를 제거한 뒤 claude-work가 회사 계정 인증을 설정한다.
 for v in $(compgen -e | grep -E '^(DATA_GO_KR|GH_|GITHUB_)|KEY|TOKEN|SECRET|PASSWORD' || true); do unset "$v"; done
-CLAUDE_CODE_OAUTH_TOKEN="$(cat "$CLAUDE_TOKEN_FILE")"
-export CLAUDE_CODE_OAUTH_TOKEN
 cd "$WORK" || exit 2
-timeout --kill-after=60 "$TIMEOUT" claude -p --model "$CLAUDE_MODEL" --effort "$EFFORT" \
+timeout --kill-after=60 "$TIMEOUT" "$CLAUDE_CMD" -p --model "$CLAUDE_MODEL" --effort "$EFFORT" \
   --permission-mode acceptEdits --allowedTools "WebSearch WebFetch Read Write" \
   --no-session-persistence --output-format text < "$PROMPT" \
   > "$LOGDIR/claude-last-message.txt" 2> "$LOGDIR/claude.log"
 RC=$?
 cd "$ROOT" || exit 2
-unset CLAUDE_CODE_OAUTH_TOKEN
 ELAPSED=$(( $(date +%s) - START ))
 echo "[$(TZ=Asia/Seoul date +%T) KST] Claude 종료 rc=$RC, ${ELAPSED}s"
 echo "$ELAPSED" > "$LOGDIR/elapsed_seconds"

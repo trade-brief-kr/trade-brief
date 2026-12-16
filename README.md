@@ -14,7 +14,7 @@
 - `tools/publish_daily.py`: 일일 게시 명령. 검증 → `data/archive/<날짜>.json/.js` 저장 → `data/archive/index.json/.js` 재생성 → `data/report.js` 재생성
 - `data/archive/`: 날짜별 보고서 보관함. `index.json`은 최신순 `{date, topIssueHeadline, keywords}` 목록
 - `tools/DAILY_UPDATE.md`: 매일 08:00 KST 예약 실행 절차
-- `tools/run_research.sh`: `run_codex_research.sh`로 조사하고 실패 시 `run_claude_research.sh`로 대체 (종료 코드 0일 때만 `publish_daily.py` 진행)
+- `tools/run_research.sh`: 회사 계정 Claude(`claude-work`)가 먼저 조사하고, 실행 실패나 사용량 한도 도달 시 자동으로 Codex가 대신한다. (종료 코드 0일 때만 `publish_daily.py` 진행)
 - `tools/personnel.py`: 직전 보관본과 신규 인사 변동을 병합하고 중복 및 기간 밖 항목 제거
 - `tools/verify_report.py`: 러너 후처리. 게시일·스키마 검증(URL curl 재확인은 기본 OFF, `--check-links` 시에만). 검증된 Top Issues 5개 미만이면 중단
 - `tools/research_prompt.md`: 사용자 조사 프롬프트 원문 (수정 금지)
