@@ -1,35 +1,75 @@
 window.REPORT_DATA = {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T07:55:00+09:00",
-  "coverage": "2026-12-17 07:14 ~ 2026-12-18 07:14 KST 보도 기준 (최근 24시간, 러시아 한국 관련 이슈 48시간)",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T08:10:00+09:00",
+  "coverage": "2026-12-18 07:10 ~ 2026-12-19 07:10 KST 보도 기준 (최근 24시간, 러시아 한국 관련 이슈 48시간)",
   "topIssues": [
     {
-      "text": "이란 아락치 외무장관, 미국과 메시지는 교환됐으나 현재 진지한 협상 절차는 진행되지 않고 있다고 밝히고 상황이 격화되면 협상 조건이 바뀔 것이라고 경고",
+      "text": "이란의 중동 유조선 공격이 호르무즈 해협 밖으로 확산되며 브렌트유는 배럴당 90.02달러, WTI는 81.25달러에 마감, 주간 기준 5% 이상 상승",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+    },
+    {
+      "text": "카타르 총리, 미국·이란 간 포괄적 합의를 위한 중재 지속 및 '최대한의 자제' 촉구, 이란은 6월 잠정합의상 7개 조건 이행 전 호르무즈 해협 재개 불가 입장 고수",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/18/qatari-pm-says-mediation-efforts-between-us-and-iran-continuing/"
+    },
+    {
+      "text": "일본은행, 기준금리를 0.25%p 인상한 1.5%로 31년 만의 최고 수준, 중동 정세·AI 관련 수요·환율 변동을 물가 전망 위험요인으로 지목",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    },
+    {
+      "text": "중국·인도 정유사, 이란 전쟁에 따른 걸프 교역 차질로 2027년 중동산 원유 장기계약 서명 보류, 상황 악화 시 '위약금 없는' 취소 조항 요구",
       "source": "Reuters",
-      "url": "https://www.yahoo.com/news/articles/iran-says-no-serious-negotiation-202223857.html"
+      "url": "https://www.bairdmaritime.com/shipping/tankers/top-asian-buyers-stall-2027-middle-east-oil-supply-deals-as-they-seek-better-terms"
     },
     {
-      "text": "중동 유조선 공격으로 공급 우려가 재부각되며 브렌트유 선물이 17일 07:33 GMT 기준 배럴당 1.57달러 오른 87.75달러, WTI는 1.51달러 오른 79.85달러로 전일 약 3% 반등에 이어 상승세",
-      "source": "Reuters",
-      "url": "https://sundayguardianlive.com/world/brent-crude-oil-price-today-17-december-2026-brent-crude-nears-88-after-fresh-tanker-attacks-in-the-strait-of-hormuz-will-prices-cross-100-per-barrel-check-goldman-sachs-latest-forecast-337370/"
-    },
-    {
-      "text": "중국 상무부, 미·중이 내년 1월 10일 만료되는 무역휴전 연장을 위해 노력할 것이라고 밝혀…휴전에는 대중 관세 20% 상한 유지와 일부 희토류 등 핵심광물 수출통제 유예 포함",
-      "source": "Reuters",
-      "url": "https://www.nbcnews.com/world/china/us-china-working-extend-trade-truce-beijing-says-rcna615116"
-    },
-    {
-      "text": "EU, 그림자 선단 선박 74척 추가(총 735척), 러시아 보험 가입 유조선·LNG선 서비스 전면 금지, 키르기스스탄 암호화폐 플랫폼 거래 금지 등을 담은 대러 제22차 제재 패키지 채택",
-      "source": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
-    },
-    {
-      "text": "김정관 산업통상부 장관, 러트닉 미 상무장관과 워싱턴 면담에서 한미 무역합의에 따른 15% 관세율 유지를 요청…USTR은 301조 과잉생산 조사에 따라 한국산에 최대 15%, 협의 불충분 시 25% 관세 부과를 제안한 상황",
-      "source": "Korea JoongAng Daily",
-      "url": "https://www.koreajoongangdaily.com/business/industry-minister-urges-us-to-maintain-15-tariff-rate/13027987"
+      "text": "일본 각의, '강한 위기감'을 이유로 국가안보전략 등 안보 3문서 개정 확정, 향후 5년 방위비를 기존 43조엔에서 66.3조엔(약 4,110억달러)으로 증액",
+      "source": "AFP",
+      "url": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis"
     }
   ],
   "personnelChanges": [
+    {
+      "date": "2026-12-18",
+      "country": "베트남",
+      "position": "주베트남 한국대사",
+      "change": "기타",
+      "person": "Lee Mi Yon(원문 표기)",
+      "note": "신임 주베트남 한국대사, 하노이에서 쩐타인먼 베트남 국회의장 예방",
+      "source": "VietnamPlus(VNA)",
+      "url": "https://en.vietnamplus.vn/national-assembly-president-hosts-new-rok-ambassador-post357451.vnp"
+    },
+    {
+      "date": "2026-12-17",
+      "country": "우즈베키스탄",
+      "position": "대통령 연료·에너지 담당 보좌관",
+      "change": "해임",
+      "person": "베흐조드 나르마토프(Behzod Narmatov)",
+      "note": "대통령실 대변인, 추동절기 대비 과정의 '심각한 결함과 지연'을 사유로 발표, 후임 미발표",
+      "source": "UzDaily",
+      "url": "https://uzdaily.uz/ru/normatov-osvobozhden-ot-dolzhnosti-sovetnika-prezidenta-uzbekistana"
+    },
+    {
+      "date": "2026-12-17",
+      "country": "우크라이나",
+      "position": "국립은행(NBU) 제1부총재",
+      "change": "사임",
+      "person": "세르히 니콜라이추크(Serhii Nikolaychuk)",
+      "note": "세계은행 직위 이동을 위해 사임, 피시니 총재도 12월 22일 퇴임 예정",
+      "source": "Kyiv Independent",
+      "url": "https://kyivindependent.com/ukraines-central-bank-loses-second-key-official-in-a-week/"
+    },
+    {
+      "date": "2026-12-17",
+      "country": "필리핀",
+      "position": "부통령",
+      "change": "해임",
+      "person": "사라 두테르테(Sara Duterte)",
+      "note": "상원 탄핵법정, 탄핵소추안 제2조(설명되지 않은 재산) 15-4-1 유죄 판결로 파면 및 공직 취임 영구 금지",
+      "source": "Philippine News Agency",
+      "url": "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"
+    },
     {
       "date": "2026-12-15",
       "country": "UAE",
@@ -88,67 +128,77 @@ window.REPORT_DATA = {
       "issues": [
         {
           "countries": [
-            "러시아",
-            "키르기스스탄",
-            "조지아"
+            "러시아"
           ],
-          "category": "정책·규제",
-          "title": "EU 대러 제22차 제재, 제재 기간 36개월로 연장·제3국 우회 경로 차단",
+          "category": "경제동향",
+          "title": "러시아 중앙은행, 기준금리 14% 3회 연속 동결 및 인상 가능성 시사",
           "bullets": [
             {
-              "text": "EU 집행위원회 발표 기준 제재 효력 기간을 12개월에서 36개월로 연장, 개인 82명·기관 81곳을 제재 명단에 추가하고 러시아 은행·암호화폐 플랫폼도 대상에 포함",
-              "source": "Kommersant",
-              "url": "https://www.kommersant.ru/doc/9187369"
+              "text": "러시아 중앙은행, 기준금리 연 14.00% 유지, 향후 회의에서 물가·기대인플레이션·대내외 위험을 토대로 '금리 인상 필요성'을 평가하겠다는 입장",
+              "source": "Bank of Russia",
+              "url": "https://www.cbr.ru/eng/press/pr/?file=18122026_133000Key_e.htm"
             },
             {
-              "text": "러시아 군산복합체 연계 제3국 기업·개인 115곳 추가, KuCoin 및 중앙아시아·캐나다·영국·베트남 등 소재 은행·결제·암호화폐 업체와의 거래 금지, 키르기스스탄이 암호화폐 통한 제재 우회 거점이 됐다는 보고 인용",
-              "source": "The Moscow Times",
-              "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
-            },
-            {
-              "text": "EU, 우회 차단 진전을 이유로 조지아 쿨레비 정유소·항만을 제재 대상에서 해제…운영사는 8월 23일 이후 비러시아산 원료만 처리했다고 밝혔고 코바히제 총리는 결정 환영",
-              "source": "Civil Georgia",
-              "url": "https://civil.ge/archives/764534"
+              "text": "12월 14일 기준 연간 물가상승률 7.8%, 10~11월 계절조정 물가상승률 연율 9.2%·근원물가 8.8%로 3분기 대비 확대, 중기 물가상승 위험이 하방 위험을 상회한다는 평가",
+              "source": "Bank of Russia",
+              "url": "https://www.cbr.ru/eng/press/pr/?file=18122026_133000Key_e.htm"
             }
           ]
         },
         {
           "countries": [
-            "러시아",
+            "러시아"
+          ],
+          "category": "정책·규제",
+          "title": "EU 제22차 대러 제재 패키지에 크렘린 반발",
+          "bullets": [
+            {
+              "text": "페스코프 크렘린 대변인, '러시아 관련 상업 해운을 제한하려는 모든 시도는 심각한 결과를 초래' 언급, 신규 제한 내용 검토 방침",
+              "source": "Kommersant",
+              "url": "https://www.kommersant.ru/doc/9203107"
+            },
+            {
+              "text": "12월 17일 채택된 EU 제22차 패키지, '그림자 선단' 선박 74척 추가로 총 735척 지정, 러시아에 석유·석유제품을 운송하는 선박에 대한 제재 근거 확대",
+              "source": "Kommersant",
+              "url": "https://www.kommersant.ru/doc/9203107"
+            }
+          ]
+        },
+        {
+          "countries": [
             "우크라이나"
           ],
           "category": "국제·외교",
-          "title": "러시아, 연말연시 휴전 기간 제시…흑해 적용은 조건부",
+          "title": "우크라이나 EU 가입협상 6개 클러스터 전체 개시, 종전협상 아부다비 재개 제안",
           "bullets": [
             {
-              "text": "러시아 국방부, 12월 24~26일·12월 31일~1월 2일·1월 6~8일 세 차례 휴전 기간을 발표하고 전 접촉선 사격 중지 명령…페스코프 대변인은 우크라이나가 흑해에서 공격하지 않는 조건으로 휴전이 흑해에도 적용된다고 언급",
-              "source": "Kommersant",
-              "url": "https://www.kommersant.ru/doc/9187588"
+              "text": "브뤼셀 제5차 EU-우크라이나 가입회의에서 클러스터 4(그린 어젠다·지속가능 연결성)·클러스터 5(자원·농업·결속) 협상 개시로 6개 협상 클러스터 모두 개방",
+              "source": "Interfax",
+              "url": "https://interfax.com/newsroom/top-stories/120408/"
             },
             {
-              "text": "크렘린, 젤렌스키 대통령의 트럼프·푸틴 3자 화상통화 제안을 거부하고 모스크바 방문을 제시했으며 젤렌스키 대통령은 이를 '불가능'하다고 언급",
-              "source": "Euronews",
-              "url": "https://euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks"
+              "text": "젤렌스키 대통령, 우크라이나·미국·러시아 3자 회담의 신년 이후 아부다비 재개 제안",
+              "source": "Kyiv Post",
+              "url": "https://www.kyivpost.com/post/93411"
             }
           ]
         },
         {
           "countries": [
-            "몽골",
-            "러시아"
+            "우크라이나"
           ],
-          "category": "대외교역",
-          "title": "몽골, 2027년 러시아산 석유제품 수입 확대 협의",
+          "category": "경제동향",
+          "title": "우크라이나 경제, 2027년 2년 연속 역성장 전망",
           "bullets": [
             {
-              "text": "치빌료프 러시아 에너지장관과 담디냠 몽골 산업·광물자원부 장관이 울란바토르에서 회담, 몽골은 2027년 러시아산 석유제품 수입을 현 310만 톤에서 350만 톤으로 늘리고 월 28만~30만 톤 공급을 제안했으며 러시아 측이 지지",
-              "source": "Neftegaz.RU",
-              "url": "https://neftegaz.ru/news/transport-and-storage/945262-mongoliya-obsudila-s-rossiey-uvelichenie-importa-nefteproduktov-v-2027-g/"
+              "text": "우크라이나 경제전략센터·독일경제팀 컨센서스, 2026년 GDP -0.6%에 이어 2027년 -1% 전망",
+              "source": "Kyiv Independent",
+              "url": "https://kyivindependent.com/economists-expect-ukraines-economy-to-shrink-for-second-straight-year-in-2027/"
             },
             {
-              "text": "양측은 건설 중인 몽골 정유공장(연 150만 톤 규모)용 원유 구매·수송·저장에 대한 종합적 접근에 합의",
-              "source": "Neftegaz.RU",
-              "url": "https://neftegaz.ru/news/transport-and-storage/945262-mongoliya-obsudila-s-rossiey-uvelichenie-importa-nefteproduktov-v-2027-g/"
+              "text": "물가상승률 2026년 말 12.8%·2027년 8.2%, 2027년 재정적자 890억달러(GDP 대비 37.8%), 2027년 말 환율 달러당 48.5흐리우냐 전망",
+              "source": "Kyiv Independent",
+              "url": "https://kyivindependent.com/economists-expect-ukraines-economy-to-shrink-for-second-straight-year-in-2027/"
             }
           ]
         },
@@ -157,22 +207,66 @@ window.REPORT_DATA = {
             "카자흐스탄"
           ],
           "category": "산업동향",
-          "title": "카자흐스탄, 중간회랑(TITR) 장벽 해소 추진·서부 프로르바 가스전 1단계 가동",
+          "title": "카자흐스탄, 텅스텐 광구 라이선스 2050년까지 연장 및 중간회랑 물류협력 논의",
           "bullets": [
             {
-              "text": "카자흐스탄 교통부, 파트너국과 TITR의 인프라·물류·행정 장벽 제거 추진…타이자노프 차관은 중앙아시아 핵심원자재 운송 연결성 관련 OECD 세미나에 참석했으며 OECD 예비연구는 광업·물류기업 30여 곳 조사",
+              "text": "카자흐스탄 정부, 북카트파르(Northern Katpar) 텅스텐 프로젝트 지하자원 이용 라이선스를 2050년 11월까지 연장, 지분은 Cove Kaz 70%·국영 타우켄삼룩 30%",
               "source": "Trend",
-              "url": "https://www.trend.az/casia/kazakhstan/4258801.html"
+              "url": "https://www.trend.az/casia/kazakhstan/4259353.html"
             },
             {
-              "text": "카즈무나이가스 자회사 엠바무나이가스, 아티라우주 서부 프로르바 가스 프로젝트 1단계 가동으로 연 약 2억㎥ 추가 생산, 2027년 11월까지 연 10억㎥ 목표",
+              "text": "Cove Kaz, 연간 최대 WO₃ 5,000톤 규모 APT 정련소 계획, 미국 Ring Road와 텅스텐 가공시설 검토 비구속 MoU 체결, '카자흐스탄의 미국 지향 정련소가 중앙아시아산 텅스텐의 서방 공급 확대에 기여' 언급",
               "source": "Trend",
-              "url": "https://www.trend.az/casia/kazakhstan/4259070.html"
+              "url": "https://www.trend.az/casia/kazakhstan/4259353.html"
             },
             {
-              "text": "아켄제노프 에너지장관, 2026년 1~9월 지질탐사 투자가 42% 증가한 1,130억 텡게(약 2억4,170만 달러)이며 다음 지하자원 경매는 12월 25일이라고 언급",
+              "text": "카자흐스탄 철도 물류자회사 KTZ Express와 머스크, 중간회랑(TITR) 공동 컨테이너 서비스 논의, 요율·터미널 비용·흑해 구간 포함",
               "source": "Trend",
-              "url": "https://www.trend.az/casia/kazakhstan/4259052.html"
+              "url": "https://www.trend.az/casia/kazakhstan/4259363.html"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "우즈베키스탄"
+          ],
+          "category": "대외교역",
+          "title": "우즈베키스탄, 동절기 내수 확보 위해 천연가스 수출 중단",
+          "bullets": [
+            {
+              "text": "우즈베키스탄 에너지부, 가계·사회시설 가스 공급 안정을 위해 11~12월 천연가스 수출 중단, 재개 시점 미제시",
+              "source": "Interfax",
+              "url": "https://interfax.com/newsroom/top-stories/120400/"
+            },
+            {
+              "text": "1~10월 가스 수출액 29.6% 감소한 3억9,980만달러, 수입액은 1.6배 증가한 18억2,000만달러, 내수용 가스 공급량 전년 대비 12% 감소",
+              "source": "Interfax",
+              "url": "https://interfax.com/newsroom/top-stories/120400/"
+            },
+            {
+              "text": "우즈아톰과 독일 NUKEM, 우즈베키스탄 원전 사업의 발주자 엔지니어 역할을 맡을 합작사 'Uz-Nukem Engineering' 설립",
+              "source": "Trend",
+              "url": "https://www.trend.az/casia/uzbekistan/4259440.html"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "키르기스스탄",
+            "우즈베키스탄"
+          ],
+          "category": "산업동향",
+          "title": "중국-키르기스스탄-우즈베키스탄 철도 공정률 20%",
+          "bullets": [
+            {
+              "text": "키르기스스탄 교통부 차관, 총연장 305km 중-키-우 철도 공정률 20%, 2030년 말 완공·2031년 운행 개시 목표 언급",
+              "source": "Kun.uz",
+              "url": "https://kun.uz/en/news/2026/12/18/china-kyrgyzstan-uzbekistan-railway-20-complete-with-launch-set-for-2031-65441"
+            },
+            {
+              "text": "터널 105km·교량 27km 포함, 개통 시 중국발 키르기스스탄 경유 중앙아시아·유럽행 화물노선 확대 및 물류터미널·창고·통관 인프라 개발 기회 전망",
+              "source": "Kun.uz",
+              "url": "https://kun.uz/en/news/2026/12/18/china-kyrgyzstan-uzbekistan-railway-20-complete-with-launch-set-for-2031-65441"
             }
           ]
         },
@@ -182,51 +276,17 @@ window.REPORT_DATA = {
             "조지아"
           ],
           "category": "산업동향",
-          "title": "SOCAR, 숨가이트 신규 정유·석유화학 단지 PMC에 美 Fluor 선정·조지아와 20년 가스 공급계약 발효",
+          "title": "SOCAR 신용등급 상향 및 조지아 대상 20년 가스 공급계약",
           "bullets": [
             {
-              "text": "SOCAR, 바쿠 정유공장을 대체할 숨가이트 통합 정유·석유화학 단지의 사업관리 컨설팅사로 미국 Fluor 선정, 계약 규모는 미공개이며 최종투자결정(FID)까지 수행",
+              "text": "S&P, 아제르바이잔 국영 석유회사 SOCAR 신용등급을 BB에서 BB+로 상향(전망 안정적), 국내 원유 생산은 710만톤에서 약 660만톤, 가스는 78억㎥에서 60억㎥로 감소 전망(2025→2028)",
               "source": "Trend",
-              "url": "https://www.trend.az/azerbaijan/4258984.html"
+              "url": "https://www.trend.az/azerbaijan/4259442.html"
             },
             {
-              "text": "조지아석유가스공사(GOGC)와 SOCAR 간 20년 가스 구매계약 발효, 12월 15일 만료된 2003년 계약을 대체하며 5억㎥는 우대가격으로 사회 부문에 공급",
-              "source": "Trend",
-              "url": "https://www.trend.az/azerbaijan/4259090.html"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "우즈베키스탄",
-            "타지키스탄"
-          ],
-          "category": "산업동향",
-          "title": "중앙아시아 재생에너지 프로젝트 진전",
-          "bullets": [
-            {
-              "text": "우즈베키스탄 카라칼파크스탄의 200MW 규모 누쿠스-2 풍력발전소 건설 완료",
-              "source": "AKIpress",
-              "url": "https://akipress.com/news:937220:Construction_of_200_MW_Nukus-2_wind_power_plant_completed_in_Karakalpakstan/"
-            },
-            {
-              "text": "타지키스탄 재무·에너지 장관, 베이징에서 PowerChina와 소그드주 200MW 데바시티치 태양광발전소 사업을 논의하고 로드맵 마련 요청",
-              "source": "Trend",
-              "url": "https://www.trend.az/casia/kyrgyzstan/4258980.html"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "벨라루스"
-          ],
-          "category": "대외교역",
-          "title": "벨라루스, 칼륨비료 대미 수출 재개",
-          "bullets": [
-            {
-              "text": "루카셴코 대통령, 칼륨비료 선박 여러 척을 국제가격으로 미국에 보냈다고 언급…미국은 3월 벨라루스칼리를 제재 명단에서 제외",
-              "source": "Kommersant",
-              "url": "https://www.kommersant.ru/doc/9187316"
+              "text": "조지아, SOCAR와 2046년까지 연 5억㎥ 우대가격 가스 공급 20년 신규계약, 전량 사회부문 공급",
+              "source": "Georgia Today",
+              "url": "https://georgiatoday.ge/georgia-to-receive-500-million-cubic-metres-of-gas-from-azerbaijan-until-2046/"
             }
           ]
         }
@@ -238,53 +298,79 @@ window.REPORT_DATA = {
       "issues": [
         {
           "countries": [
-            "중국"
-          ],
-          "category": "대외교역",
-          "title": "미·중 정상 마이애미 회동 후 무역휴전 연장 협의 지속",
-          "bullets": [
-            {
-              "text": "트럼프·시진핑, G20 계기 마이애미 비공개 만찬에서 무역 논의…황링 중국 상무부 대변인은 '심도 있는 교류로 중요한 공감대' 형성이라고 언급했으나 새 만료일은 미제시, 상호 300억 달러 규모 비전략 품목 관세 인하 합의도 미이행",
-              "source": "Reuters",
-              "url": "https://www.nbcnews.com/world/china/us-china-working-extend-trade-truce-beijing-says-rcna615116"
-            },
-            {
-              "text": "그리어 USTR 대표, 중국의 희토류 공급이 개선됐으나 미국의 기대에는 못 미친다고 언급",
-              "source": "한국경제",
-              "url": "https://www.hankyung.com/article/2026121772401"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "중국"
-          ],
-          "category": "정책·규제",
-          "title": "중국 상무부, EU 기업 3곳 대상 외국보조금 영향 예비조사",
-          "bullets": [
-            {
-              "text": "중국 상무부, 중국 내 영업 중인 EU 기업 3곳에 대해 '외국보조금 영향 예비조사'를 실시하고 질의서 발송…수출신용·우대대출 등 EU 보조금이 중국 법인에 전가될 수 있다는 입장이며 정식 조사 개시 여부는 추후 결정",
-              "source": "Xinhua",
-              "url": "https://english.news.cn/20261217/9fc2c5a058b14c358f48c74bccf79f12/c.html"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "대만"
+            "일본"
           ],
           "category": "경제동향",
-          "title": "대만 중앙은행, 2024년 3월 이후 첫 기준금리 인상",
+          "title": "일본 11월 근원 소비자물가 2.6% 상승, 엔화 약세 지속",
           "bullets": [
             {
-              "text": "재할인율 12.5bp 인상한 2.125%로 만장일치 결정, 10분기 연속 동결 종료…2026년 성장률 전망 13.5%로 상향, 2027년 7.08% 전망",
-              "source": "Focus Taiwan",
-              "url": "https://focustaiwan.tw/business/202612170026"
+              "text": "일본 11월 근원 CPI 전년 대비 2.6% 상승으로 1년 만의 최고, 3개월 연속 목표치 2% 상회, 정부 공공요금 보조금 종료 영향",
+              "source": "Reuters",
+              "url": "https://finance.yahoo.com/economy/policy/articles/japans-core-consumer-inflation-jumps-001213560.html"
             },
             {
-              "text": "2026년 소비자물가 상승률 전망 2.07%로 중앙은행 경계선 2% 상회, 양진룽 총재는 '예방적' 조치라고 설명",
-              "source": "Focus Taiwan",
-              "url": "https://focustaiwan.tw/business/202612170026"
+              "text": "에너지 가격 전년 대비 7.7% 상승, 엔화는 달러당 161엔 안팎으로 '개입 영역' 평가, 10년물 국채금리 4.7bp 오른 2.707%",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+            },
+            {
+              "text": "EFG, 일본은행의 2027년 점진적 추가 인상 전망, 2027년 상반기 2회 인상 후 2% 수준에서 정지 가능성 제시",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "일본"
+          ],
+          "category": "대외교역",
+          "title": "한일 산업통상장관회의, 정부 간 LNG 수급 협력각서 체결",
+          "bullets": [
+            {
+              "text": "김정관 산업통상부 장관과 아카자와 료세이 일본 경제산업상, 도쿄에서 올해 세 번째 장관회의 개최, LNG 수급정보 공유·위기 시 스왑 거래·대체 하역지 인도 등을 담은 협력각서(MoC) 체결",
+              "source": "아주경제",
+              "url": "https://www.ajunews.com/view/20261218143316029"
+            },
+            {
+              "text": "양측, AI·반도체 등 첨단산업 협력 확대 합의, 김 장관은 일본의 한국산 철강제품 반덤핑 조치·조사에 대해 국내 기업 입장이 반영된 합리적 판단 요청",
+              "source": "아주경제",
+              "url": "https://www.ajunews.com/view/20261218143316029"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "일본",
+            "중국"
+          ],
+          "category": "국제·외교",
+          "title": "일본 안보 3문서 개정에 한국·중국 반발",
+          "bullets": [
+            {
+              "text": "외교부, 개정 국가안보전략에 독도를 일본 영토로 명시한 데 대해 주한 일본대사관 총괄공사 초치 및 철회 촉구, 국방부도 주한 일본 방위주재관 초치",
+              "source": "경향신문",
+              "url": "https://www.khan.co.kr/article/202612181848001/"
+            },
+            {
+              "text": "중국 외교부 궈자쿤 대변인, 일본의 핵확산금지조약(NPT)상 비핵 의무는 '부정하거나 회피할 수 없다', '국제사회가 일본의 후속 행동을 주시할 것'이라고 언급",
+              "source": "SBS",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900165"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "대만",
+            "중국"
+          ],
+          "category": "국제·외교",
+          "title": "미 당국자, 중국의 트럼프 대만 발언 인용 '부정확' 반박",
+          "bullets": [
+            {
+              "text": "미국 당국자, G20 이후 트럼프-시진핑 만찬 관련 '트럼프가 대만 총통의 입장과 행동을 지지하지 않았다'는 중국 외교부 설명이 부정확하다고 밝히며 미국의 대만 정책 불변 강조",
+              "source": "VOA",
+              "url": "https://voanews.com/a/us-official-tells-voa-beijing-inaccurately-quoted-trump-on-taiwan-20261218/8237641.html"
             }
           ]
         }
@@ -299,17 +385,41 @@ window.REPORT_DATA = {
             "인도"
           ],
           "category": "대외교역",
-          "title": "인도-미국 1단계 무역협정, 관세 경쟁력 부각",
+          "title": "인도, EU·캐나다·미국과 잇단 무역협정 타결 및 투자 약속 확보",
           "bullets": [
             {
-              "text": "고얄 인도 상공부 장관, 인도-EU FTA 서명 후 브뤼셀에서 대미 잠정협정이 '매우 우호적이고 화기애애한 분위기'에서 협상됐다며 결렬 위기설 일축, GM 작물·유제품 등 민감 농업 분야는 보호",
-              "source": "Millennium Post",
-              "url": "https://www.millenniumpost.in/business/india-us-trade-deal-negotiated-in-an-absolutely-friendly-cordial-atmosphere-goyal-687303"
+              "text": "고얄 상공부 장관, 인도-캐나다 CEPA에 15년간 2,500억달러 FDI 약속 포함, 목표 미달 시 3년 유예 후 관세양허 철회 등 구제조치 가능",
+              "source": "Business Today",
+              "url": "https://www.businesstoday.in/jobs/story/india-canada-trade-deal-250-billion-investment-commitment-to-create-millions-of-jobs-says-piyush-goyal-574430-2026-12-18"
             },
             {
-              "text": "나게스와란 수석경제자문관, 협정안상 인도산 관세 17%로 방글라데시 18%, 베트남·중국 각 20%보다 낮다며 '1~3%포인트 관세 격차도 큰 차이'라고 언급, 협정은 아직 최종 서명 전",
+              "text": "고얄 장관, 1주일 내 EU·캐나다·미국과의 협정 타결을 '해트트릭'으로 표현, 캐나다와 핵심광물 공동 채굴·가공 및 원자력·청정에너지 협력 확대 계획",
               "source": "Business Today",
-              "url": "https://www.businesstoday.in/latest/economy/story/india-at-17-bangladesh-at-18-cea-explains-why-even-a-1-tariff-advantage-in-us-deal-matters-574142-2026-12-17"
+              "url": "https://www.businesstoday.in/jobs/story/india-canada-trade-deal-250-billion-investment-commitment-to-create-millions-of-jobs-says-piyush-goyal-574430-2026-12-18"
+            },
+            {
+              "text": "트럼프 대통령, 인도와의 잠정 무역합의에 대해 '관세는 없을 것', 인도의 대미 6,000억달러 지출 주장, 인도 측은 5년간 5,000억달러 목표이며 법적 구속력 없다는 입장",
+              "source": "Business Today",
+              "url": "https://businesstoday.in/india/story/no-more-tariffs-600-billion-trump-makes-sweeping-claims-on-india-trade-deal-574206-2026-12-18"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "인도"
+          ],
+          "category": "산업동향",
+          "title": "인도 첫 상업용 희토류 영구자석 공장 개소",
+          "bullets": [
+            {
+              "text": "미드웨스트 에너지, 하이데라바드에 연산 500톤 규모 네오디뮴(NdFeB) 소결자석 공장 개소, 투자비 약 2,700만달러, 2029년까지 4,500톤 증설 계획",
+              "source": "Al Jazeera",
+              "url": "https://newswire.lk/2026/12/18/india-opens-rare-earth-magnet-facility-why-that-matters"
+            },
+            {
+              "text": "인도는 영구자석 전량을 수입하며 약 90%를 중국에 의존, 미드웨스트 제품가격은 중국산 대비 25~30% 높아 2029년에야 가격 수준 접근 전망",
+              "source": "Al Jazeera",
+              "url": "https://newswire.lk/2026/12/18/india-opens-rare-earth-magnet-facility-why-that-matters"
             }
           ]
         }
@@ -321,53 +431,25 @@ window.REPORT_DATA = {
       "issues": [
         {
           "countries": [
-            "필리핀"
-          ],
-          "category": "경제동향",
-          "title": "필리핀 중앙은행, 5회 연속 기준금리 인상",
-          "bullets": [
-            {
-              "text": "BSP 통화위원회, 정책금리 25bp 인상해 역레포 금리 5.75%로 결정, 2026년 누적 150bp 긴축…11월 물가상승률 7.4%",
-              "source": "GMA News",
-              "url": "https://www.gmanetwork.com/news/money/economy/1012965/bsp-tightens-policy-for-5th-straight-meeting/story/"
-            },
-            {
-              "text": "레몰로나 총재, 유가 충격과 환율 영향을 '이중고(double whammy)'라고 언급, 페소화는 달러당 64.17페소로 마감",
-              "source": "GMA News",
-              "url": "https://www.gmanetwork.com/news/money/economy/1012965/bsp-tightens-policy-for-5th-straight-meeting/story/"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "싱가포르"
+            "베트남"
           ],
           "category": "대외교역",
-          "title": "싱가포르 11월 비석유 국내수출 증가율 예상 하회",
+          "title": "베트남, 미국과 상호무역협정(ART) 서명·이행 준비",
           "bullets": [
             {
-              "text": "11월 비석유 국내수출(NODX) 전년비 28.3% 증가로 10월 79.8%에서 둔화, 로이터 전망 중간값 51.1% 하회…전자제품은 AI 수요로 149.2% 급증, 비전자제품은 10.2% 감소",
-              "source": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+              "text": "레호아이쭝 베트남 외교장관, 미국과 '상호·공정·균형 무역협정(ART)' 공식 서명을 위한 마무리 작업 및 '협정의 엄격한 이행을 위한 모든 분야의 조건 준비' 언급",
+              "source": "The Investor",
+              "url": "https://theinvestor.vn/vietnam-preparing-necessary-conditions-to-strictly-implement-trade-agreement-with-us-foreign-minister-d20712.html"
             },
             {
-              "text": "한국向 수출 193.9%, 대만向 93.9% 증가한 반면 미국向은 34.3% 감소",
-              "source": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
-            }
-          ]
-        },
-        {
-          "countries": [
-            "태국"
-          ],
-          "category": "산업동향",
-          "title": "태국 11월 산업신뢰지수 상승",
-          "bullets": [
+              "text": "협정은 시장접근·투자·지식재산·디지털경제·의약품·기술무역장벽 포괄, 베트남은 비준 과정에서 무역흑자 리스크 대응 및 특정 시장 의존 완화 행동계획 마련 예정",
+              "source": "The Investor",
+              "url": "https://theinvestor.vn/vietnam-preparing-necessary-conditions-to-strictly-implement-trade-agreement-with-us-foreign-minister-d20712.html"
+            },
             {
-              "text": "태국산업연맹(FTI) 11월 산업신뢰지수 91.4로 10월 89.9에서 상승, 3개월 전망지수는 약 3년 만에 100 상회한 100.8",
-              "source": "Xinhua",
-              "url": "https://english.news.cn/20261217/764c04a554d543d586d81be63bdf1908/c.html"
+              "text": "베트남 1~11월 수출입 총액 약 1조1,372억달러로 35.2% 증가, 컴퓨터·전자제품·부품 수출 1,784억달러로 83.9% 증가",
+              "source": "VietnamPlus(VNA)",
+              "url": "https://en.vietnamplus.vn/vietnams-import-export-turnover-surpasses-11-trillion-usd-post357417.vnp"
             }
           ]
         },
@@ -375,27 +457,70 @@ window.REPORT_DATA = {
           "countries": [
             "베트남"
           ],
-          "category": "대외교역",
-          "title": "미-베트남 상호무역협정(ART) 협상 타결 후속 과제",
+          "category": "국제·외교",
+          "title": "베트남 국회의장, 신임 주베트남 한국대사 접견",
           "bullets": [
             {
-              "text": "12월 14일 미-베트남 '상호·공정·균형 무역협정(ART)' 협상 타결 공동성명 이후 미국의 대베트남 관세율은 아직 미발표, 향후 협정문 공개와 원산지 규정·우회수출 방지 강화가 과제",
-              "source": "VietnamPlus",
-              "url": "https://en.vietnamplus.vn/vietnam-us-art-comprehensive-outcome-serves-national-interests-development-goals-ambassador-post357346.vnp"
+              "text": "쩐타인먼 국회의장, 한국 기업 투자 위한 '투명하고 우호적인 법적 환경' 제공 언급, 한국은 베트남 최대 투자국(누적 등록 1,055억달러)·3위 교역국(1~11월 1,170억달러)",
+              "source": "VietnamPlus(VNA)",
+              "url": "https://en.vietnamplus.vn/national-assembly-president-hosts-new-rok-ambassador-post357451.vnp"
+            },
+            {
+              "text": "양국 2030년 교역 1,500억달러 목표, 신임 대사는 2027년 수교 35주년 행사 및 베트남의 APEC 2027 개최 지원을 우선과제로 제시",
+              "source": "VietnamPlus(VNA)",
+              "url": "https://en.vietnamplus.vn/national-assembly-president-hosts-new-rok-ambassador-post357451.vnp"
             }
           ]
         },
         {
           "countries": [
-            "캄보디아"
+            "말레이시아"
           ],
           "category": "대외교역",
-          "title": "캄보디아 1~11월 교역액 20.7% 증가",
+          "title": "말레이시아 11월 수출 75.4% 급증",
           "bullets": [
             {
-              "text": "1~11월 교역액 710억 달러로 전년 동기 대비 20.7% 증가, 순찬톨 부총리와 참 니물 상무장관이 프놈펜 무역박람회에서 발표",
-              "source": "Xinhua",
-              "url": "https://english.news.cn/20261217/0e7f4d45d2d24f3d8dbba32cdbe84af4/c.html"
+              "text": "말레이시아 11월 수출 2,369억링깃으로 전년 대비 75.4% 증가, 수입 51.3% 증가한 1,949억링깃, 무역흑자 420억링깃",
+              "source": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/18/malaysia-records-75-surge-in-exports-in-november"
+            },
+            {
+              "text": "전기·전자제품 수출 1,227억링깃으로 전년(588억링깃) 대비 2배 이상, 석유제품 179억링깃, 1~11월 교역총액 3조8,000억링깃으로 36% 증가",
+              "source": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/18/malaysia-records-75-surge-in-exports-in-november"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "필리핀"
+          ],
+          "category": "경제동향",
+          "title": "필리핀 11월 국제수지 사상 최대 흑자",
+          "bullets": [
+            {
+              "text": "필리핀 중앙은행 집계 11월 국제수지 42억4,300만달러로 2020년 12월(42억3,600만달러)을 넘어 사상 최대, 10월 14억9,900만달러 적자에서 반전",
+              "source": "GMA News",
+              "url": "https://www.gmanetwork.com/news/money/economy/1013083/philippine-bop-surplus-hits-record-high-in-november/story/"
+            },
+            {
+              "text": "1~11월 누적 국제수지 63억4,300만달러 적자로 전년 동기(48억3,400만달러 적자) 대비 확대",
+              "source": "GMA News",
+              "url": "https://www.gmanetwork.com/news/money/economy/1013083/philippine-bop-surplus-hits-record-high-in-november/story/"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "인도네시아"
+          ],
+          "category": "정책·규제",
+          "title": "미 상무부, 인도네시아 기업 등 47개사 수출통제 명단 추가",
+          "bullets": [
+            {
+              "text": "미 상무부 산업안보국(BIS), 연방관보 고시를 통해 메가스피드 인터내셔널 인도네시아(PT Megaspeed International Indonesia) 등 47개사를 엔티티 리스트에 추가",
+              "source": "Seeking Alpha",
+              "url": "https://seekingalpha.com/news/4684620-commerce-department-adds-47-new-names-to-entity-list-including-megaspeed-indonesia"
             }
           ]
         }
@@ -409,62 +534,144 @@ window.REPORT_DATA = {
           "countries": [
             "이란",
             "UAE",
-            "사우디",
-            "이라크"
+            "기타 중동·아프리카"
           ],
           "category": "중동정세",
-          "title": "이란, 개전 이후 하루 최다 유조선 공격…한국 선사 운영 선박도 피격",
+          "title": "이란, 걸프 해역 유조선 공격 확대",
           "bullets": [
             {
-              "text": "해상보안 소식통 인용, 이란이 24시간 동안 최소 8척의 유조선을 공격해 개전 이후 하루 최다 기록, 이 중 6척은 원유 적재 선박",
-              "source": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-              "altUrl": "https://www.yahoo.com/news/world/articles/iran-attacks-most-tankers-single-194409646.html"
+              "text": "이란, 24시간 동안 최소 8척의 유조선 공격으로 2월 28일 개전 이후 일일 최다, 이라크 바스라항 인근 선적 중 유조선 2척 및 UAE 인근 오만만 선박 2척 피해",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
             },
             {
-              "text": "한국 시노코 운영 마셜제도 선적 유조선 오션 로열티호가 UAE 푸자이라에서 드론 공격으로 화재·선원 1명 부상, 사우디 라스 알카프지 동쪽 96해리에서는 바스라산 원유 약 200만 배럴 적재 멀베리호가 피격돼 선원 3명 실종",
-              "source": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-              "altUrl": "https://www.yahoo.com/news/world/articles/iran-attacks-most-tankers-single-194409646.html"
-            },
-            {
-              "text": "이란 혁명수비대 해군, 호르무즈 해협에서 유조선 4척이 불타고 있다며 해협 관리의 '새로운 국면' 선언(로이터는 독자 확인 불가), 이라크 바스라항 인근에서도 연료 선적 중 유조선 2척이 드론 공격 받아 1척 화재",
-              "source": "Reuters",
-              "url": "https://sundayguardianlive.com/world/brent-crude-oil-price-today-17-december-2026-brent-crude-nears-88-after-fresh-tanker-attacks-in-the-strait-of-hormuz-will-prices-cross-100-per-barrel-check-goldman-sachs-latest-forecast-337370/"
+              "text": "Verisk Maplecroft, 12월 이후 선박 공격의 절반 이상이 호르무즈 해협 밖에서 발생, '이란이 상선 보호에 나선 미국의 비용 증대를 노리는 것'이라는 분석",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
             }
           ]
         },
         {
           "countries": [
-            "이란"
+            "이란",
+            "기타 중동·아프리카"
           ],
           "category": "중동정세",
-          "title": "이란, 대미 협상 재개 전제조건 고수",
+          "title": "미·이란 협상 교착 속 카타르 중재 지속",
           "bullets": [
             {
-              "text": "이란, 미국이 6월 잠정합의상 7개 조건을 이행해야 호르무즈 해협 재개방과 협상 재개가 가능하다는 입장",
-              "source": "Reuters",
-              "url": "https://www.yahoo.com/news/articles/iran-says-no-serious-negotiation-202223857.html"
+              "text": "카타르 총리, 대화가 '모든 역내·국제 위기의 지속가능한 해결을 위한 유일한 수단'이며 합의는 해상 항행의 자유와 에너지 공급 안보를 보장해야 한다고 언급",
+              "source": "The National",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/18/qatari-pm-says-mediation-efforts-between-us-and-iran-continuing/"
             },
             {
-              "text": "아락치 외무장관, 협상 교착 원인으로 미국의 제재 의존과 '백악관 내 혼선'을 지목",
+              "text": "카타르 에너지장관, 이란 공격으로 피해를 입은 시설의 예상보다 빠른 가동 재개 전망, 펄(Pearl) GTL 플랜트는 '수 주 내' 재가동 예상",
+              "source": "The National",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/18/qatari-pm-says-mediation-efforts-between-us-and-iran-continuing/"
+            },
+            {
+              "text": "아락치 이란 외무장관, '전쟁은 미국이 패배를 인정할 때 끝날 것', 봉쇄를 포함한 최근 제재 전면 해제 요구 및 요구 충족 시 호르무즈 해협 재개와 최종 합의 협상 개시 언급",
+              "source": "Tehran Times",
+              "url": "https://www.tehrantimes.com/news/533278/Araghchi-War-will-end-when-US-accepts-defeat"
+            }
+          ]
+        },
+        {
+          "countries": [
+            "UAE",
+            "기타 중동·아프리카"
+          ],
+          "category": "대외교역",
+          "title": "중동 산유국-아시아 수요처 간 2027년 원유 장기계약 협상 지연",
+          "bullets": [
+            {
+              "text": "중국의 2026년 중동산 원유 수입 전년 대비 약 26% 감소한 일 400만 배럴 미만으로 2017~2018년 이후 최저 전망(Kpler), 인도의 1~11월 중동산 수입은 13.6% 감소한 일 200만 배럴",
               "source": "Reuters",
-              "url": "https://www.yahoo.com/news/articles/iran-says-no-serious-negotiation-202223857.html"
+              "url": "https://www.bairdmaritime.com/shipping/tankers/top-asian-buyers-stall-2027-middle-east-oil-supply-deals-as-they-seek-better-terms"
+            },
+            {
+              "text": "인도 국영 정유사들은 불가항력 조항 강화 추진, 인펙스·엑손모빌도 아부다비 해상 지분원유 2027년 연간계약 미체결, 일부 산유국은 2027년 미인도 물량 보전 요구",
+              "source": "Reuters",
+              "url": "https://www.bairdmaritime.com/shipping/tankers/top-asian-buyers-stall-2027-middle-east-oil-supply-deals-as-they-seek-better-terms"
+            },
+            {
+              "text": "일본은 중동산 원유 계약 확대·전략비축 확충과 함께 UAE산 구매 확대",
+              "source": "Reuters",
+              "url": "https://www.bairdmaritime.com/shipping/tankers/top-asian-buyers-stall-2027-middle-east-oil-supply-deals-as-they-seek-better-terms"
             }
           ]
         }
       ]
     }
   ],
-  "reports": [],
+  "reports": [
+    {
+      "org": "KOTRA",
+      "title": "2026 러시아 투자실무 가이드 : 노무관리 편",
+      "date": "2026-12-18",
+      "department": "cis",
+      "countries": [
+        "러시아"
+      ],
+      "url": "https://dream.kotra.or.kr/kotranews/cms/indReport/actionIndReportDetail.do?pRptNo=14346&pHotClipTyName=DEEP&MENU_ID=280&CONTENTS_NO=1"
+    },
+    {
+      "org": "KOTRA",
+      "title": "중국의 대한국 수입구조 분석 (2015년과 2025년 비교)",
+      "date": "2026-12-17",
+      "department": "neasia",
+      "countries": [
+        "중국"
+      ],
+      "url": "https://dream.kotra.or.kr/kotranews/cms/indReport/actionIndReportDetail.do?pRptNo=14344&pHotClipTyName=DEEP&MENU_ID=280&CONTENTS_NO=1"
+    },
+    {
+      "org": "KOTRA",
+      "title": "포스트 차이나 인도, 한류에서 찾는 새로운 비즈니스 기회",
+      "date": "2026-12-17",
+      "department": "india",
+      "countries": [
+        "인도"
+      ],
+      "url": "https://dream.kotra.or.kr/kotranews/cms/indReport/actionIndReportDetail.do?pRptNo=14345&pHotClipTyName=DEEP&MENU_ID=280&CONTENTS_NO=1"
+    },
+    {
+      "org": "KOTRA",
+      "title": "인도 AI 산업 밸류체인별 동향과 우리 기업의 진출기회",
+      "date": "2026-12-15",
+      "department": "india",
+      "countries": [
+        "인도"
+      ],
+      "url": "https://dream.kotra.or.kr/kotranews/cms/indReport/actionIndReportDetail.do?pRptNo=14341&pHotClipTyName=DEEP&MENU_ID=280&CONTENTS_NO=1"
+    },
+    {
+      "org": "KIEP",
+      "title": "동남아시아 지역 문화콘텐츠 발굴과 활용: 한-아세안 문화협력 심화 전략 연구",
+      "date": "2026-12-15",
+      "department": "asean",
+      "countries": [
+        "기타 아세안"
+      ],
+      "url": "https://www.kiep.go.kr/galleryDownload.es?bid=0001&list_no=12769&seq=1"
+    },
+    {
+      "org": "KOTRA",
+      "title": "[2026.12.18.] 중동 주간 정세 및 유가·물류 동향",
+      "date": "2026-12-18",
+      "department": "mea",
+      "countries": [
+        "기타 중동·아프리카"
+      ],
+      "url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?pNttSn=245877&SITE_NO=3&MENU_ID=290&CONTENTS_NO=1&bbsGbn=464&bbsSn=464"
+    }
+  ],
   "notes": [
-    "원문 URL 미확인: Reuters 'Iran says no serious negotiation process with US underway' (Yahoo 재게재 URL 사용, Arab News에도 재게재)",
-    "원문 URL 미확인: Reuters 유가 기사(17일 07:33 GMT 기준 시세) — Sunday Guardian 재게재 URL 사용, publishedAt은 해당 페이지 최종 수정 시각",
-    "원문 URL 미확인: Reuters 'US, China working to extend trade truce, Beijing says' — NBC News 게재본 사용",
-    "일부 매체(Civil Georgia, AKIpress, Neftegaz.RU, VietnamPlus, Xinhua)는 페이지에 시간대 표기가 없어 현지 표준시 기준으로 publishedAt 기재",
-    "Kommersant·RBC: 최근 48시간 내 한국 관련 통상 기사 미확인",
-    "경제단체 보고서: KIEP 오늘의 세계경제(12.17 고환율의 산업별 파급효과)·세계경제 포커스(12.15 미국 AI 투자 확대) 확인했으나 소관과 국가 연계 보고서 아님, KITA 트레이드 브리프(12.16 한-EU 경제협력 3.0)는 EU 대상으로 제외, 수은 해외경제연구소·현대경제연구원 사이트 접속 불가",
-    "일본은행 금리 결정(12.18)은 수집 구간 이후로 미반영",
-    "인사 변동: 소관 국가 대상 최근 24~48시간 내 확인된 국가원수·총리·장관·통상경제 차관·대사 변동 없음"
+    "원문 URL 미확인: Reuters 'Top Asian buyers stall 2027 Middle East oil supply deals as they seek better terms' (Baird Maritime 재게재본 사용, 게시시각 시간대 미표기로 발행처 소재지 기준 +08:00 적용)",
+    "원문 URL 미확인: Reuters 'Japan's core consumer inflation jumps' (Yahoo Finance 재게재본 사용)",
+    "원문 URL 미확인: Al Jazeera 'India opens rare-earth magnet facility: Why that matters' (Newswire.lk 재게재본 사용)",
+    "게시시각 시간대 미표기 기사는 발행지 현지 시간대 적용: Interfax(+03:00), The National(+04:00), Tehran Times(+03:30), VOA(-05:00)",
+    "Kommersant·RBC 한국 관련 48시간 내 기사 미확인",
+    "KOTRA 보고서는 상세 페이지에 PDF 첨부 확인(직링크 미노출), KITA 트레이드 브리프(12.16·12.17 발간)는 PDF 링크 미확인으로 제외"
   ]
 };
