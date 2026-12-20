@@ -4,6 +4,8 @@
 # 종료 코드: 성공 0 / 실패 시 마지막으로 실행한 러너(Codex)의 종료 코드. 0일 때만 `python3 tools/publish_daily.py` 진행.
 # 어느 러너가 썼는지는 마지막 줄 "RESEARCH_ENGINE=claude|codex" 로 출력된다.
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# 루틴 실행 환경의 PATH에 ~/.local/bin 이 빠져 claude-work·codex를 못 찾는 경우(rc=2)를 막는다.
+export PATH="$HOME/.local/bin:$PATH"
 bash "$DIR/run_claude_research.sh" "$@"; RC=$?
 if [ $RC -eq 0 ]; then echo "RESEARCH_ENGINE=claude"; exit 0; fi
 echo "[fallback] Claude 실패(rc=$RC) → Codex로 대체 실행" >&2
