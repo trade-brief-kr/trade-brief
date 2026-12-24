@@ -1,0 +1,440 @@
+{
+ "date": "2026-12-23",
+ "order": [
+  "neasia",
+  "mea",
+  "asean",
+  "cis",
+  "india"
+ ],
+ "departments": [
+  {
+   "id": "cis",
+   "core": "EU 22차 대러 제재, 제3국 거래까지 규제 범위 확대",
+   "why": {
+    "text": "러시아 군수산업 연계 제3국 기업·개인 115곳이 추가되고, 중앙아시아 소재 은행·결제사도 제재 대상에 포함",
+    "source": "글로벌이코노믹",
+    "url": "https://www.g-enews.com/article/World/2026/12/202612181612083989fda4f5ab74_1"
+   },
+   "change": {
+    "text": "12.17 채택에 이어, 러시아 보험 가입 유조선·LNG선의 EU 항만 이용 금지가 2027.3.19부터 적용되는 것으로 보도",
+    "source": "Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/22/eu-tightens-the-net-on-russian-tankers-as-shadow-fleet-sanctions-reach-735-vessels"
+   },
+   "stat": {
+    "name": "한국의 키르기스스탄 중고차 수출액",
+    "value": "26.2억 달러",
+    "basis": "2025년 1~10월. 한국 중고차 수출국 중 1위",
+    "meaning": "러시아 우회수출 통로로 지목되는 거래의 규모. 정상 거래도 포함된 금액",
+    "source": "경향신문",
+    "url": "https://v.daum.net/v/20251221151503809"
+   },
+   "facts": [
+    {
+     "text": "한국의 키르기스스탄 자동차 수출액은 2024년에 전년보다 57.2% 증가. 관계 기관은 업계 설명회에서 러시아 우회수출 급증에 주의를 당부",
+     "source": "무역안보관리원 게재 기고, 2025.12",
+     "url": "https://www.kctdi.or.kr/kctdi/research/research11.do?mode=view&articleNo=5078"
+    }
+   ],
+   "views": [
+    {
+     "by": "산업연구원 연구원",
+     "text": "키르기스스탄이 러시아 재수출 통로로 활용되면서 고가 중고차 위주로 수출되는 것으로 추정",
+     "source": "무역안보관리원 게재 기고, 2025.12",
+     "url": "https://www.kctdi.or.kr/kctdi/research/research11.do?mode=view&articleNo=5078"
+    },
+    {
+     "by": "로펌 Clark Hill",
+     "text": "제재 명단 조회만으로는 부족하며, 주문이 비정상적으로 늘어난 제3국 유통사는 최종 사용자와 결제 구조까지 확인할 필요",
+     "source": "Clark Hill",
+     "url": "https://www.clarkhill.com/news-events/news/eu-22nd-russia-sanctions-package-business-impacts/"
+    }
+   ],
+   "checks": [
+    {
+     "text": "키르기스스탄 수출 상위 품목과 EU 우회 우려 품목의 중복 여부",
+     "where": "관세청 수출입무역통계, EU 집행위 공동 고우선 품목 목록"
+    },
+    {
+     "text": "추가 지정된 제3국 기업·은행 명단",
+     "where": "EU 관보"
+    },
+    {
+     "text": "러시아 보험 가입 유조선·LNG선 규제의 예외 조항",
+     "where": "EU 관보"
+    }
+   ]
+  },
+  {
+   "id": "neasia",
+   "core": "미 반도체 수출통제법 서명 대기, 삼성·SK 중국 공장 장비 허가는 12월 31일 만료",
+   "why": {
+    "text": "올해 장비 반입 허가가 31일 끝나지만 내년도 허가 범위는 아직 확정되지 않음",
+    "source": "서울신문",
+    "url": "https://seoul.co.kr/news/economy/2026/12/22/20261222029002"
+   },
+   "change": {
+    "text": "미 하원의 331 대 0 가결 이후 중국 상무부가 대응조치를 경고",
+    "source": "AP",
+    "url": "https://www.koreajoongangdaily.com/world/china-warns-of-retaliation-over-us-ai-curbs/13036291"
+   },
+   "stat": {
+    "name": "한국의 반도체·디스플레이 제조장비와 부품의 중국 수출액",
+    "value": "43.8억 달러",
+    "basis": "2025년 연간. 이 품목 전체 수출 92.2억 달러의 47.5%",
+    "meaning": "장비 수출통제가 동맹국으로 확대될 때 영향권에 들 수 있는 수출 규모. 디스플레이 장비도 포함되어 전액이 규제 대상은 아님",
+    "source": "중소기업투데이",
+    "url": "http://www.sbiztoday.kr/news/articleView.html?idxno=27693"
+   },
+   "facts": [
+    {
+     "text": "기존 중국 공장은 새 통제의 예외가 될 여지가 있으나 법안에 한국 기업명은 없음",
+     "source": "VOA",
+     "url": "https://www.voakorea.com/a/8238807.html"
+    },
+    {
+     "text": "이미 납품한 통제 장비의 수리·원격 지원에도 허가가 필요하며, HBM용 본더도 통제 대상",
+     "source": "디일렉",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=67119"
+    }
+   ],
+   "views": [
+    {
+     "by": "서울신문",
+     "text": "국내 장비업체는 중국에 팔 수 있는 장비가 줄고 이미 판매한 장비의 유지·보수에도 제약이 생길 수 있음",
+     "source": "서울신문",
+     "url": "https://seoul.co.kr/news/economy/2026/12/22/20261222029002"
+    },
+    {
+     "by": "서울경제",
+     "text": "중국 메모리 업체의 첨단 장비 확보가 어려워져 삼성전자·SK하이닉스는 기술 격차 유지에 유리",
+     "source": "서울경제",
+     "url": "https://m.sedaily.com/article/20129955"
+    },
+    {
+     "by": "데일리안",
+     "text": "내년 허가에 차세대 메모리용 공정 전환 장비가 포함될지가 업계의 관건",
+     "source": "데일리안",
+     "url": "https://www.dailian.co.kr/news/view/1729866/"
+    }
+   ],
+   "checks": [
+    {
+     "text": "2027년분 장비 반입 허가의 발급 시점과 범위",
+     "where": "미 상무부 발표, 삼성전자·SK하이닉스 공시"
+    },
+    {
+     "text": "법안의 기존 공장 예외 요건",
+     "where": "미 의회 S.6088 법안 원문"
+    },
+    {
+     "text": "중국 대응조치의 대상 품목과 국가",
+     "where": "중국 상무부 공고"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "core": "인도·EU FTA 서명 이후 한·인도 CEPA 개선협상이 쟁점으로 지속",
+   "why": {
+    "text": "EU산 자동차·기계·화학제품·철강의 인도 관세가 낮아지면 한국이 CEPA로 얻은 관세 혜택이 줄어드는 품목이 생길 수 있음",
+    "source": "중소기업투데이",
+    "url": "http://www.sbiztoday.kr/news/articleView.html?idxno=27726"
+   },
+   "change": {
+    "text": "오늘 새로 수집된 기사 없음. 12.16 인도·EU FTA 서명 이후 이어지는 쟁점을 표시",
+    "source": "세계일보",
+    "url": "https://www.segye.com/newsView/20261217516504"
+   },
+   "stat": {
+    "name": "인도가 한국산에 아직 관세를 매기는 품목 비중",
+    "value": "33.1%",
+    "basis": "2026년 7월 기준. 인도 전체 관세품목 1만 2,124개 중 약 4,011개",
+    "meaning": "EU산 관세가 낮아질 때 한국산이 상대적으로 불리해질 수 있는 품목의 범위",
+    "source": "중소기업투데이",
+    "url": "http://www.sbiztoday.kr/news/articleView.html?idxno=27726"
+   },
+   "facts": [
+    {
+     "text": "한·인도 CEPA 제14차 개선협상이 12.1~3 뉴델리에서 열림. 4월 정상회담 이후 세 번째",
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20261201104309484"
+    },
+    {
+     "text": "한국의 인도 수출액은 최근 1년(2025.10~2026.9) 240.5억 달러로, 2025년 연간 192.3억 달러보다 많음. 전 품목 합계",
+     "source": "관세청",
+     "url": "https://tradedata.go.kr"
+    }
+   ],
+   "views": [
+    {
+     "by": "한국무역협회",
+     "text": "인도·EU FTA가 발효되면 자동차 외에 기계·전자기기 등에서도 인도 시장 경쟁이 심화할 수 있음(2026.3 보고서)",
+     "source": "세계일보",
+     "url": "https://news.nate.com/view/20261217n34815"
+    },
+    {
+     "by": "머니투데이",
+     "text": "한국 자동차는 인도에서, 철강은 유럽에서 경쟁 압박이 커짐",
+     "source": "머니투데이",
+     "url": "https://m.news.nate.com/view/20261217n22630"
+    }
+   ],
+   "checks": [
+    {
+     "text": "한·인도 CEPA 차기 협상 일정",
+     "where": "정부 보도자료"
+    },
+    {
+     "text": "인도의 EU 양허 수준과 한·인도 CEPA 양허 수준 비교",
+     "where": "EU 집행위 협정문, FTA 포털"
+    },
+    {
+     "text": "인도·EU FTA 발효 시점",
+     "where": "EU 이사회·유럽의회 발표"
+    }
+   ]
+  },
+  {
+   "id": "asean",
+   "core": "인도네시아, 1월 1일부터 석탄·팜유·페로니켈 수출 전 국영기관 검증 의무화",
+   "why": {
+    "text": "수출신고 전에 국영기관 DSI의 서류 검증을 거쳐야 하며, 계약당 250만 루피아와 신고 수출가액의 0.5%가 수수료로 부과",
+    "source": "The Star",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/indonesia-imposes-05-additional-fee-on-coal-cpo-nickel-exports"
+   },
+   "change": {
+    "text": "무역부 규정 2026년 제36·37·38호로 세부 절차 발표",
+    "source": "ANTARA",
+    "url": "https://en.antaranews.com/news/451037/trade-ministry-introduces-new-rules-for-coal-cpo-ferroalloy-exports"
+   },
+   "stat": {
+    "name": "한국의 인도네시아산 유연탄 수입액",
+    "value": "20.5억 달러",
+    "basis": "2025년 연간. 물량으로는 전체 유연탄 수입의 25.4%",
+    "meaning": "1월 1일부터 수출 검증과 수수료가 적용되는 품목의 수입 규모",
+    "source": "녹색경제신문",
+    "url": "https://www.greened.kr/news/articleView.html?idxno=358335"
+   },
+   "facts": [
+    {
+     "text": "미국 301조 관세안은 베트남 최대 35%(협정 타결 시 20%), 인도네시아·말레이시아·태국 최대 18%. 베트남산 스마트폰은 면제 목록에 포함",
+     "source": "아이뉴스24",
+     "url": "https://www.inews24.com/view/2030931"
+    }
+   ],
+   "views": [
+    {
+     "by": "녹색경제신문",
+     "text": "지난해 유연탄 수입액에 수수료 0.5%를 단순 적용하면 연간 1,000만 달러 이상의 추가 비용 발생",
+     "source": "녹색경제신문",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=358335"
+    },
+    {
+     "by": "BigMint",
+     "text": "DSI 검증으로 준수 요건이 강화되고 선적 일정에 차질이 생길 수 있음",
+     "source": "BigMint",
+     "url": "https://www.bigmint.co/insights/detail/from-1-jan27-indonesias-coal-exports-must-clear-state-run-platform-before-reaching-customs-817983"
+    },
+    {
+     "by": "이투데이",
+     "text": "미국이 베트남을 경유한 중국산 우회수출을 막으면서 삼성·LG 등 현지 진출 기업의 공급망 관리와 통관 부담이 커질 수 있음",
+     "source": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2661232"
+    }
+   ],
+   "checks": [
+    {
+     "text": "검증 대상 품목 코드와 기존 계약 경과 규정",
+     "where": "인도네시아 무역부 규정 원문"
+    },
+    {
+     "text": "301조 관세안의 국가별 면제 품목",
+     "where": "USTR 관보 공고"
+    },
+    {
+     "text": "말레이시아 연정 이탈 이후 통상 담당 장관의 사임 수리 여부",
+     "where": "말레이시아 총리실 발표"
+    }
+   ]
+  },
+  {
+   "id": "mea",
+   "core": "유조선·에너지 시설 공격이 사우디·이라크·UAE로 이어지며 브렌트유 93.90달러",
+   "why": {
+    "text": "브렌트유가 5거래일 동안 약 13% 상승",
+    "source": "Bloomberg",
+    "url": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
+   },
+   "change": {
+    "text": "지난주 유조선 연쇄 피격에 이어 사우디 지잔항 피격이 확인됨. 가스시설과 아람코 시설 공격은 후티 측 주장 단계",
+    "source": "Reuters",
+    "url": "https://www.sowetan.co.za/news/world/2026-12-22-yemens-houthis-say-they-carried-out-multiple-attacks-across-saudi-arabia/"
+   },
+   "stat": {
+    "name": "한국이 수입하는 원유 중 중동산 비중",
+    "value": "61.8%",
+    "basis": "2026년 1~8월. 2025년에는 69.1%",
+    "meaning": "중동 수송로가 막힐 때 공급 차질에 노출되는 원유의 비중",
+    "source": "쿠키뉴스",
+    "url": "https://www.kukinews.com/article/view/kuk202611240144"
+   },
+   "facts": [
+    {
+     "text": "가스공사가 2028년부터 3년간 연 최대 200만 t의 LNG를 들여오는 계약 체결. 8일 공개된 연 160만 t 계약과의 관계는 설명되지 않음",
+     "source": "토큰포스트",
+     "url": "https://www.tokenpost.kr/news/economy/458763"
+    },
+    {
+     "text": "가스공사는 2027년 3월 말까지의 동절기 LNG 물량을 이미 확보했다고 설명(11월 보도)",
+     "source": "미디어펜",
+     "url": "https://www.mediapen.com/news/view/1137725"
+    }
+   ],
+   "views": [
+    {
+     "by": "국제에너지기구(IEA)",
+     "text": "유조선과 에너지 기반시설 공격이 석유 공급 회복을 늦출 수 있고, 디젤·가스오일 시장의 긴장은 2027년까지 이어질 수 있음",
+     "source": "재경일보",
+     "url": "https://news.jkn.co.kr/post/1187863"
+    },
+    {
+     "by": "재경일보",
+     "text": "해협이 바로 막히지 않더라도 운항 위험과 보험료 상승, 우회 수송이 이어지면 유가 변동성이 커질 수 있음",
+     "source": "재경일보",
+     "url": "https://news.jkn.co.kr/post/1174794"
+    }
+   ],
+   "checks": [
+    {
+     "text": "사우디 가스시설·아람코 시설의 실제 피해 여부",
+     "where": "사우디 에너지부 발표"
+    },
+    {
+     "text": "해당 해역의 선박 피격과 통항 상황",
+     "where": "UKMTO 공지"
+    },
+    {
+     "text": "카타르의 2027년 LNG 인도 물량",
+     "where": "카타르에너지·가스공사 발표"
+    }
+   ]
+  }
+ ],
+ "schedule": [
+  {
+   "date": "2026-12-24",
+   "dept": [
+    "cis"
+   ],
+   "text": "러시아 발표 휴전 1차(~12.26). 이후 12.31~1.2, 1.6~1.8",
+   "source": "Kommersant",
+   "url": "https://www.kommersant.ru/doc/9187588"
+  },
+  {
+   "date": "2026-12-31",
+   "dept": [
+    "neasia"
+   ],
+   "text": "삼성·SK 중국 공장의 2026년분 장비 반입 허가 만료",
+   "short": "중국 공장 장비 허가 만료",
+   "source": "서울신문",
+   "url": "https://seoul.co.kr/news/economy/2026/12/22/20261222029002"
+  },
+  {
+   "date": "2027-01-01",
+   "dept": [
+    "asean"
+   ],
+   "text": "인도네시아 석탄·팜유·페로니켈 수출 전 검증 시행",
+   "short": "수출 전 검증 시행",
+   "source": "ANTARA",
+   "url": "https://en.antaranews.com/news/451037/trade-ministry-introduces-new-rules-for-coal-cpo-ferroalloy-exports"
+  },
+  {
+   "date": "2027-01-05",
+   "dept": [
+    "asean",
+    "india"
+   ],
+   "text": "미국 301조 과잉생산 관세안 서면 의견 마감",
+   "short": "301조 의견 마감",
+   "source": "FreightWaves",
+   "url": "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush"
+  },
+  {
+   "date": "2027-01-10",
+   "dept": [
+    "neasia"
+   ],
+   "text": "미·중 무역휴전 만료. 연장 협의 중",
+   "source": "Bloomberg",
+   "url": "https://finance.yahoo.com/economy/policy/articles/china-rare-earth-magnet-exports-023613381.html"
+  },
+  {
+   "date": "2027-01-25",
+   "dept": [
+    "asean"
+   ],
+   "text": "미국 301조 인도네시아 관세안 청문회",
+   "source": "IntelliNews",
+   "url": "https://finance.yahoo.com/economy/policy/articles/indonesias-patched-us-trade-deal-090655053.html"
+  },
+  {
+   "date": "2027-01-31",
+   "dept": [
+    "cis"
+   ],
+   "text": "러시아 석유제품 수출 제한 기한",
+   "source": "Kommersant",
+   "url": "https://www.kommersant.ru/doc/9204099"
+  },
+  {
+   "date": "2027-03-01",
+   "dept": [
+    "asean"
+   ],
+   "text": "인도네시아 팜유 수출승인·검정보고서 요건 시행",
+   "source": "ANTARA",
+   "url": "https://en.antaranews.com/news/451085/indonesias-danantara-unit-to-vet-coal-palm-oil-exports-from-2027"
+  },
+  {
+   "date": "2027-03-19",
+   "dept": [
+    "cis"
+   ],
+   "main": true,
+   "text": "EU, 러시아 보험 가입 유조선·LNG선의 항만 이용 금지",
+   "short": "러시아 보험 선박 규제",
+   "source": "Cyprus Mail",
+   "url": "https://cyprus-mail.com/2026/12/22/eu-tightens-the-net-on-russian-tankers-as-shadow-fleet-sanctions-reach-735-vessels"
+  },
+  {
+   "date": "2027-04-01",
+   "dept": [
+    "neasia"
+   ],
+   "text": "중국 신에너지차 수출 부가세 환급률 13%에서 9%로 인하",
+   "source": "신화통신",
+   "url": "https://english.news.cn/20261219/9d6ba9c678a748058aac1fb4d05c7127/c.html"
+  },
+  {
+   "date": "",
+   "dept": [
+    "neasia"
+   ],
+   "text": "미 수출통제법 대통령 서명. 제정 후 90일 내 핵심 장비 목록, 150일 내 관련 규정 마련",
+   "source": "디일렉",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67119"
+  },
+  {
+   "date": "",
+   "dept": [
+    "mea"
+   ],
+   "text": "미국의 대이란 추가 공습 여부. 이스라엘 새 정부 구성 후 결정한다는 입장",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+  }
+ ]
+}
