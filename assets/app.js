@@ -40,7 +40,7 @@
   const bullets=items=>`<ul>${items.map(b=>`<li class="bullet">${esc(b.text)} ${source(b)}</li>`).join('')}</ul>`;
   function issueHTML(i){return `<article class="issue"><div class="meta">[${esc(i.countries.join(', '))}, <span class="badge cat-${CATEGORIES.indexOf(i.category)}">${esc(i.category)}</span>]</div><h3>${esc(i.title)}</h3>${bullets(i.bullets)}</article>`;}
   const personnelTitle='국가별 주요 인사 변동';
-  const personnelPeriod=()=>data.date>='2026-12-16'?'최근 7일':'최근 30일';
+  const personnelPeriod=()=>data.date>='2026-12-24'?'최근 3일':data.date>='2026-12-16'?'최근 7일':'최근 30일';
   const noPersonnel=()=>`${personnelPeriod()} 내 확인된 주요 인사 변동 없음`;
   const shortDate=date=>date.split('-').slice(1).map(Number).join('/');
   function personnelGroups(){
@@ -59,14 +59,42 @@
     }
     return [...groups].sort(([a],[b])=>priority(a)-priority(b));
   }
-  function personnelHTML(){
-    if(!Array.isArray(data.personnelChanges))return '';
-    const groups=personnelGroups().map(([country,items])=>`
-      <article class="issue"><h3>${esc(country)}</h3><ul>${items.map(item=>`
+  function isCorePosition(position){
+    // 겸직·일괄 인사는 직위별로 판단해 뒤의 차관 표기가 앞의 장관을 가리지 않게 한다.
+    return position.replace(/\([^()]*\)/g,'').split(/[,，/·]|\s+(?:겸|등|및)\s+/).some(part=>{
+      const title=part.replace(/\s+/g,'');
+      if(/(?:^|\s)부장관/.test(part)||/차관|부부장관|부[-–]/.test(title))return false;
+      if(/부(?:통령|대통령|총리|국가주석|총서기)/.test(title))return false;
+      if(/(?:대통령|총리|국왕|국가주석|최고지도자|총서기|국가원수)(?:권한대행|직무대행|대행)?$/.test(title))return true;
+      return /(?:산업|통상|무역|경제|상무|재무|재정|석유|에너지|투자)[가-힣]*장관$/.test(title);
+    });
+  }
+  function personnelList(items){
+    return `<ul>${items.map(item=>`
         <li><time datetime="${esc(item.date)}">${esc(shortDate(item.date))}</time>
           <div><strong>${esc(item.position)}</strong> <span class="badge">${esc(item.change)}</span>
           ${esc(item.person)} ${source(item)}${item.note?`<div class="muted">${esc(item.note)}</div>`:''}</div>
-        </li>`).join('')}</ul></article>`).join('');
+        </li>`).join('')}</ul>`;
+  }
+  function personnelHTML(){
+    if(!Array.isArray(data.personnelChanges))return '';
+    const groups=personnelGroups().map(([country,items])=>{
+      const core=[],secondary=[];
+      for(const item of items){
+        const list=isCorePosition(item.position)?core:secondary;
+        list.push(item);
+      }
+      let body=core.length?personnelList(core):'';
+      if(secondary.length){
+        const first=secondary[0];
+        const preview=core.length?'외':`<span class="personnel-preview">${esc(first.position)} ${esc(first.change)}</span>`;
+        const count=!core.length&&secondary.length>1?'등 ':'';
+        body+=`<details><summary>${preview} <span>${count}${secondary.length}건</span>
+          <span class="expand">펼쳐보기</span><span class="collapse">접기</span></summary>
+          ${personnelList(secondary)}</details>`;
+      }
+      return `<article class="issue"><h3>${esc(country)}</h3>${body}</article>`;
+    }).join('');
     return `<section class="card personnel"><h2>${personnelTitle}${groups?`<small>${personnelPeriod()}</small>`:''}</h2>${groups||`<p class="muted">${noPersonnel()}</p>`}</section>`;
   }
   function personnelText(){

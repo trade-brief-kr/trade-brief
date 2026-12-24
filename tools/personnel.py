@@ -21,7 +21,13 @@ def merge_personnel_changes(report_date, new_items, archive_dir):
         raise ValueError('personnelChanges: 배열이어야 합니다.')
     previous = max((p for p in archive_dir.glob('????-??-??.json') if p.stem < report_date),
                    default=None)
-    retention_days = 7 if report_date >= '2026-12-16' else 30
+    # 보고일별 이월 기간(30일 → 7일 → 3일)의 시작일과 보고일을 모두 포함한다.
+    if report_date >= '2026-12-24':
+        retention_days = 3
+    elif report_date >= '2026-12-16':
+        retention_days = 7
+    else:
+        retention_days = 30
     cutoff = (date.fromisoformat(report_date) - timedelta(days=retention_days)).isoformat()
     unique = {}
     if previous:
