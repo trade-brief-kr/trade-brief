@@ -1,0 +1,973 @@
+{
+  "date": "2026-12-28",
+  "order": [
+    "neasia",
+    "mea",
+    "asean",
+    "cis",
+    "india"
+  ],
+  "departments": [
+    {
+      "id": "neasia",
+      "core": "미국 측, 의회 만장일치 통과 수출통제현대화법(Export Controls Modernization Act)에 서명하지 않되 거부권도 행사하지 않아 발효 허용 입장. 1.1까지 서명·거부권 행사가 없으면 자동 발효, 동맹국 수출통제 동참 압박 조항(MATCH Act) 포함 및 중국 상무부 반발",
+      "why": {
+        "text": "법안은 12.21 대통령에 송부, 1.1까지 서명·거부권 행사가 없으면 자동 발효. 동맹국의 수출통제 동참을 압박하는 MATCH Act 포함",
+        "source": "NBC News",
+        "url": "https://nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142"
+      },
+      "change": {
+        "text": "미국 측, 법안이 ‘불필요하고 중국과의 관계에 심각한 피해’라며 서명 거부. 다만 거부권은 행사하지 않아 법안 발효 허용 입장",
+        "source": "NBC News",
+        "url": "https://nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142"
+      },
+      "stat": null,
+      "facts": [
+        {
+          "text": "중국 상무부, 미국이 ‘국가안보 개념을 과도하게 확대’한다고 반발. 네덜란드 측은 법안이 ‘불필요하고 현명하지 못하다’고 비판(각 측 주장)",
+          "source": "NBC News",
+          "url": "https://nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142"
+        },
+        {
+          "text": "미국 측, 트루스소셜에서 해당 법안이 ‘미국 농민에게 그 어떤 법안보다 큰 피해’를 준다며 ‘잘못된 법안이 진행되도록 허용하되 서명은 하지 않겠다’고 언급",
+          "source": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+        },
+        {
+          "text": "미국, 2027.1.1부터 국방조달 중국산 희토류 제한을 채굴·분리·정련 단계로 확대. LS전선(호주 Lynas 원료–베트남 금속가공–한·미 자석 생산), 포스코인터내셔널, 고려아연 등 ‘중국 외 공급망’ 구축 추진",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/en/article/202612271518017/"
+        },
+        {
+          "text": "중국 11월 공업이익 전년 동월 대비 4.9% 증가로 10월(20.1%) 대비 급격히 둔화, 8월 이후 최저 증가율. 1~11월 공업이익 7조 4,500억 위안으로 14.8% 증가(1~10월 16%), 컴퓨터·통신·전자 제조업 103.1% 증가, 자동차 -28.5%·가구 -41.7%",
+          "source": "Reuters",
+          "url": "https://asia.nikkei.com/economy/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+        },
+        {
+          "text": "미 센서스국 자료 기준 2025.11~2026.10 미국의 대만산 수입 2,933억 달러로 중국산(2,895억 달러)을 34년 만에 처음 추월. 대만산 수입 66.8% 증가, 중국산 15.5% 감소",
+          "source": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/business/202612270008"
+        },
+        {
+          "text": "중국 교통운수부, 대만 동부 해역에서 ‘해상 행정관할권 전면 행사’ 목적의 4일간 ‘특별 해상법집행 작전’ 종료 발표. 대만은 ‘항행의 자유를 행사하는 선박에 대한 괴롭힘’이라며 규탄",
+          "source": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/politics/202612270005"
+        },
+        {
+          "text": "일본 완성차업체, 해외 생산차의 국내 판매 모델 2026년 26종으로 전년 대비 2배·사상 최대 전망, 도요타·스즈키 주도",
+          "source": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home"
+        }
+      ],
+      "views": [
+        {
+          "by": "경향신문",
+          "text": "미국 수출통제 강화에 대응한 중국의 희토류 수출통제 확대 가능성 제기",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/en/article/202612271518017/"
+        }
+      ],
+      "checks": [
+        {
+          "text": "수출통제현대화법이 2027.1.1까지 서명·거부권 행사 없이 자동 발효되어 법률로 공포되는가?",
+          "where": "미 의회 법안 진행 기록(congress.gov), 미 연방관보"
+        },
+        {
+          "text": "법안 원문의 MATCH Act 조항상 동맹국 수출통제 동참 요구의 대상 장비 범위와 미이행 시 조치는 어떻게 규정되는가?",
+          "where": "미 의회 법안 원문(congress.gov)"
+        },
+        {
+          "text": "2027.1.1부터 확대되는 미 국방조달 중국산 희토류 제한 규정에 채굴·분리·정련 단계별 원산지 판정 기준과 예외 요건이 명시되는가?",
+          "where": "미 연방관보, 미 국방조달규정(DFARS)"
+        },
+        {
+          "text": "법 발효 이후 중국 상무부 공고에 희토류 수출 전면금지가 포함되고, 대상 품목과 적용 국가 범위는 어디까지인가?",
+          "where": "중국 상무부 공고",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "법안 원문상 칩 추적 의무화 대상 품목과 동맹국의 대중 반도체 장비 수출통제 강화 요구의 이행 기한은 어떻게 규정되는가?",
+          "where": "미 의회 법안 원문(congress.gov), 미 연방관보",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "수출통제현대화법(ECMA)이 제정되어 동맹국 150일 정합 기한의 기산일이 확정되는가?",
+          "where": "미 의회 법안 진행 기록(congress.gov), 백악관 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "법안 원문상 동맹국 제조 반도체 생산장비에 대한 수출제한의 5~9개월 유예기간과 국가안보 예외 조항의 적용 요건은 어떻게 규정되는가?",
+          "where": "미 의회 법안 원문(congress.gov)",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "법안 원문상 동맹국이 150일 내 통제를 맞추지 않을 때 해외 장비업체에 적용되는 신규 통제에 중국 내 장비 유지보수가 포함되는가?",
+          "where": "미 의회 법안 원문(congress.gov)",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "중국의 희토류 수출규제 확대안에 중국산 희토류를 함유한 외국산 반도체 장비가 통제 대상으로 포함되는가?",
+          "where": "중국 상무부 공고",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "2027년 1월 10일 만료되는 계열사 규정(affiliates rule) 적용 유예가 연장되는가?",
+          "where": "미 상무부 산업안보국(BIS) 발표, 미 연방관보",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "2027년분 장비 반입 허가는 언제 발급되고 허가 범위는 어떻게 정해지는가?",
+          "where": "미 상무부 발표, 삼성전자·SK하이닉스 공시",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "법안 원문에 기존 공장에 대한 예외 요건이 규정되어 있는가?",
+          "where": "미 의회 S.6088 법안 원문",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "휴전 연장 공동성명에 미국의 신규 기술규제 자제와 중국의 희토류 수출 비차단 조건이 그대로 유지되는가?",
+          "where": "미 재무부·USTR 공동성명, 중국 상무부 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "mea",
+      "core": "이란 해군(혁명수비대·정규군), 12.27 새벽 호르무즈 해협에서 ‘위반’ 유조선 4척이 기뢰에 접촉해 폭발·화재가 발생했다고 주장(이란 측 주장)하며 해협 통제 지속. 이란 원자력청은 농축우라늄 국외 반출 협상 불가 입장, 사우디 주바일 인근 해상 유조선 피격 및 후티의 사우디 공격 지속",
+      "why": {
+        "text": "이란, 2.28 미국·이스라엘 공습 이후 관련 선박 통항을 금지하며 호르무즈 해협 통제 강화",
+        "source": "Xinhua",
+        "url": "https://english.news.cn/20261227/732423043acb47c1830f3d4baaea49b1/c.html"
+      },
+      "change": {
+        "text": "혁명수비대 해군은 해협 서쪽 및 오만 알가남섬 북쪽에서 선박 간 환적으로 ‘석유 밀수’를 하던 2척, 정규군 해군은 경고를 무시하고 해협 동쪽 ‘금지구역’에 진입한 2척이 각각 기뢰에 접촉했다고 발표(이란 측 주장)",
+        "source": "Xinhua",
+        "url": "https://english.news.cn/20261227/732423043acb47c1830f3d4baaea49b1/c.html"
+      },
+      "stat": null,
+      "facts": [
+        {
+          "text": "이란 원자력청 측, 핵 활동을 ‘이전보다 더 강력하게’ 지속하고 농축우라늄 국외 반출은 ‘전혀 논의 대상이 아니며’ 이 문제로 ‘어느 당사자와도 협상하지 않는다’고 언급(이란 측 주장)",
+          "source": "Reuters",
+          "url": "https://www.cp24.com/news/world/2026/12/27/iran-says-it-will-continue-nuclear-activities-stronger-than-before/"
+        },
+        {
+          "text": "이란 원자력청 측, 러시아 로사톰과의 소형 원자력발전소 20기 건설 협의가 ‘최종 단계’이며 ‘수주 내’ 의정서 체결 기대 언급",
+          "source": "Azernews",
+          "url": "https://www.azernews.az/region/270000.html"
+        },
+        {
+          "text": "영국 해사무역기구(UKMTO), 사우디 주바일 북동쪽 69해리 해상에서 유조선이 미상 발사체에 피격돼 화재 발생, 승조원 전원 안전 발표. 후티 측 알마시라는 사우디의 타이즈주 시장 공습으로 11명 사망·21명 부상 주장(후티 측 주장)",
+          "source": "The Jerusalem Post",
+          "url": "https://jpost.com/middle-east/article-919508"
+        },
+        {
+          "text": "예멘 후티 반군, 사우디 제다 변전소 변압기 공격. 아랍동맹군 측은 민간 인프라에 대한 ‘조직적 후티 공격’에 ‘단호한 대응’ 경고",
+          "source": "Arab News",
+          "url": "https://arabnews.com/saudi-arabia/houthis-target-power-substation-in-jeddah-coalition-says-3017944"
+        },
+        {
+          "text": "사우디 민방위청, 리야드 상공에서 요격된 후티 순항미사일 잔해로 2명 사망·24명 부상 발표, 10월 킹칼리드 국제공항 공격 이후 수도 첫 사망자. 후티는 리야드 발전소 2곳과 남부 카미스 무샤이트 레이더 기지를 목표로 했다고 주장(후티 측 주장)",
+          "source": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/27/saudi-arabia-says-houthi-missile-debris-killed-2-women-in-riyadh/"
+        },
+        {
+          "text": "헤즈볼라, 레바논 슈프 지역 이스라엘 공습으로 군사 지휘부 수장 사망 확인, 6월 미국 중재 휴전 이후 베이루트에 가장 근접한 공습. 레바논 측은 ‘위험한 확전이자 레바논 주권에 대한 명백한 침해’라고 규탄",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+        },
+        {
+          "text": "이스라엘군, 레바논 동부 베카 지역 샤아라 고원 등에 17차례 이상 공습 및 9월 초 이후 첫 대피 경고 발령. 이스라엘 측은 추가 군사행동 경고",
+          "source": "ABC (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+        },
+        {
+          "text": "이스라엘 중앙은행 수장, 임기 약 2년 앞두고 사임 표명. 차기 예산에서 세원 확대·재정위원회 신설 등 상당한 조정 필요, 전쟁 비용 약 5,000억 셰켈 근접 언급",
+          "source": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/bank-of-israel-head-steps-down-early-warns-of-economic-challenges-facing-government/"
+        }
+      ],
+      "views": [],
+      "checks": [
+        {
+          "text": "UKMTO가 공지한 사우디 주바일 북동쪽 69해리 유조선 피격 이후 걸프 해역 통항 위협 등급이 상향되는가?",
+          "where": "UKMTO 공지, JMIC 해상안보 권고"
+        },
+        {
+          "text": "이란 측이 주장한 유조선 4~5척의 기뢰 접촉·화재가 해상안보 기관 공지로 확인되고, 이란 지정 항로 밖 통항에 대한 추가 권고가 나오는가?",
+          "where": "UKMTO 공지, JMIC 해상안보 권고",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "미국과 이란 간 휴전 협상 재개가 양측 공식 발표로 확인되는가?",
+          "where": "미 국무부 발표, 이란 외무부 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "이란-로사톰 소형원전 20기 건설 의정서가 체결되고 사업 규모와 일정이 공개되는가?",
+          "where": "로사톰 공식 발표, 이란 원자력청 공식 발표"
+        },
+        {
+          "text": "후티가 공격한 제다 변전소의 피해와 전력 공급 차질이 사우디 당국 발표로 확인되는가?",
+          "where": "사우디 국영통신(SPA), 사우디 에너지부 발표"
+        },
+        {
+          "text": "후티가 주장한 얀부 정유소·리야드 발전소 피해가 사우디 당국 발표로 확인되는가?",
+          "where": "사우디 에너지부 발표, 사우디 국영통신(SPA)",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "사우디 가스시설·아람코 시설에 실제 피해가 발생했는가?",
+          "where": "사우디 에너지부 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "LNG선 Al Shamal 피격 이후 카타르의 LNG 선적 일정이 중단되거나 지연되는가?",
+          "where": "카타르에너지 발표, 나킬라트 공시",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "카타르의 2027년 LNG 인도 물량이 계약 물량대로 유지되는가?",
+          "where": "카타르에너지·가스공사 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "바스라 석유항 인근 유조선 피격 이후 이라크 원유 선적이 중단되거나 지연되는가?",
+          "where": "이라크 석유부 발표, UKMTO 공지",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "수단이 무기한 폐쇄한 알칼라밧 국경검문소의 재개 시점이 공지되는가?",
+          "where": "수단 정부 공식 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "이스라엘 차기 예산안에 세원 확대와 재정위원회 신설이 반영되는가?",
+          "where": "이스라엘 재무부 예산안 공개 자료"
+        }
+      ]
+    },
+    {
+      "id": "asean",
+      "core": "태국-EFTA FTA 2027.1.1 발효 예정, 관세 양허 내용 공개. 태국은 EFTA 3개국 대상 84.04~87.02% 품목, EFTA는 태국산 90.30~94.18% 품목 관세 인하·철폐, 쌀·차량 및 부품 등은 태국 양허 제외",
+      "why": {
+        "text": "2027.1.1 발효로 태국-EFTA 간 관세 인하·철폐 개시. 새우·석유·화학·금 등은 즉시 철폐, 쌀·차량 및 부품 등은 태국 양허 제외",
+        "source": "The Thaiger",
+        "url": "https://thethaiger.com/news/business/thailand-tariff-concessions-efta-trade-deal"
+      },
+      "change": {
+        "text": "태국, 아이슬란드 84.04%·노르웨이 84.73%·스위스 87.02% 품목 관세 인하·철폐, EFTA 측은 태국산 90.30~94.18% 품목에 양허하는 관세 양허 내용 공개",
+        "source": "The Thaiger",
+        "url": "https://thethaiger.com/news/business/thailand-tariff-concessions-efta-trade-deal"
+      },
+      "stat": {
+        "name": "태국-EFTA FTA 태국 측 관세 인하·철폐 품목 비중",
+        "value": "아이슬란드 84.04%·노르웨이 84.73%·스위스 87.02%",
+        "basis": "2027.1.1 발효 기준 공개 양허 내용, EFTA 측의 태국산 양허 품목 비중 90.30~94.18%와 비교",
+        "meaning": "태국 시장 개방 범위를 품목 수 기준으로 보여주는 수치. 교역액 기준 비중과 품목별 단계적 철폐 일정은 미확인",
+        "source": "The Thaiger",
+        "url": "https://thethaiger.com/news/business/thailand-tariff-concessions-efta-trade-deal"
+      },
+      "facts": [
+        {
+          "text": "베트남 측, 12.27~29 중국 구이린 개최 제5차 메콩-란창 협력 정상회의(출범 10주년) 참석, 중국 측과 무역·투자·인프라 협력 양자회담 예정. 베트남은 2027~2028년 중국과 공동의장국 수임",
+          "source": "VietnamPlus",
+          "url": "https://en.vietnamplus.vn/pm-le-minh-hung-arrives-in-china-for-fifth-mekong-lancang-cooperation-summit-post357906.vnp"
+        },
+        {
+          "text": "태국 측, 캄보디아와의 협의가 정상급에 이르지 않아 국경 검문소 재개는 아직 불가하다는 입장. 2025년 6월 이후 인도적 사례 외 모든 육로 검문소 인적·물적 이동 폐쇄",
+          "source": "The Thaiger",
+          "url": "https://thethaiger.com/hot-news/politics/anutin-cambodia-border-checkpoints-not-reopening"
+        },
+        {
+          "text": "중국, 구이린 메콩 정상회의에서 태국-캄보디아 관계 정상화 중재 추진. 태국 측은 무력충돌 재발 방지, 육상 경계, 해상 중첩 영유권, 외교관계 복원 등 4대 우선과제 제시",
+          "source": "Thai Examiner",
+          "url": "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/27/china-to-use-mekong-summit-in-guilin-to-broker-peace-and-normal-relations-between-thailand-and-cambodia/"
+        },
+        {
+          "text": "베트남 PV GAS, 총사업비 약 30조 2,280억 동(약 11.6억 달러) 규모 하띤성 붕앙 LNG 터미널 착공. 연간 300만 톤 처리·저장탱크 2기(총 40만㎥), 2030년 초 가동 예정",
+          "source": "VietnamPlus",
+          "url": "https://en.vietnamplus.vn/construction-begins-on-vung-ang-lng-terminal-project-in-ha-tinh-post357920.vnp"
+        },
+        {
+          "text": "말레이시아 UMNO 측, 국민전선(BN)의 정부 복귀 및 BN 소속 각료의 기존 직무 복귀 표명(12.21 지지 철회 이후), 2027년 6월까지 제16차 총선 실시 결정 환영",
+          "source": "Malay Mail",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/zahid-says-bn-returning-to-govt-after-audience-with-king-ge16-by-june-2027/248625"
+        },
+        {
+          "text": "말레이시아 정부 측, 12.28 각료 임명 및 의회 해산 문제 논의 예정, UMNO 측 인사의 기존 직위 복귀 여부는 미확정",
+          "source": "The Sun",
+          "url": "https://newswav.com/article/anwar-to-discuss-ministerial-appointments-parliament-dissolution-with-king-A2612_VcenF7"
+        },
+        {
+          "text": "필리핀 측과 국가송전공사(NGCP), 2036년까지 전력요금 ‘최소 50% 인하’ 목표 10년 계획 논의. 비사야 전력망은 1~11월 적색경보 58회·황색경보 145회 발령",
+          "source": "The Philippine Star",
+          "url": "https://philstar.com/headlines/2026/12/28/2579475/president-marcos-ngcp-officials-discuss-lower-power-costs"
+        }
+      ],
+      "views": [],
+      "checks": [
+        {
+          "text": "태국-EFTA FTA 태국 측 양허표의 양허 제외 품목 목록에 해당 차량 부품의 HS 코드가 포함되는가?",
+          "where": "태국-EFTA FTA 협정문 양허표(EFTA 사무국 공개 협정문)"
+        },
+        {
+          "text": "태국-EFTA FTA가 2027.1.1 예정대로 발효되고, 즉시 철폐 품목이 공개 양허표와 일치하는가?",
+          "where": "EFTA 사무국 협정 공개 자료, 태국 관보"
+        },
+        {
+          "text": "메콩-란창 정상회의 이후 태국-캄보디아 육로 국경 검문소의 인적·물적 이동 재개 시점이 공식 발표되는가?",
+          "where": "태국 정부 공식 발표, 캄보디아 정부 공식 발표"
+        },
+        {
+          "text": "메콩-란창 정상회의 계기 베트남-중국 양자회담에서 무역·투자·인프라 협력 문서가 체결되는가?",
+          "where": "베트남 정부 포털, 중국 외교부 발표"
+        },
+        {
+          "text": "말레이시아 의회 해산 일자와 제16차 총선 일정이 공식 확정되는가?",
+          "where": "말레이시아 관보, 말레이시아 선거관리위원회 발표"
+        },
+        {
+          "text": "UMNO 소속 각료의 사표가 수리되거나 후임이 임명되어 투자·통상 등 경제 부처 수장이 교체되는가?",
+          "where": "말레이시아 정부 공식 발표, 말레이시아 관보",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "EU 관보에 게재된 인니-EU CEPA 팜유 쿼터 물량과 쿼터 내 관세율이 인도네시아 측 발표(CPO 및 파생품 190만 톤·CPKO 및 파생품 14만 톤)와 일치하는가?",
+          "where": "EU 관보, 인니-EU CEPA 협정문",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "인도네시아-EU CEPA가 2027년 1월 1일 예정대로 발효되는가?",
+          "where": "EU 관보, 인도네시아 통상부 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "갈랑 바탕 경제특구 확장 정부령이 공포되고 투자 인센티브 조건이 규정되는가?",
+          "where": "인도네시아 정부 법령 공보",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "베트남 부가가치세 10% 환원을 확정하는 법령이 공포되고, 2027.1.1 이후에도 8% 인하가 유지되는 예외 품목이 있는가?",
+          "where": "베트남 정부 법령 공보, 베트남 재무부 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "연료 수입관세·환경보호세 0% 적용을 2027.3.31까지 유지하는 결정이 공포되는가?",
+          "where": "베트남 정부 법령 공보, 베트남 재무부 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "수출 전 검증 대상 품목 코드에 해당 품목이 포함되고 기존 계약에 경과 규정이 적용되는가?",
+          "where": "인도네시아 무역부 규정 원문",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "필리핀 BSP 해외차입 규정 최종안에서 등록기한 1개월 단축이 확정되고 시행일이 정해지는가?",
+          "where": "필리핀 중앙은행(BSP) 회람 공고",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "베트남 12월 수출액이 연간 6,000억 달러 목표 달성에 필요한 약 353억 달러를 넘는가?",
+          "where": "베트남 통계청 월간 통계, 베트남 세관 통계",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "헌재 판결이 이미 토지를 확보해 가동 중인 외국인 투자 민간 니켈 제련단지에도 적용되는가?",
+          "where": "인도네시아 헌법재판소 판결문, 인도네시아 정부 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "301조 관세안의 국가별 면제 품목 목록에 해당 품목이 포함되는가?",
+          "where": "USTR 관보 공고",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "cis",
+      "core": "성탄 휴전 종료 후 러·우 공방 재개. 러시아, 약 24시간 동안 탄도미사일 11기·드론 수십 대로 우크라이나 에너지·상수도·물류 인프라 공격, 우크라이나 측은 신년 직전 추가 공격 준비 정보 확보 주장. 2차 48시간 휴전은 12.31~1.2 예정",
+      "why": {
+        "text": "우크라이나 측, 러시아가 신년 직전 새로운 공격을 준비 중이라는 ‘명확한 정보’ 확보 주장(우크라이나 측 주장). 두 번째 48시간 휴전은 12.31~1.2 예정",
+        "source": "Euronews",
+        "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+      },
+      "change": {
+        "text": "러시아, 약 24시간 동안 탄도미사일 11기와 드론 수십 대로 우크라이나 에너지·상수도·물류 인프라 공격",
+        "source": "Euronews",
+        "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+      },
+      "stat": null,
+      "facts": [
+        {
+          "text": "우크라이나 측, 브랸스크주 카라체프 소재 Elektrodetal 공장(이스칸데르·킨잘 부품 생산)을 FP-5·넵튠·사프산·FP-7 등 자국산 미사일로만 타격, 우크라이나산 미사일만으로 러시아 영토를 타격한 첫 성공 사례라고 발표(우크라이나 측 주장)",
+          "source": "Kyiv Post",
+          "url": "https://kyivpost.com/post/94061"
+        },
+        {
+          "text": "AFP는 공격 결과 독자 확인 불가, 브랸스크주 당국은 부상자 3명 발생 발표",
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/27/ukraine-strikes-russian-arms-plant-using-domestic-missile-zelensky-says-a812622"
+        },
+        {
+          "text": "슬로바키아 야당 측, 슬로바키아 정부 수반이 러시아 측과의 회담을 위해 모스크바로 향했다고 언급, 2022년 이후 다섯 번째 회담. 슬로바키아는 여전히 러시아산 석유·가스 구매",
+          "source": "Reuters",
+          "url": "https://www.yahoo.com/news/politics/articles/slovak-pm-fico-heads-moscow-153408741.html"
+        },
+        {
+          "text": "카자흐스탄-중국, 베이징 회담에서 국제도로운송 발전 협정 서명. 카자흐 측은 국경 간 운송·물류 인프라 확대를 위한 ‘5개년 공동 마스터플랜’ 제안, 양국은 2030년 교역액 1,000억 달러 목표 공유",
+          "source": "Kazinform",
+          "url": "https://qazinform.com/news/kazakhstan-china-sign-deal-to-boost-cross-border-freight-eb8c49"
+        },
+        {
+          "text": "1~11월 중간회랑(TITR) 컨테이너 열차 567편 운행으로 전년 대비 74.5% 증가, 2027년 목표 800편. 2035년까지 컨테이너 환적 능력을 연 300만 TEU로 2배 이상 확대 계획",
+          "source": "Kazinform",
+          "url": "https://qazinform.com/news/kazakhstan-china-sign-deal-to-boost-cross-border-freight-eb8c49"
+        },
+        {
+          "text": "우즈베키스탄, 총 30억 달러 규모 고형폐기물 처리 발전소 6기 2027년 가동 예정, 연 350만 톤 소각·15억 kWh 이상 발전. 중국 기업 등 외국인 투자자 참여",
+          "source": "Gazeta.uz",
+          "url": "https://www.gazeta.uz/en/2026/12/27/wte/"
+        },
+        {
+          "text": "우즈베키스탄, 자본금 10억 달러 규모 개발은행과 국가투자공사 설립 추진, 투자적격 등급(BBB-) 획득 목표",
+          "source": "Gazeta.uz",
+          "url": "https://www.gazeta.uz/en/2026/12/27/bank-corporation/"
+        },
+        {
+          "text": "아르메니아 측, 아제르바이잔으로부터 천연가스 직접 구매 가능성 언급 및 ‘단일 공급원 의존은 바람직하지 않다’는 입장. 러시아가 아르메니아 가스의 약 80~85% 공급",
+          "source": "Azernews",
+          "url": "https://www.azernews.az/karabakh/269974.html"
+        },
+        {
+          "text": "키르기스스탄 녹색에너지기금 측, 이식쿨주 발릭치 인근 첫 풍력발전소 건설을 2027년 3~4월 착수 예정이라고 언급",
+          "source": "AKIpress",
+          "url": "https://akipress.com/news:938779:Construction_of_Kyrgyzstan_s_first_wind_farm_near_Balykchy_to_begin_in_spring_2027/"
+        }
+      ],
+      "views": [],
+      "checks": [
+        {
+          "text": "2026.12.31~2027.1.2 2차 연휴 휴전이 1차 휴전 위반 공방에도 예정대로 발효되는가?",
+          "where": "러시아 국방부·우크라이나 정부 공식 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "우크라이나 산업용 전력 제한의 대상 지역과 해제 시점이 공지되는가?",
+          "where": "우크라이나 에너지부 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "카자흐스탄-중국 국제도로운송 발전 협정 원문에 화물차 운송 허가 물량과 국경 통관 절차 간소화 조항이 포함되는가?",
+          "where": "카자흐스탄 법령 포털(adilet.zan.kz), 중국 교통운수부 발표"
+        },
+        {
+          "text": "우즈베키스탄 폐기물 에너지화 발전소 6기의 사업자 선정 결과나 입찰 공고가 공개되는가?",
+          "where": "우즈베키스탄 정부 조달 포털, 우즈베키스탄 법령 포털(lex.uz)"
+        },
+        {
+          "text": "우즈베키스탄 개발은행·국가투자공사 설립 법령이 공포되고 자본금 10억 달러의 출자 구조가 규정되는가?",
+          "where": "우즈베키스탄 법령 포털(lex.uz)"
+        },
+        {
+          "text": "옴스크~부하라 송유관 사업에 대한 우즈베키스탄·러시아 간 정부 간 협정이나 경유국 통과 합의가 공개되는가?",
+          "where": "우즈베키스탄 법령 포털(lex.uz), 러시아 정부 법령 포털",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "부하라 정유공장 확장과 호레즘주 SAF 프로젝트의 발주·입찰 공고가 나오는가?",
+          "where": "우즈베키스탄 정부 조달 포털, 우즈베키스탄 법령 포털(lex.uz)",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "우즈베키스탄 부하라행 원유 파이프라인·보야부트 정유공장 사업의 발주 공고나 사업자 선정 결과가 공개되는가?",
+          "where": "우즈베키스탄 법령 포털(lex.uz), 우즈베키스탄 정부 조달 포털",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "관세청 수출입무역통계에서 카자흐스탄산 원유(HS 2709) 수입이 같은 기간 증가로 나타나는가?",
+          "where": "관세청 수출입무역통계",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "키르기스스탄 수출 상위 품목이 EU 공동 고우선 품목 목록과 겹치는가?",
+          "where": "관세청 수출입무역통계, EU 집행위 공동 고우선 품목 목록",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "추가 지정된 제3국 기업·은행 명단에 거래 상대방이 포함되는가?",
+          "where": "EU 관보",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "러시아 보험 가입 유조선·LNG선 규제에 예외 조항이 있는가?",
+          "where": "EU 관보",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "core": "인도 망명 중인 아와미연맹 지도자의 베나폴 국경 경유 귀국 계획에 따라 제소르–베나폴 고속도로에 약 50개 검문소 설치, 해당 국경 통관 무역 이틀간 중단",
+      "why": {
+        "text": "인도 망명 중인 아와미연맹 지도자의 베나폴 국경 경유 귀국 계획에 따른 국경 경계 강화",
+        "source": "The Business Standard",
+        "url": "https://www.tbsnews.net/bangladesh/hasina-return-bid-heightens-tension-benapole-border-trade-halted-two-days-border-security"
+      },
+      "change": {
+        "text": "제소르–베나폴 고속도로에 약 50개 검문소 설치, 베나폴 국경 통관 무역 이틀간 중단",
+        "source": "The Business Standard",
+        "url": "https://www.tbsnews.net/bangladesh/hasina-return-bid-heightens-tension-benapole-border-trade-halted-two-days-border-security"
+      },
+      "stat": null,
+      "facts": [
+        {
+          "text": "스미토모미쓰이파이낸셜그룹(SMFG), 기존 투자분 포함 1조 3,000억 엔(81억 달러) 이상을 투입해 인도 상업은행 예스은행 인수 계획 확정",
+          "source": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank"
+        },
+        {
+          "text": "인도 측, 2026년 마지막 라디오 연설 ‘만 키 바트’에서 인도 경제가 ‘약 8% 성장’했다고 언급, 올해 체결한 자유무역협정이 농민·장인에게 새로운 기회 제공. 농업 및 관련 수출 약 5조 루피 도달(인도 측 언급)",
+          "source": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/india/pm-modis-final-mann-ki-baat-of-2026-highlights-indias-economic-growth-global-recognition-historic-sporting-achievements"
+        }
+      ],
+      "views": [],
+      "checks": [
+        {
+          "text": "이틀간 중단된 베나폴 국경 통관 무역의 재개 일자와 화물 통행 제한 해제가 공지되는가?",
+          "where": "방글라데시 육상항청 공지, 인도 육상항청(LPAI) 공지"
+        },
+        {
+          "text": "SMFG의 예스은행 인수가 인도 규제 당국 승인과 거래소 공시로 확정되고 최종 지분율이 공개되는가?",
+          "where": "인도 중앙은행(RBI) 발표, 인도 증권거래소(BSE·NSE) 공시, 도쿄증권거래소 적시공시"
+        },
+        {
+          "text": "인도-미국·EU·캐나다 협정의 전체 법률 문안이 공개되어 품목별 양허표를 확인할 수 있는가?",
+          "where": "인도 상공부 공개 협정문, EU 집행위 협정문, 캐나다 정부 협정문",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "인도의 EU 양허 수준이 한·인도 CEPA 양허 수준보다 높은 품목이 있는가?",
+          "where": "EU 집행위 협정문, FTA 포털",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "인도-미국 잠정합의의 17% 관세율이 적용되는 품목 범위는 어디까지인가?",
+          "where": "USTR 발표, 인도 상공부 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "인도·EU FTA 발효 시점이 공식 발표되는가?",
+          "where": "EU 이사회·유럽의회 발표",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "한·인도 CEPA 차기 협상 일정이 공식 발표되는가?",
+          "where": "정부 보도자료",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "파키스탄 국영 배전사(FESCO) 입찰 공고에 외국인 투자자 참여 요건과 7년 요금기간 체계가 반영되는가?",
+          "where": "파키스탄 민영화위원회 공고",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "2027년 1월 발표 예정인 파키스탄 ‘비즈니스 레디 행동계획’에 외국인 투자 규제 완화 항목이 포함되는가?",
+          "where": "파키스탄 정부 발표, 파키스탄 투자위원회 공고",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        },
+        {
+          "text": "오만 인근 유조선 피격 이후 인도 선원 승선 선박의 걸프 해역 운항 권고가 변경되는가?",
+          "where": "인도 해운총국(DG Shipping) 공지",
+          "carried": true,
+          "carriedFrom": "2026-12-27"
+        }
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "date": "2026-12-28",
+      "dept": [
+        "india"
+      ],
+      "text": "아와미연맹 지도자, 인도발 베나폴 육상항 경유 방글라데시 귀국 예정(아와미연맹 발표)",
+      "short": "베나폴 경유 귀국 예고",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/india/returning-to-free-bangladesh-from-forces-working-againt-it-hasina"
+    },
+    {
+      "date": "2026-12-28",
+      "dept": [
+        "asean"
+      ],
+      "text": "말레이시아 각료 임명 및 의회 해산 문제 논의 예정",
+      "short": "말레이시아 의회 해산 논의",
+      "source": "The Sun",
+      "url": "https://newswav.com/article/anwar-to-discuss-ministerial-appointments-parliament-dissolution-with-king-A2612_VcenF7"
+    },
+    {
+      "date": "2026-12-29",
+      "dept": [
+        "asean"
+      ],
+      "text": "제5차 메콩-란창 협력 정상회의 폐막(12.27~29, 중국 구이린), 베트남-중국 양자회담 예정",
+      "short": "메콩-란창 정상회의",
+      "source": "VietnamPlus",
+      "url": "https://en.vietnamplus.vn/pm-le-minh-hung-arrives-in-china-for-fifth-mekong-lancang-cooperation-summit-post357906.vnp"
+    },
+    {
+      "date": "2026-12-31",
+      "dept": [
+        "neasia"
+      ],
+      "text": "삼성·SK 중국 공장의 2026년분 장비 반입 허가 만료",
+      "short": "중국 공장 장비 허가 만료",
+      "source": "서울신문",
+      "url": "https://seoul.co.kr/news/economy/2026/12/22/20261222029002"
+    },
+    {
+      "date": "2026-12-31",
+      "dept": [
+        "cis"
+      ],
+      "text": "러시아·우크라이나 2차 연휴 휴전(2026.12.31~2027.1.2, 48시간, 신년)",
+      "short": "2차 연휴 휴전",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    },
+    {
+      "date": "2027-01-01",
+      "dept": [
+        "neasia"
+      ],
+      "text": "미 수출통제현대화법, 서명·거부권 행사가 없으면 자동 발효되는 기한",
+      "short": "미 수출통제법 자동 발효 기한",
+      "main": true,
+      "source": "NBC News",
+      "url": "https://nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142"
+    },
+    {
+      "date": "2027-01-01",
+      "dept": [
+        "neasia"
+      ],
+      "text": "미국 국방조달 중국산 희토류 제한, 채굴·분리·정련 단계로 확대",
+      "short": "미 국방조달 희토류 제한 확대",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/en/article/202612271518017/"
+    },
+    {
+      "date": "2027-01-01",
+      "dept": [
+        "asean"
+      ],
+      "text": "태국-EFTA FTA 발효",
+      "short": "태국-EFTA FTA 발효",
+      "source": "The Thaiger",
+      "url": "https://thethaiger.com/news/business/thailand-tariff-concessions-efta-trade-deal"
+    },
+    {
+      "date": "2027-01-01",
+      "dept": [
+        "asean"
+      ],
+      "text": "인도네시아 석탄·팜유·페로니켈 수출 전 검증 시행",
+      "short": "수출 전 검증 시행",
+      "source": "ANTARA",
+      "url": "https://en.antaranews.com/news/451037/trade-ministry-introduces-new-rules-for-coal-cpo-ferroalloy-exports"
+    },
+    {
+      "date": "2027-01-01",
+      "dept": [
+        "asean"
+      ],
+      "text": "인도네시아-EU CEPA 발효 예정",
+      "short": "인도네시아-EU CEPA 발효",
+      "source": "ANTARA",
+      "url": "https://en.antaranews.com/news/451268/indonesia-says-it-is-ready-to-meet-eu-deforestation-rules-for-exports"
+    },
+    {
+      "date": "2027-01-01",
+      "dept": [
+        "asean"
+      ],
+      "text": "인도네시아 EUDR 대응 SI-ISPO 추적시스템 가동",
+      "short": "SI-ISPO 가동",
+      "source": "Antara",
+      "url": "https://en.antaranews.com/news/451490/indonesia-approves-zero-export-levy-for-palm-oil-shipments-to-eu"
+    },
+    {
+      "date": "2027-01-01",
+      "dept": [
+        "asean"
+      ],
+      "text": "베트남 부가가치세 8%에서 10%로 환원(대부분 상품·서비스)",
+      "short": "베트남 부가세 10% 환원",
+      "source": "Việt Nam News",
+      "url": "https://vietnamnews.vn/economy/1807332/breaking-news-vat-on-most-goods-and-services-to-return-to-10-per-cent-from-2027.html"
+    },
+    {
+      "date": "2027-01-03",
+      "dept": [
+        "india"
+      ],
+      "text": "방글라데시 레포금리 9% 인하 적용",
+      "source": "bdnews24.com",
+      "url": "https://bdnews24.com/economy/n0grnv6eb5"
+    },
+    {
+      "date": "2027-01-05",
+      "dept": [
+        "asean",
+        "india"
+      ],
+      "text": "미국 301조 과잉생산 관세안 서면 의견 마감",
+      "short": "301조 의견 마감",
+      "source": "FreightWaves",
+      "url": "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush"
+    },
+    {
+      "date": "2027-01-06",
+      "dept": [
+        "cis"
+      ],
+      "text": "러시아·우크라이나 3차 연휴 휴전(2027.1.6~1.8, 48시간, 정교회 성탄절)",
+      "short": "3차 연휴 휴전",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    },
+    {
+      "date": "2027-01-10",
+      "dept": [
+        "neasia"
+      ],
+      "text": "미국 계열사 규정(affiliates rule) 적용 유예 만료, 연장 여부 불투명",
+      "short": "계열사 규정 유예 만료",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+    },
+    {
+      "date": "2027-01-25",
+      "dept": [
+        "asean"
+      ],
+      "text": "미국 301조 인도네시아 관세안 청문회",
+      "source": "IntelliNews",
+      "url": "https://finance.yahoo.com/economy/policy/articles/indonesias-patched-us-trade-deal-090655053.html"
+    },
+    {
+      "date": "2027-01-31",
+      "dept": [
+        "cis"
+      ],
+      "text": "러시아 석유제품 수출 제한 기한",
+      "source": "Kommersant",
+      "url": "https://www.kommersant.ru/doc/9204099"
+    },
+    {
+      "date": "2027-03-01",
+      "dept": [
+        "asean"
+      ],
+      "text": "인도네시아 팜유 수출승인·검정보고서 요건 시행",
+      "source": "ANTARA",
+      "url": "https://en.antaranews.com/news/451085/indonesias-danantara-unit-to-vet-coal-palm-oil-exports-from-2027"
+    },
+    {
+      "date": "2027-03-19",
+      "dept": [
+        "cis"
+      ],
+      "text": "EU, 러시아 보험 가입 유조선·LNG선의 항만 이용 금지",
+      "short": "러시아 보험 선박 규제",
+      "source": "Cyprus Mail",
+      "url": "https://cyprus-mail.com/2026/12/22/eu-tightens-the-net-on-russian-tankers-as-shadow-fleet-sanctions-reach-735-vessels"
+    },
+    {
+      "date": "2027-03-31",
+      "dept": [
+        "asean"
+      ],
+      "text": "베트남 연료 수입관세·환경보호세 0% 유지 기한(베트남 재무부 선호안)",
+      "short": "베트남 연료세 0% 기한",
+      "source": "Việt Nam News",
+      "url": "https://vietnamnews.vn/economy/1807332/breaking-news-vat-on-most-goods-and-services-to-return-to-10-per-cent-from-2027.html"
+    },
+    {
+      "date": "2027-04-01",
+      "dept": [
+        "neasia"
+      ],
+      "text": "중국 신에너지차 수출 부가세 환급률 13%에서 9%로 인하",
+      "source": "신화통신",
+      "url": "https://english.news.cn/20261219/9d6ba9c678a748058aac1fb4d05c7127/c.html"
+    },
+    {
+      "date": "2027-05-26",
+      "dept": [
+        "cis"
+      ],
+      "text": "EAEU 차기 최고위원회 회의 및 유라시아경제포럼(5.26~27, 키르기스스탄)",
+      "short": "EAEU 최고위원회",
+      "source": "Trend",
+      "url": "https://www.trend.az/casia/kyrgyzstan/4260870.html"
+    },
+    {
+      "date": "2027-07-10",
+      "dept": [
+        "neasia"
+      ],
+      "text": "6개월 연장된 미·중 무역휴전(부산 합의) 만료",
+      "short": "미·중 휴전 연장 만료",
+      "main": true,
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+    },
+    {
+      "date": "",
+      "dept": [
+        "neasia"
+      ],
+      "text": "미 수출통제법 제정 후 90일 내 핵심 장비 목록, 150일 내 관련 규정 마련(제정일 미정)",
+      "source": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67119"
+    },
+    {
+      "date": "",
+      "dept": [
+        "mea"
+      ],
+      "text": "미국의 대이란 추가 공습 여부. 이스라엘 새 정부 구성 후 결정한다는 입장",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+    },
+    {
+      "date": "",
+      "dept": [
+        "mea"
+      ],
+      "text": "이란-로사톰 소형원전 20기 건설 의정서 체결 기대(‘수주 내’, 일자 미정)",
+      "short": "이란-로사톰 의정서",
+      "source": "Azernews",
+      "url": "https://www.azernews.az/region/270000.html"
+    },
+    {
+      "date": "",
+      "dept": [
+        "neasia"
+      ],
+      "text": "한일 정상 셔틀외교 개최(2027년 1월 예정, 일자 미정)",
+      "short": "한일 정상 셔틀외교",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6398736"
+    },
+    {
+      "date": "",
+      "dept": [
+        "india"
+      ],
+      "text": "파키스탄 국영 배전사 입찰(FESCO 2027년 3월·GEPCO 4월·IESCO 5월, 일자 미정)",
+      "short": "파키스탄 배전사 입찰",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2053613"
+    },
+    {
+      "date": "",
+      "dept": [
+        "india"
+      ],
+      "text": "파키스탄 ‘비즈니스 레디 행동계획’ 발표(2027년 1월 예정, 일자 미정)",
+      "short": "파키스탄 투자 행동계획",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2053620"
+    },
+    {
+      "date": "",
+      "dept": [
+        "cis"
+      ],
+      "text": "우즈베키스탄 우스튜르트 6개 광구 시추 착수(SOCAR·BP, 2027년 예정, 일자 미정)",
+      "short": "우스튜르트 시추 착수",
+      "source": "Gazeta.uz",
+      "url": "https://www.gazeta.uz/en/2026/12/26/oil-tube-russia-uzbekistan/"
+    },
+    {
+      "date": "",
+      "dept": [
+        "cis"
+      ],
+      "text": "우즈베키스탄 고형폐기물 처리 발전소 6기 가동(총 30억 달러, 2027년 예정, 일자 미정)",
+      "short": "우즈베크 폐기물 발전소 가동",
+      "source": "Gazeta.uz",
+      "url": "https://www.gazeta.uz/en/2026/12/27/wte/"
+    },
+    {
+      "date": "",
+      "dept": [
+        "cis"
+      ],
+      "text": "키르기스스탄 첫 풍력발전소 착공(이식쿨주 발릭치 인근, 2027년 3~4월 예정, 일자 미정)",
+      "short": "키르기스 풍력발전소 착공",
+      "source": "AKIpress",
+      "url": "https://akipress.com/news:938779:Construction_of_Kyrgyzstan_s_first_wind_farm_near_Balykchy_to_begin_in_spring_2027/"
+    },
+    {
+      "date": "",
+      "dept": [
+        "asean"
+      ],
+      "text": "말레이시아 제16차 총선 실시(2027년 6월까지, 일자 미정)",
+      "short": "말레이시아 총선",
+      "source": "Malay Mail",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/27/zahid-says-bn-returning-to-govt-after-audience-with-king-ge16-by-june-2027/248625"
+    }
+  ]
+}
