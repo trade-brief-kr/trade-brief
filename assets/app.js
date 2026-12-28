@@ -71,30 +71,17 @@
   }
   function personnelList(items){
     return `<ul>${items.map(item=>`
-        <li><time datetime="${esc(item.date)}">${esc(shortDate(item.date))}</time>
-          <div><strong>${esc(item.position)}</strong> <span class="badge">${esc(item.change)}</span>
-          ${esc(item.person)} ${source(item)}${item.note?`<div class="muted">${esc(item.note)}</div>`:''}</div>
+        <li${isCorePosition(item.position)?' class="personnel-core"':''}>
+          <span><time datetime="${esc(item.date)}">${esc(shortDate(item.date))}</time>&nbsp;<span class="position">${esc(item.position)}</span>
+          <span class="badge">${esc(item.change)}</span> ${esc(item.person)} ${source(item)}</span>
+          ${item.note?`<span class="muted">${esc(item.note)}</span>`:''}
         </li>`).join('')}</ul>`;
   }
   function personnelHTML(){
     if(!Array.isArray(data.personnelChanges))return '';
-    const groups=personnelGroups().map(([country,items])=>{
-      const core=[],secondary=[];
-      for(const item of items){
-        const list=isCorePosition(item.position)?core:secondary;
-        list.push(item);
-      }
-      let body=core.length?personnelList(core):'';
-      if(secondary.length){
-        const first=secondary[0];
-        const preview=core.length?'외':`<span class="personnel-preview">${esc(first.position)} ${esc(first.change)}</span>`;
-        const count=!core.length&&secondary.length>1?'등 ':'';
-        body+=`<details><summary>${preview} <span>${count}${secondary.length}건</span>
-          <span class="expand">펼쳐보기</span><span class="collapse">접기</span></summary>
-          ${personnelList(secondary)}</details>`;
-      }
-      return `<article class="issue"><h3>${esc(country)}</h3>${body}</article>`;
-    }).join('');
+    const groups=personnelGroups().map(([country,items])=>
+      `<article class="issue"><h3>${esc(country)}</h3>${personnelList(items)}</article>`
+    ).join('');
     return `<section class="card personnel"><h2>${personnelTitle}${groups?`<small>${personnelPeriod()}</small>`:''}</h2>${groups||`<p class="muted">${noPersonnel()}</p>`}</section>`;
   }
   function personnelText(){
